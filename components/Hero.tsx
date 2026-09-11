@@ -23,7 +23,7 @@ export default function Hero({ lang }: { lang: Locale }) {
           den Bogen bleibt. */}
       <div className="mx-auto max-w-7xl px-5 lg:px-8">
         <div className="relative z-10 py-14 lg:w-[53%] lg:py-28 xl:py-32">
-          <h1 className="display hero-in text-5xl text-ink md:text-6xl lg:text-[62px] xl:text-[68px]">
+          <h1 className="display hero-in text-5xl text-ink md:text-6xl lg:text-[52px] xl:text-[68px]">
             {h.before} <span className="text-hayy-blue">{h.highlight}</span> {h.after}
           </h1>
 
