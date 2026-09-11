@@ -1,0 +1,72 @@
+import { z } from "zod";
+import { SERVICE_IDS } from "./content";
+import { DATE_TAGS, LOCALES, type Locale } from "./i18n/config";
+import type { Dict } from "./i18n/dictionaries/tr";
+
+export const SESSION_FORMATS = ["online", "dreieich", "mannheim"] as const;
+export type SessionFormat = (typeof SESSION_FORMATS)[number];
+
+/** Orte heißen in allen Sprachen gleich. */
+export const FORMAT_LABELS: Record<SessionFormat, string> = {
+  online: "Online",
+  dreieich: "Dreieich",
+  mannheim: "Mannheim",
+};
+
+export type BookingErrors = Dict["booking"]["errors"];
+
+/**
+ * Schema mit übersetzten Fehlermeldungen. Wird im Client und nochmals in der
+ * Server Action geprüft, weil Server Actions auch per direktem POST erreichbar sind.
+ */
+export function makeBookingSchema(e: BookingErrors) {
+  return z.object({
+    locale: z.enum(LOCALES),
+    serviceType: z.enum(SERVICE_IDS, { message: e.service }),
+    sessionFormat: z.enum(SESSION_FORMATS, { message: e.format }),
+    date: z
+      .string()
+      .regex(/^\d{4}-\d{2}-\d{2}$/, e.date)
+      .refine((v) => {
+        const today = new Date();
+        today.setHours(0, 0, 0, 0);
+        return new Date(`${v}T00:00:00`) >= today;
+      }, e.pastDate),
+    time: z.string().regex(/^\d{2}:\d{2}$/, e.time),
+    name: z.string().trim().min(2, e.name).max(120),
+    email: z.email(e.email).max(180),
+    phone: z
+      .string()
+      .trim()
+      .min(6, e.phone)
+      .max(40)
+      .regex(/^[0-9+\s()/-]+$/, e.phoneFormat),
+    notes: z.string().trim().max(1000).optional().or(z.literal("")),
+    consent: z.literal(true, { message: e.consent }),
+  });
+}
+
+export type BookingInput = z.infer<ReturnType<typeof makeBookingSchema>>;
+
+export type BookingResult =
+  | { ok: true; reference: string }
+  | { ok: false; error: string; fieldErrors?: Record<string, string[]> };
+
+/** Fehlercodes aus der Postgres-Funktion in verständliche Sätze übersetzen. */
+export function translateDbError(message: string, e: BookingErrors): string {
+  if (message.includes("RATE_LIMIT")) return e.rateLimit;
+  if (message.includes("SLOT_TAKEN")) return e.slotTaken;
+  if (message.includes("SLOT_BLOCKED")) return e.slotBlocked;
+  if (message.includes("SLOT_UNAVAILABLE")) return e.slotUnavailable;
+  if (message.includes("PAST_DATE")) return e.pastDate;
+  return e.generic;
+}
+
+export function formatDate(iso: string, lang: Locale): string {
+  return new Date(`${iso}T00:00:00`).toLocaleDateString(DATE_TAGS[lang], {
+    weekday: "long",
+    day: "numeric",
+    month: "long",
+    year: "numeric",
+  });
+}

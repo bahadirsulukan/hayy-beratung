@@ -1,0 +1,71 @@
+import { Check } from "@phosphor-icons/react/dist/ssr";
+import { PRICING, ROUTES } from "@/lib/content";
+import { getDictionary } from "@/lib/i18n";
+import { getLang } from "@/lib/i18n/params";
+import { pageMetadata } from "@/lib/i18n/metadata";
+import PageHeader from "@/components/PageHeader";
+import CtaBand from "@/components/CtaBand";
+import Reveal from "@/components/Reveal";
+
+type Props = { params: Promise<{ lang: string }> };
+
+export async function generateMetadata({ params }: Props) {
+  const lang = await getLang(params);
+  const p = getDictionary(lang).pages.pricing;
+  return pageMetadata(lang, ROUTES.pricing, p.metaTitle, p.metaDescription);
+}
+
+export default async function PricingPage({ params }: Props) {
+  const lang = await getLang(params);
+  const d = getDictionary(lang);
+  const p = d.pages.pricing;
+
+  return (
+    <>
+      <PageHeader title={d.pricing.heading} intro={p.intro} />
+
+      <section className="px-5 py-16 lg:px-8 lg:py-24">
+        <div className="mx-auto max-w-4xl">
+          <div className="grid gap-5 md:grid-cols-2">
+            {PRICING.map((plan, i) => {
+              const t = d.pricing.plans[plan.id];
+              return (
+                <Reveal
+                  as="article"
+                  key={plan.id}
+                  delay={i * 80}
+                  className={`rounded-3xl bg-white p-8 lg:p-10 ${
+                    plan.featured ? "border-2 border-hayy-blue" : "border border-ink/8"
+                  }`}
+                >
+                  <h2 className="display text-2xl text-ink">{t.title}</h2>
+                  <p className="mt-1.5 text-[14.5px] text-muted">{t.duration}</p>
+                  <p className="display mt-6 text-5xl text-hayy-blue">{plan.price}</p>
+                  <ul className="mt-8 flex flex-col gap-3.5">
+                    {t.items.map((item) => (
+                      <li key={item} className="flex items-start gap-3">
+                        <Check size={18} weight="bold" className="mt-0.5 shrink-0 text-sage" aria-hidden />
+                        <span className="text-[15px] leading-relaxed text-ink/75">{item}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </Reveal>
+              );
+            })}
+          </div>
+
+          <dl className="mt-16 flex flex-col gap-8">
+            {d.pricing.notes.map((note, i) => (
+              <Reveal key={note.title} delay={i * 70}>
+                <dt className="display text-[21px] text-ink">{note.title}</dt>
+                <dd className="mt-2.5 max-w-[62ch] text-[16px] leading-relaxed text-muted">{note.text}</dd>
+              </Reveal>
+            ))}
+          </dl>
+        </div>
+      </section>
+
+      <CtaBand lang={lang} title={p.ctaTitle} text={p.ctaText} />
+    </>
+  );
+}

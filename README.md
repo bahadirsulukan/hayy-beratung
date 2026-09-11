@@ -1,36 +1,56 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# HAYY Beratung
 
-## Getting Started
-
-First, run the development server:
+Almanya'da Türkçe psikolojik danışmanlık. Next.js 16 + Tailwind v4 + Supabase.
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev      # http://localhost:3012
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Randevu sistemini aktifleştirme
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Site, Supabase kurulmadan da çalışır: `/randevu` sayfası otomatik olarak
+WhatsApp / telefon / e-posta kanallarına düşer. Gerçek takvimi açmak için:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1. **Supabase projesi oluşturun** (supabase.com, ücretsiz tier yeterli).
+2. **Şemayı yükleyin.** `supabase/schema.sql` dosyasının tamamını Supabase
+   SQL Editor'e yapıştırıp çalıştırın. Bu; tabloları, RLS politikalarını,
+   çift rezervasyonu engelleyen unique index'i ve iki RPC fonksiyonunu kurar.
+3. **`.env.local` oluşturun** (`.env.example`'ı kopyalayın):
 
-## Learn More
+   ```
+   NEXT_PUBLIC_SUPABASE_URL=https://xxxx.supabase.co
+   NEXT_PUBLIC_SUPABASE_ANON_KEY=eyJ...
+   RATE_LIMIT_SALT=<rastgele uzun bir değer>
+   NOTIFICATIONS_DRY_RUN=true
+   ```
 
-To learn more about Next.js, take a look at the following resources:
+4. `npm run dev` yeniden başlatın. `/randevu` artık 3 adımlı takvimi gösterir.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Çalışma saatleri
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+`schema.sql` varsayılan olarak Pazartesi-Cumartesi 10:00-19:00, 60 dakikalık
+slotlar kurar. Değiştirmek için `availability` tablosunu düzenleyin.
+Tek seferlik kapatmalar için `blocked_slots` tablosunu kullanın.
 
-## Deploy on Vercel
+## Güvenlik notları
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- Anonim kullanıcılar `appointments` tablosunu **okuyamaz ve doğrudan yazamaz**.
+  Kayıt yalnızca `create_appointment` adlı `security definer` fonksiyonu ile
+  yapılır; fonksiyon rate-limit, geçmiş tarih, kapalı slot ve çalışma saati
+  kontrollerini tek işlemde yapar.
+- Çift rezervasyon veritabanı seviyesinde `appointments_no_double_booking`
+  partial unique index'i ile engellenir.
+- Rate-limit saatte 5 talep. IP adresi ham olarak saklanmaz, `RATE_LIMIT_SALT`
+  ile SHA-256 hash'lenir.
+- Server Action'lar doğrudan POST ile de çağrılabildiği için tüm doğrulama
+  istemciden bağımsız olarak sunucuda zod ile tekrar yapılır.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Yapılacaklar
+
+- [ ] Ekip portreleri (`components/Team.tsx` ve `app/hakkimizda/page.tsx` içinde
+      `SK` / `MA` placeholder'ları)
+- [ ] Gerçek danışan yorumları (`TESTIMONIALS`, şu an placeholder)
+- [ ] Impressum ve Datenschutz metinlerinin avukat kontrolü
+- [ ] Phase 5: Resend e-posta + Twilio SMS/WhatsApp bildirimleri
+- [ ] Phase 4: `/admin` mobil PWA paneli
