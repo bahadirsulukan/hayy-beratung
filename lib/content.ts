@@ -12,20 +12,64 @@ export const BRAND = {
   instagramHandle: "@hayyberatung",
 };
 
-export const LOCATIONS = [
+/** Umsetzung der Website. Ist url gesetzt, wird der Name zum Link. */
+export const STUDIO = {
+  name: "Lukan Studio",
+  url: "",
+};
+
+export type LocationKey = "dreieich" | "mannheim";
+
+/**
+ * Präsenzorte. `weekdays` steuert, an welchen Tagen der Kalender diesen Ort
+ * überhaupt anbietet (1 = Montag … 6 = Samstag, wie bei Date.getDay()).
+ * Donnerstag ist Mannheim-Tag, an allen anderen Tagen ist Dreieich besetzt.
+ */
+export const LOCATIONS: {
+  key: LocationKey;
+  city: string;
+  street: string;
+  zip: string;
+  /** Hinweis im Gebäude, steht als eigene Zeile unter der Adresse. */
+  building: string;
+  weekdays: number[];
+  mapsQuery: string;
+}[] = [
   {
+    key: "dreieich",
     city: "Dreieich",
     street: "Robert-Bosch-Str. 5B",
     zip: "63303 Dreieich",
-    mapsUrl: "https://maps.google.com/?q=Robert-Bosch-Str.+5B,+63303+Dreieich",
+    building: "Gesundheitswelt, 3. Stock",
+    weekdays: [1, 2, 3, 5, 6],
+    mapsQuery: "Robert-Bosch-Str. 5B, 63303 Dreieich",
   },
   {
+    key: "mannheim",
     city: "Mannheim",
-    street: "Gryphiusweg 38",
-    zip: "68307 Mannheim",
-    mapsUrl: "https://maps.google.com/?q=Gryphiusweg+38,+68307+Mannheim",
+    street: "Rathenaustraße 17",
+    zip: "68165 Mannheim",
+    building: "Villa Eden",
+    weekdays: [4],
+    mapsQuery: "Rathenaustraße 17, 68165 Mannheim",
   },
 ];
+
+export const LOCATION_BY_KEY = Object.fromEntries(
+  LOCATIONS.map((l) => [l.key, l]),
+) as Record<LocationKey, (typeof LOCATIONS)[number]>;
+
+/** Satellitenansicht, weil die Praxen in größeren Gebäudekomplexen liegen. */
+export function mapEmbedUrl(query: string, lang: string): string {
+  return `https://maps.google.com/maps?q=${encodeURIComponent(query)}&t=k&z=18&hl=${lang}&output=embed`;
+}
+
+/** Routenplaner, ebenfalls mit Satellitenkarte. */
+export function mapDirectionsUrl(query: string): string {
+  return `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(
+    query,
+  )}&basemap=satellite`;
+}
 
 /** Pfade ohne Sprachpräfix. Mit localizedHref(lang, ROUTES.x) verlinken. */
 export const ROUTES = {
@@ -33,14 +77,16 @@ export const ROUTES = {
   services: "/danismanlik-alanlari",
   process: "/surec",
   about: "/hakkimizda",
-  pricing: "/ucretler",
   contact: "/iletisim",
+  pricing: "/ucretler",
   booking: "/randevu",
+  seminars: "/seminer",
   impressum: "/impressum",
   privacy: "/datenschutz",
 } as const;
 
-export const NAV_KEYS = ["services", "process", "about", "pricing", "contact"] as const;
+// Preise stehen bewusst HINTER Kontakt: erst erreichbar sein, dann abrechnen.
+export const NAV_KEYS = ["services", "process", "about", "contact", "pricing"] as const;
 export type NavKey = (typeof NAV_KEYS)[number];
 
 export type ServiceId =
@@ -72,36 +118,39 @@ export const SERVICES: Service[] = [
 
 export const SERVICE_IDS = SERVICES.map((s) => s.id) as [ServiceId, ...ServiceId[]];
 
-export type TeamKey = "serdar" | "melek";
+/**
+ * Serdar Külçür führt die Beratung und trägt die Website.
+ * Melek Atmaca Çakmak ist Kooperationspartnerin und erscheint deshalb
+ * ausschließlich auf "Hakkımızda", nicht auf der Startseite.
+ */
+export const FOUNDER = {
+  name: "Serdar Külçür",
+  photo: "/images/team/serdar-kulcur-portrait.jpg",
+  photoPosition: "50% 22%",
+};
 
-export const TEAM: {
-  key: TeamKey;
-  name: string;
-  initials: string;
-  photo: string;
-  photoPosition: string;
+export const PARTNER = {
+  name: "Melek Atmaca Çakmak",
+  photo: "/images/team/melek-atmaca-cakmak-portrait.jpg",
+  photoPosition: "50% 28%",
+};
+
+export type PlanId = "standart" | "ilk75" | "ilk100";
+
+/**
+ * Eine Sitzung dauert immer 50 Minuten. Das Erstgespräch ist länger, weil
+ * Kennenlernen und Planung Zeit brauchen, und ist empfohlen, nicht Pflicht.
+ */
+export const PRICING: {
+  id: PlanId;
+  minutes: number;
+  price: string;
+  /** Hervorgehoben: das empfohlene Erstgespräch. */
+  featured: boolean;
 }[] = [
-  {
-    key: "serdar",
-    name: "Serdar Külçür",
-    initials: "SK",
-    photo: "/images/team/serdar-kulcur-portrait.jpg",
-    photoPosition: "50% 30%",
-  },
-  {
-    key: "melek",
-    name: "Melek Atmaca Çakmak",
-    initials: "MA",
-    photo: "/images/team/melek-atmaca-cakmak-portrait.jpg",
-    photoPosition: "50% 30%",
-  },
-];
-
-export type PlanId = "standart" | "ilk";
-
-export const PRICING: { id: PlanId; price: string; featured: boolean }[] = [
-  { id: "standart", price: "100 €", featured: false },
-  { id: "ilk", price: "200 €", featured: true },
+  { id: "standart", minutes: 50, price: "120 €", featured: false },
+  { id: "ilk75", minutes: 75, price: "180 €", featured: true },
+  { id: "ilk100", minutes: 100, price: "240 €", featured: false },
 ];
 
 export const PROCESS_STEPS = ["01", "02", "03", "04"];

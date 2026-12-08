@@ -1,10 +1,13 @@
 import { z } from "zod";
-import { SERVICE_IDS } from "./content";
+import { LOCATION_BY_KEY, SERVICE_IDS, type LocationKey } from "./content";
 import { DATE_TAGS, LOCALES, type Locale } from "./i18n/config";
 import type { Dict } from "./i18n/dictionaries/tr";
 
 export const SESSION_FORMATS = ["online", "dreieich", "mannheim"] as const;
 export type SessionFormat = (typeof SESSION_FORMATS)[number];
+
+/** Die Städte sind nur bei Präsenzterminen relevant. */
+export const LOCATION_KEYS = ["dreieich", "mannheim"] as const;
 
 /** Orte heißen in allen Sprachen gleich. */
 export const FORMAT_LABELS: Record<SessionFormat, string> = {
@@ -12,6 +15,24 @@ export const FORMAT_LABELS: Record<SessionFormat, string> = {
   dreieich: "Dreieich",
   mannheim: "Mannheim",
 };
+
+/** Montag bis Samstag. Online ist an keinen Standort gebunden. */
+export const ONLINE_WEEKDAYS = [1, 2, 3, 4, 5, 6];
+
+/**
+ * An welchen Wochentagen dieser Ort überhaupt Termine anbietet.
+ * Donnerstag gehört Mannheim, die übrigen Werktage Dreieich.
+ * 0 = Sonntag, wie bei Date.getDay().
+ */
+export function allowedWeekdays(format: SessionFormat): number[] {
+  if (format === "online") return ONLINE_WEEKDAYS;
+  return LOCATION_BY_KEY[format as LocationKey].weekdays;
+}
+
+export function isOpenOn(format: SessionFormat, iso: string): boolean {
+  const weekday = new Date(`${iso}T00:00:00`).getDay();
+  return allowedWeekdays(format).includes(weekday);
+}
 
 export type BookingErrors = Dict["booking"]["errors"];
 

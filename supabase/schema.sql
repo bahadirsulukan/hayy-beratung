@@ -59,6 +59,37 @@ create table if not exists booking_rate_limits (
   window_start timestamptz not null default now()
 );
 
+-- ── Personal ────────────────────────────────────────────────────────────────
+-- Nur wer hier eingetragen ist, darf Termine und Anfragen sehen.
+-- "Eingeloggt" allein reicht bewusst NICHT: Ist in Supabase die öffentliche
+-- Registrierung offen, könnte sich sonst jeder ein Konto anlegen und alle
+-- Klientendaten lesen. Eintragen nur im SQL Editor (siehe Ende der Datei).
+
+create table if not exists staff (
+  user_id    uuid primary key references auth.users (id) on delete cascade,
+  created_at timestamptz not null default now()
+);
+
+alter table staff enable row level security;
+
+-- Jeder sieht höchstens seinen eigenen Eintrag. Schreiben nur per SQL Editor.
+drop policy if exists staff_self_read on staff;
+create policy staff_self_read on staff
+  for select to authenticated using (user_id = auth.uid());
+
+create or replace function is_staff()
+returns boolean
+language sql
+stable
+security definer
+set search_path = public
+as $$
+  select exists (select 1 from staff where user_id = auth.uid());
+$$;
+
+revoke all on function is_staff from public;
+grant execute on function is_staff to authenticated;
+
 -- ── RLS ─────────────────────────────────────────────────────────────────────
 
 alter table appointments        enable row level security;
@@ -79,18 +110,18 @@ drop policy if exists blocked_slots_read on blocked_slots;
 create policy blocked_slots_read on blocked_slots
   for select to anon, authenticated using (true);
 
--- Eingeloggte Beraterinnen und Berater sehen und verwalten alle Termine.
+-- Nur eingetragenes Personal (Tabelle staff) sieht und verwaltet Termine.
 drop policy if exists appointments_staff_all on appointments;
 create policy appointments_staff_all on appointments
-  for all to authenticated using (true) with check (true);
+  for all to authenticated using ((select is_staff())) with check ((select is_staff()));
 
 drop policy if exists availability_staff_write on availability;
 create policy availability_staff_write on availability
-  for all to authenticated using (true) with check (true);
+  for all to authenticated using ((select is_staff())) with check ((select is_staff()));
 
 drop policy if exists blocked_slots_staff_write on blocked_slots;
 create policy blocked_slots_staff_write on blocked_slots
-  for all to authenticated using (true) with check (true);
+  for all to authenticated using ((select is_staff())) with check ((select is_staff()));
 
 -- ── Buchungsfunktion ────────────────────────────────────────────────────────
 -- security definer: prüft Rate-Limit, Sperrzeiten und Verfügbarkeit und legt
@@ -224,10 +255,117 @@ $$;
 revoke all on function free_slots from public;
 grant execute on function free_slots to anon, authenticated;
 
--- ── Beispiel-Öffnungszeiten ─────────────────────────────────────────────────
--- Montag bis Samstag, 10:00-19:00. Nach Bedarf im Admin anpassen.
+-- ── Anfragen ────────────────────────────────────────────────────────────────
+-- Drei Formulare in einer Tabelle, damit der Admin-Bereich eine Liste hat:
+--   availability = Wunschtermin außerhalb des Kalenders (auch sonntags)
+--   seminar      = Seminaranfrage einer Einrichtung
+--   contact      = allgemeine Nachricht über das Kontaktformular
+
+create table if not exists requests (
+  id           uuid primary key default gen_random_uuid(),
+  kind         text not null check (kind in ('availability','seminar','contact')),
+  name         text not null,
+  email        text not null,
+  phone        text,
+  organization text,
+  participants text,
+  message      text not null,
+  status       text not null default 'new' check (status in ('new','done','archived')),
+  locale       text not null default 'tr',
+  created_at   timestamptz not null default now()
+);
+
+create index if not exists requests_status_idx on requests (status, created_at desc);
+
+alter table requests enable row level security;
+
+-- Anonyme Besucher dürfen Anfragen WEDER lesen NOCH direkt schreiben;
+-- das Anlegen läuft nur über create_request unten.
+drop policy if exists requests_staff_all on requests;
+create policy requests_staff_all on requests
+  for all to authenticated using ((select is_staff())) with check ((select is_staff()));
+
+create or replace function create_request(
+  p_kind         text,
+  p_name         text,
+  p_email        text,
+  p_phone        text,
+  p_organization text,
+  p_participants text,
+  p_message      text,
+  p_locale       text,
+  p_ip_hash      text
+) returns uuid
+language plpgsql
+security definer
+set search_path = public
+as $$
+declare
+  v_attempts int;
+  v_id       uuid;
+begin
+  -- Gleiches Rate-Limit wie bei Terminen: max. 5 pro Stunde je IP-Hash.
+  insert into booking_rate_limits (ip_hash, attempts, window_start)
+  values (p_ip_hash, 1, now())
+  on conflict (ip_hash) do update
+    set attempts     = case
+                         when booking_rate_limits.window_start < now() - interval '1 hour'
+                         then 1
+                         else booking_rate_limits.attempts + 1
+                       end,
+        window_start = case
+                         when booking_rate_limits.window_start < now() - interval '1 hour'
+                         then now()
+                         else booking_rate_limits.window_start
+                       end
+  returning attempts into v_attempts;
+
+  if v_attempts > 5 then
+    raise exception 'RATE_LIMIT' using errcode = 'P0001';
+  end if;
+
+  insert into requests (kind, name, email, phone, organization, participants, message, locale)
+  values (
+    p_kind, p_name, p_email,
+    nullif(p_phone, ''), nullif(p_organization, ''), nullif(p_participants, ''),
+    p_message, p_locale
+  )
+  returning id into v_id;
+
+  return v_id;
+end;
+$$;
+
+revoke all on function create_request from public;
+grant execute on function create_request to anon, authenticated;
+
+-- ── Öffnungszeiten ──────────────────────────────────────────────────────────
+-- 10:00-19:00, Raster 60 Minuten (50 Minuten Sitzung + 10 Minuten Puffer).
+--
+-- Donnerstag ist Mannheim-Tag: dann ist Dreieich zu und umgekehrt.
+-- Online ist an keinen Standort gebunden und läuft Montag bis Samstag.
+--
+-- Achtung: setzt die Zeiten auf diesen Stand zurück. Wenn im Admin bereits
+-- abweichende Zeiten gepflegt wurden, diesen Block nicht erneut ausführen.
+delete from availability;
+
 insert into availability (weekday, start_time, end_time, location, slot_minutes)
-select w, '10:00'::time, '19:00'::time, loc, 60
-from generate_series(1, 6) as w,
-     unnest(array['online','dreieich','mannheim']) as loc
-on conflict do nothing;
+select w, '10:00'::time, '19:00'::time, 'online', 60
+from generate_series(1, 6) as w;
+
+-- Dreieich: Montag, Dienstag, Mittwoch, Freitag, Samstag
+insert into availability (weekday, start_time, end_time, location, slot_minutes)
+select w, '10:00'::time, '19:00'::time, 'dreieich', 60
+from unnest(array[1, 2, 3, 5, 6]) as w;
+
+-- Mannheim: nur Donnerstag
+insert into availability (weekday, start_time, end_time, location, slot_minutes)
+values (4, '10:00'::time, '19:00'::time, 'mannheim', 60);
+
+-- ── Personal eintragen ──────────────────────────────────────────────────────
+-- Erst unter Authentication > Users den Benutzer anlegen, dann hier die
+-- E-Mail-Adresse einsetzen und NUR diesen Block ausführen:
+--
+--   insert into staff (user_id)
+--   select id from auth.users where email = 'name@beispiel.de'
+--   on conflict do nothing;

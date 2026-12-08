@@ -1,13 +1,13 @@
 export const tr = {
   meta: {
-    title: "HAYY Beratung | Almanya'da Türkçe Psikolojik Danışmanlık",
+    title: "HAYY Beratung | Almanya'da Türkçe Konuşan Psikolog",
     description:
-      "Dreieich ve Mannheim'da yüz yüze, Almanya'nın her yerinden online Türkçe psikolojik danışmanlık. Çift ve aile, çocuk ve genç, bireysel danışmanlık, kayıp ve yas, business coaching, hipnoz.",
+      "Psikolog Serdar Külçür ile Dreieich ve Mannheim'da yüz yüze, dünyanın her yerinden online Türkçe psikolojik destek. Çift ve aile, çocuk ve genç, bireysel danışmanlık, kayıp ve yas, business coaching, hipnoz.",
   },
 
   common: {
     booking: "Randevu Al",
-    whatsapp: "WhatsApp'tan yaz",
+    whatsapp: "WhatsApp ile iletişim",
     homeLabel: "HAYY Beratung, ana sayfa",
     openMenu: "Menüyü aç",
     closeMenu: "Menüyü kapat",
@@ -21,15 +21,15 @@ export const tr = {
     services: "Danışmanlık Alanları",
     process: "Süreç",
     about: "Hakkımızda",
-    pricing: "Ücretler",
     contact: "İletişim",
+    pricing: "Ücretler",
   },
 
   hero: {
-    before: "Almanya'da",
-    highlight: "Türkçe",
-    after: "psikolojik danışmanlık",
-    sub: "Dreieich ve Mannheim'da yüz yüze, Almanya'nın her yerinden online. Kendinizi rahat hissedeceğiniz bir alan.",
+    before: "Duygularınızı",
+    highlight: "tercüme etmeden",
+    after: "anlatın",
+    sub: "Psikolog Serdar Külçür ile Dreieich ve Mannheim'da yüz yüze, dünyanın her yerinden online görüşme imkânı.",
     secondary: "Danışmanlık Alanları",
     alt: "HAYY Beratung danışmanlık odası: yumuşak gün ışığında karşılıklı iki koltuk",
   },
@@ -38,93 +38,111 @@ export const tr = {
     "VFP üyesi",
     "Moodist Hastanesi iş birliği",
     "Dreieich ve Mannheim",
-    "Türkçe, Almanca, İngilizce",
+    "Türkçe ve İngilizce",
   ],
 
   services: {
     eyebrow: "Danışmanlık Alanları",
     heading: "Size nasıl destek olabiliriz?",
-    link: "Tüm danışmanlık alanlarını incele",
+    link: "Tüm danışmanlık alanlarını inceleyin",
     items: {
       "cift-aile": {
         title: "Çift, Evlilik ve Aile Danışmanlığı",
-        text: "İletişimin tıkandığı, güvenin zedelendiği dönemlerde birlikte yol alıyoruz. Amaç kimin haklı olduğunu bulmak değil, birbirinizi yeniden duyabilmeniz.",
+        text: "İletişimin güçleştiği ve güvenin zedelendiği dönemlerde çiftlere ve ailelere profesyonel destek sunulur. Amaç, tarafların haklılığını belirlemek değil, karşılıklı anlayışı yeniden tesis etmektir.",
         detail:
-          "Çoğu çift bize tartışmaların içeriğinden çok, tartışma biçiminden yorulmuş olarak geliyor. Aynı konu farklı kelimelerle tekrar tekrar dönüyor ve iki taraf da anlaşılmadığını hissediyor. Görüşmelerde bu döngüyü birlikte görünür kılıyor, hangi noktada koptuğunuzu tespit ediyoruz. Gerektiğinde ayrı ayrı da görüşüyoruz. Almanya'da büyümüş bir eş ile Türkiye'de büyümüş bir eşin beklentileri arasındaki farkı da konuşmanın parçası yapıyoruz.",
+          "Çiftlerin önemli bir kısmı, tartışmaların içeriğinden çok tartışma biçiminin yarattığı yıpranma nedeniyle danışmanlığa başvurur. Aynı konuların farklı biçimlerde tekrarlanması, her iki tarafta da anlaşılmama hissi doğurur. Görüşmelerde bu döngü görünür kılınır ve ilişkideki kopukluğun hangi noktada başladığı tespit edilir. Gerekli görüldüğünde taraflarla ayrı görüşmeler de yapılır. Almanya'da ve Türkiye'de yetişmiş eşlerin farklı beklentileri de sürecin bir parçası olarak ele alınır.",
         forWhom: [
-          "Aynı tartışmayı defalarca yaşıyorsanız",
-          "Güven bir olayla zedelendiyse",
-          "Ayrılık ve devam etme arasında kararsızsanız",
-          "Çocuk yetiştirme konusunda anlaşamıyorsanız",
-          "Ailelerin ilişkiye müdahalesi sizi yoruyorsa",
+          "Benzer tartışmaları sıklıkla yaşıyorsanız",
+          "İlişkinizde güven zedelendiyse",
+          "İlişkinizin geleceği konusunda karar vermekte güçlük çekiyorsanız",
+          "Çocuk yetiştirme konusunda ortak bir tutum geliştiremiyorsanız",
+          "Aile büyüklerinin ilişkinize müdahalesi sizi zorluyorsa",
         ],
       },
       "cocuk-genc": {
         title: "Çocuk ve Genç Danışmanlığı",
-        text: "Okul, akran ilişkileri ve iki kültür arasında büyümenin getirdiği zorluklarda çocuğunuza ve size rehberlik.",
+        text: "Okul, akran ilişkileri ve iki kültür arasında büyümenin getirdiği güçlüklerde çocuklara, gençlere ve ebeveynlere rehberlik sunulur.",
         detail:
-          "Almanya'da büyüyen çocuklar evde ve okulda iki farklı dünya arasında gidip geliyor. Bu bazen zenginlik, bazen yorucu bir yük olabiliyor. Melek Hanım çocuk ve gençlerle yaşlarına uygun bir dille çalışıyor; küçük yaşlarda oyun ve resim üzerinden, ergenlikte doğrudan konuşarak. Ebeveynleri sürecin dışında bırakmıyoruz, düzenli aralıklarla sizinle de görüşüyoruz.",
+          "Almanya'da büyüyen çocuklar, ev ve okul ortamında iki farklı kültürel çerçeve arasında yaşar. Bu durum bir zenginlik olabileceği gibi, zaman zaman ciddi bir yüke de dönüşebilir. Çocuklar ve gençlerle yaşlarına uygun yöntemlerle çalışılır: küçük yaşlarda oyun ve resim aracılığıyla, ergenlik döneminde ise doğrudan görüşmeler yoluyla. Ebeveynler sürece dâhil edilir ve düzenli aralıklarla kendileriyle de görüşülür.",
         forWhom: [
-          "Okul başarısı beklenmedik şekilde düştüyse",
+          "Çocuğunuzun okul başarısında belirgin bir düşüş varsa",
           "Çocuğunuz içine kapandıysa ya da öfke patlamaları yaşıyorsa",
-          "Akran zorbalığı şüpheniz varsa",
-          "Ergenlikte iletişim tamamen koptuysa",
+          "Akran zorbalığından şüpheleniyorsanız",
+          "Ergenlik döneminde iletişim ciddi biçimde zayıfladıysa",
           "Ailede ayrılık, taşınma ya da kayıp yaşandıysa",
         ],
       },
       business: {
         title: "Business Coaching",
-        text: "Kariyer kararları, tükenmişlik ve iş yerindeki iletişim sorunlarında yapılandırılmış destek.",
+        text: "Kariyer kararları, tükenmişlik ve iş yerindeki iletişim sorunlarında yapılandırılmış bir destek sunulur.",
         detail:
-          "Serdar Bey uzun yıllar çok uluslu şirketlerde yöneticilik yaptı. Bu yüzden coaching görüşmelerinde iş dünyasının dilini ayrıca açıklamanız gerekmiyor. Kariyer geçişleri, ekip yönetimi, Alman iş kültürüne uyum ve tükenmişliğin erken sinyalleri üzerine yapılandırılmış bir çalışma yürütüyoruz.",
+          "Serdar Külçür uzun yıllar çok uluslu şirketlerde yöneticilik yapmıştır. Bu deneyim sayesinde coaching görüşmelerinde iş dünyasının dinamikleri doğru biçimde değerlendirilir. Kariyer geçişleri, ekip yönetimi, Alman iş kültürüne uyum ve tükenmişliğin erken sinyalleri üzerine yapılandırılmış bir çalışma yürütülür.",
         forWhom: [
-          "İş değişikliği düşünüyor ama karar veremiyorsanız",
-          "Pazartesi sabahları giderek ağırlaşıyorsa",
-          "Ekip içinde sürekli çatışma yaşıyorsanız",
-          "Alman iş kültürüne uyumda zorlanıyorsanız",
+          "İş değişikliği düşünüyor ancak karar veremiyorsanız",
+          "İş hayatı sizin için giderek ağır bir yük hâline geldiyse",
+          "Ekip içinde süregelen çatışmalar yaşıyorsanız",
+          "Alman iş kültürüne uyum sağlamakta güçlük çekiyorsanız",
           "Kendi işinizi kurma fikrini netleştirmek istiyorsanız",
         ],
       },
       yas: {
         title: "Kayıp ve Yas Danışmanlığı",
-        text: "Bir yakınınızı, bir ilişkiyi ya da memleketinizi kaybetmenin ardından gelen süreçte yalnız kalmayın. Yasın kendi hızı vardır, biz o hıza saygı duyarız.",
+        text: "Bir yakının, bir ilişkinin ya da memleketin kaybının ardından gelen süreçte profesyonel destek sunulur. Her yas sürecinin kendine özgü bir seyri vardır ve bu seyre saygı gösterilir.",
         detail:
-          "Yas sadece ölümle gelmiyor. Bir ilişkinin bitişi, sağlığın kaybı ya da geride bırakılan bir memleket de yas sürecidir. Gurbette yaşanan kayıpların ayrı bir zorluğu var: cenazeye yetişememek, tanıdık ritüellerden uzak kalmak, çevrenizde acınızı paylaşacak kimseyi bulamamak. Bu görüşmelerde acele ettirilmezsiniz. Amaç unutmak değil, kayıpla birlikte yaşamayı öğrenmek.",
+          "Yas yalnızca ölümle gelmez. Bir ilişkinin sona ermesi, sağlığın kaybı ya da geride bırakılan bir memleket de birer yas sürecidir. Gurbette yaşanan kayıpların kendine özgü bir ağırlığı vardır: cenazeye katılamamak, alışılmış ritüellerden uzak kalmak, acıyı paylaşabilecek bir çevrenin bulunmaması. Bu görüşmelerde süreç sizin hızınıza göre ilerler. Amaç, kaybı unutmak değil, kayıpla birlikte yaşamayı öğrenmektir.",
         forWhom: [
           "Yakınınızı kaybettiyseniz",
-          "Cenazeye yetişemediyseniz",
-          "Uzun süredir devam eden bir boşluk hissi varsa",
-          "Boşanma ya da ayrılık sonrası toparlanamıyorsanız",
+          "Bir yakınınızın cenazesine katılamadıysanız",
+          "Uzun süredir devam eden bir boşluk hissi yaşıyorsanız",
+          "Boşanma ya da ayrılığın ardından toparlanmakta güçlük çekiyorsanız",
           "Göç sonrası geride bıraktıklarınızın yasını tutuyorsanız",
         ],
       },
       bireysel: {
         title: "Bireysel Danışmanlık ve Koçluk",
-        text: "Kaygı, stres, özgüven ve hayat kararları üzerine birebir çalışma. Kendinizi daha iyi tanımak için ayrılmış bir saat.",
+        text: "Kaygı, stres, özgüven ve önemli yaşam kararları üzerine birebir çalışma. Görüşmeler, kendinizi daha iyi tanımanız için size ayrılmış bir zaman sunar.",
         detail:
-          "Bazen sorunun ne olduğunu tam adlandıramazsınız, sadece bir şeylerin yolunda gitmediğini hissedersiniz. Bireysel görüşmeler tam da bunun için var. Haftanın içinde yalnızca size ayrılmış, kimseye hesap vermeden düşünebileceğiniz bir saat. Kaygı, stres yönetimi, özgüven, sınır koyabilme ve büyük hayat kararları en sık çalıştığımız konular.",
+          "Kimi zaman yaşanan güçlük net olarak adlandırılamaz; yalnızca bir şeylerin yolunda gitmediği hissedilir. Bireysel görüşmeler, bu durumları yapılandırılmış bir çerçevede ele almak için size ayrılmış bir zaman sunar. Kaygı, stres yönetimi, özgüven, sınır koyabilme ve önemli yaşam kararları en sık çalışılan konular arasındadır.",
         forWhom: [
-          "Sürekli bir tedirginlik halindeyseniz",
-          "Hayır demekte zorlanıyorsanız",
-          "Büyük bir karar önünüzde duruyorsa",
-          "Kendinizi tanımak için alan istiyorsanız",
-          "Almanya'da yalnız hissediyorsanız",
+          "Sürekli bir kaygı ve tedirginlik hissediyorsanız",
+          "Sınır koymakta güçlük çekiyorsanız",
+          "Önemli bir karar aşamasındaysanız",
+          "Kendinizi daha yakından tanımak istiyorsanız",
+          "Almanya'da kendinizi yalnız hissediyorsanız",
         ],
       },
       hipnoz: {
         title: "Hipnoz",
         text: "Uyku düzeni, sınav kaygısı ve alışkanlıklar üzerine hipnoz destekli çalışma.",
         detail:
-          "Hipnoz, filmlerde gösterildiği gibi kontrolü kaybetmek değildir. Derin bir gevşeme ve odaklanma halidir; her an neler olduğunun farkındasınızdır ve istemediğiniz hiçbir şeyi yapmazsınız. Serdar Bey sertifikalı hipnoterapist olarak özellikle uyku düzeni, sınav ve sunum kaygısı, alışkanlık değişimi konularında bu yöntemi destekleyici olarak kullanıyor.",
+          "Hipnoz, sanıldığının aksine kontrolün kaybedildiği bir durum değildir. Derin bir gevşeme ve odaklanma hâlidir; süreç boyunca bilinciniz açıktır ve iradeniz dışında hiçbir şey gerçekleşmez. Serdar Külçür, uzman hipnoterapist olarak bu yöntemi özellikle uyku düzeni, sınav ve sunum kaygısı ile alışkanlık değişimi konularında destekleyici biçimde kullanır.",
         forWhom: [
-          "Uykuya dalmakta zorlanıyorsanız",
-          "Sınav ya da sunum öncesi kilitleniyorsanız",
+          "Uykuya dalmakta güçlük çekiyorsanız",
+          "Sınav ya da sunum öncesinde yoğun kaygı yaşıyorsanız",
           "Bir alışkanlığı bırakmak istiyorsanız",
-          "Yoğun beden gerginliği yaşıyorsanız",
-          "Gevşemeyi öğrenmek istiyorsanız",
+          "Yoğun bedensel gerginlik yaşıyorsanız",
+          "Gevşeme tekniklerini öğrenmek istiyorsanız",
         ],
       },
     },
+  },
+
+  // Übernommen von hayyberatung.de ("Neden Biz?"), sprachlich gestrafft.
+  whyUs: {
+    eyebrow: "Neden HAYY Beratung",
+    heading: "Anadilinizde, kültürünüzü açıklamak zorunda kalmadan",
+    text: "Almanya'da yaşayan Türkçe konuşan bireylerin kültürel hassasiyetlerini ve ihtiyaçlarını gözeterek güvenilir bir psikolojik destek sunuyoruz. Danışanlarımızın duygusal ve zihinsel süreçlerini daha sağlıklı yönetebilmeleri için bireysel çözümler geliştirirken, görüşmeler boyunca kendilerini rahat ve güvende hissetmelerini önemsiyoruz. Dil bariyerini ortadan kaldırarak anadilinizde destek almanın sağladığı güven ortamını oluşturuyoruz.",
+    link: "Hakkımızda",
+    benefits: [
+      {
+        title: "Zorluklarla baş etme becerinizi güçlendirir",
+        text: "Herkes hayatında zorluklarla karşılaşır; ancak bunların üstesinden gelmek her zaman kolay olmaz. Psikolojik destek; stres, kaygı veya ilişkisel sorunlarla baş etme becerilerinizi geliştirmenize yardımcı olur.",
+      },
+      {
+        title: "Duygusal sağlığı ve kişisel gelişimi destekler",
+        text: "Duygusal sağlığınıza önem vermek yaşam kalitenizi artırır. Profesyonel bir destekle kendinizi daha iyi tanıyabilir, güçlü yönlerinizi keşfedebilir ve kişisel hedeflerinize ulaşmak için sağlam adımlar atabilirsiniz.",
+      },
+    ],
   },
 
   process: {
@@ -133,108 +151,109 @@ export const tr = {
     steps: [
       {
         title: "Randevu",
-        text: "Formu doldurun ya da WhatsApp'tan yazın. Talebinizi aldıktan sonra size dönüş yapıyoruz.",
+        text: "Size uygun gün ve saati çevrim içi takvim üzerinden seçebilir ya da WhatsApp aracılığıyla randevu talep edebilirsiniz. Randevunuz onaylandığında tarafınıza bilgi verilir.",
       },
       {
         title: "İlk Görüşme",
-        text: "Tanışma görüşmesinde ihtiyacınızı birlikte netleştirir, size özel bir plan çıkarırız.",
+        text: "Tanışma görüşmesinde ihtiyacınız birlikte netleştirilir ve size özel bir çalışma planı oluşturulur.",
       },
       {
         title: "Çalışma",
-        text: "Düzenli seanslarla ilerleriz. Her seans 50 dakika, tamamen size ayrılmış bir zaman.",
+        text: "Süreç, düzenli seanslarla sürdürülür. Her seans 50 dakika sürer.",
       },
       {
         title: "Hedefe Ulaşma",
-        text: "Kendinizi daha iyi hissettiğinizde süreci birlikte sonlandırırız. Kapı her zaman açık kalır.",
+        text: "Belirlenen hedeflere ulaşıldığında süreç ortak kararla sonlandırılır. İhtiyaç duymanız hâlinde yeniden destek almanız her zaman mümkündür.",
       },
     ],
     details: [
       {
         title: "Görüşmeler ne kadar sürer?",
-        text: "Standart seans 50 dakika, ilk görüşme 100 dakikadır. İlk görüşmenin uzun olmasının sebebi, sizi tanımak ve süreci birlikte planlamak için yeterli zamana ihtiyaç duymamızdır.",
+        text: "Her seans sabit olarak 50 dakikadır. İlk görüşme 75 veya 100 dakika olarak planlanır; sizi tanımak ve süreci birlikte kurgulamak daha fazla zaman gerektirdiği için bu görüşme uzun tutulur. Çift, evlilik ve aile danışmanlığında ilk görüşme 100 dakikadır. İhtiyaç hâlinde daha uzun süreli seanslar da planlanabilir.",
       },
       {
         title: "Kaç seans gerekir?",
-        text: "Bu tamamen konuya ve size bağlı. Bazı danışanlar için dört ya da beş görüşme yeterli oluyor, bazı süreçler aylara yayılıyor. İlk görüşmenin sonunda size dürüst bir tahmin veriyoruz ve hiçbir zaman gereğinden fazla seans önermiyoruz.",
+        text: "Seans sayısı, ele alınan konuya ve kişiye göre değişir. Bazı danışanlar için dört ila beş görüşme yeterli olurken, bazı süreçler birkaç aya yayılabilir. İlk görüşmenin sonunda tarafınıza gerçekçi bir değerlendirme sunulur; gereğinden fazla seans önerilmez.",
       },
       {
         title: "Online mı, yüz yüze mi?",
-        text: "İkisi de mümkün. Dreieich ve Mannheim ofislerimizde yüz yüze görüşebilir, Almanya'nın herhangi bir yerinden online katılabilirsiniz. Online görüşmeler için şifreli bir video bağlantısı kullanıyoruz.",
+        text: "Her iki seçenek de mümkündür. Görüşmeler Dreieich ve Mannheim ofislerimizde yüz yüze ya da dünyanın herhangi bir yerinden online olarak gerçekleştirilebilir. Online görüşmelerde şifreli bir video bağlantısı kullanılır.",
       },
       {
-        title: "Konuştuklarımız gizli kalır mı?",
-        text: "Evet. Görüşmelerde paylaştığınız her şey mesleki sır kapsamındadır ve üçüncü kişilerle paylaşılmaz. Çift ve aile görüşmelerinde ayrı yapılan konuşmaların gizliliği de korunur.",
+        title: "Görüşmelerin gizliliği nasıl sağlanır?",
+        text: "Paylaşımlarınızın gizliliğine en yüksek düzeyde önem verilir. Kimliğiniz ve anlattıklarınız hiçbir kurum veya kişiyle paylaşılmaz; görüşmelerde konuşulan her şey mesleki sır kapsamındadır. Çift ve aile görüşmelerinde ayrı yapılan konuşmaların gizliliği de korunur.",
+      },
+      {
+        title: "Online görüşme için randevu nasıl alınır?",
+        text: "Randevu sayfasından size uygun gün ve saati seçmeniz yeterlidir. Ardından Serdar Külçür sizi bizzat arayarak kısa bir ön görüşme yapar ve randevunuzu oluşturur. Seans ücretinin ödenmesiyle işlemler tamamlanır ve görüşmeniz belirlenen gün ve saatte gerçekleşir.",
       },
     ],
   },
 
-  team: {
-    heading: "Anadilinizde konuşabileceğiniz iki isim",
-    intro:
-      "Dili tercüme etmeden, kültürü açıklamak zorunda kalmadan anlatabilmek süreci baştan kolaylaştırır.",
-    link: "Ekibi ve yaklaşımımızı tanı",
-    members: {
-      serdar: {
-        role: "Psikolojik Danışman, Çift ve Evlilik Danışmanı, Hipnoterapist",
-        bio: "Uzun yıllar çok uluslu şirketlerde çalıştıktan sonra danışmanlığa yöneldi. 2013'ten beri Frankfurt'ta yaşıyor. İstanbul Üniversitesi mezunu, Barcelona'da MBA yaptı ve halen psikoloji okuyor. Kültürler arası deneyimini danışmanlık odasına taşıyor.",
-        credentials: ["VFP üyesi", "Moodist Akademi Almanya temsilcisi"],
-      },
-      melek: {
-        role: "Uzman Pedagog, Çocuk, Genç ve Aile Danışmanı",
-        bio: "Goethe Üniversitesi Frankfurt'ta Eğitim Bilimleri yüksek lisansını tamamladı. Çocuk ve gençlerle hümanist bir yaklaşımla çalışıyor. Çalışma ilkesi net: insanın şifası yine insandır.",
-        credentials: ["M.A. Eğitim Bilimleri, Goethe Universität"],
-      },
-    },
-  },
-
-  testimonials: {
-    heading: "Danışanlarımız ne söylüyor?",
-    intro:
-      "İsimler danışanlarımızın izniyle kısaltılmıştır. Anlatılanlar kişiseldir, herkesin süreci kendine özeldir.",
-    // PLATZHALTER. Vor dem Livegang durch echte, schriftlich freigegebene
-    // Stimmen ersetzen. Erfundene Kundenstimmen sind nach UWG unzulässig.
-    items: [
-      { initials: "AY", name: "Ayşe Y.", role: "Çift danışmanlığı, Frankfurt", text: "Yıllardır aynı tartışmayı yaşıyorduk. Burada ilk kez birbirimizi suçlamadan konuşabildik. Altı görüşme sonunda evdeki hava değişti." },
-      { initials: "MK", name: "Murat K.", role: "Bireysel danışmanlık, Mannheim", text: "Almanca terapiye gitmeyi denedim ama duygularımı tercüme etmek çok yorucuydu. Anadilimde konuşabilmek her şeyi kolaylaştırdı." },
-      { initials: "SD", name: "Sevda D.", role: "Çocuk danışmanlığı, Darmstadt", text: "Oğlum okulda içine kapanmıştı. Melek Hanım hem onunla hem bizimle ayrı ayrı çalıştı. Şimdi tekrar anlatıyor." },
-      { initials: "EÖ", name: "Emre Ö.", role: "Kayıp ve yas, online", text: "Babamı kaybettim ve cenazeye yetişemedim. Burada acele ettirilmedim, bu benim için en önemlisiydi." },
-      { initials: "ZT", name: "Zeynep T.", role: "Business coaching, online", text: "İş değiştirmeli miyim diye iki yıldır düşünüyordum. Dört görüşmede kafamdaki karmaşa düzene girdi." },
-      { initials: "HA", name: "Hakan A.", role: "Hipnoz, Dreieich", text: "Uyku sorunum için hipnoz denedim, açıkçası şüpheliydim. Üçüncü seanstan sonra gece boyunca uyuyabiliyorum." },
-      { initials: "NB", name: "Nurcan B.", role: "Bireysel danışmanlık, online", text: "Online görüşüyoruz çünkü küçük bir şehirde oturuyorum. Yüz yüzeden farkı olmadı, aynı samimiyet var." },
-      { initials: "CA", name: "Cem A.", role: "İlk görüşme, Frankfurt", text: "Randevu almak çok kolaydı, aynı gün dönüş yaptılar. Beklemek zorunda kalmamak o an çok iyi geldi." },
-      { initials: "FE", name: "Fatma E.", role: "Aile danışmanlığı, Mannheim", text: "Kayınvalidemle yaşadığımız gerginlik evliliğimi bitiriyordu. Aile görüşmelerinde sınır koymayı öğrendik." },
-    ],
+  founder: {
+    eyebrow: "Kurucu",
+    heading: "Serdar Külçür",
+    role: "Psikolog · Çift ve Evlilik Terapisti · Uzman Hipnoterapist",
+    lead: "Almanya'da yaşayan bir birey olarak, burada karşılaştığınız kültürel, ekonomik ve toplumsal sorunları çok iyi anlıyorum. Bu, sizi daha iyi anlamamı ve sizin için etkili çözümler üretmemi sağlıyor.",
+    link: "Serdar Külçür'ü ve yaklaşımını tanıyın",
+    photoAlt: "Serdar Külçür, HAYY Beratung kurucusu",
   },
 
   pricing: {
     eyebrow: "Şeffaf Fiyatlandırma",
     heading: "Seans ücretleri",
-    note: "Nakit, PayPal veya havale ile ödeme. Randevunuzu en geç 48 saat öncesinden iptal edebilirsiniz.",
+    note: "Nakit, PayPal veya banka havalesi ile ödeme yapılabilir. Randevunuzu en geç 48 saat öncesine kadar ücretsiz iptal edebilirsiniz.",
     link: "Ödeme ve iptal koşullarının tamamı",
+    recommended: "Önerilen",
     plans: {
       standart: {
-        title: "Standart Seans",
+        title: "Seans",
         duration: "50 dakika",
-        items: ["Yüz yüze ya da online", "Bireysel, çift veya aile", "Seans sonunda kısa değerlendirme"],
+        items: [] as string[],
       },
-      ilk: {
+      ilk75: {
         title: "İlk Görüşme",
-        duration: "100 dakika",
-        items: ["Detaylı tanışma ve ihtiyaç analizi", "Size özel süreç planı", "Uygun danışman yönlendirmesi"],
+        duration: "75 dakika",
+        items: [
+          "Tanışma ve ihtiyaç analizi",
+          "Size özel süreç planı",
+          "Gerekli görüşme sayısına ilişkin gerçekçi bir değerlendirme",
+        ],
       },
+      ilk100: {
+        title: "Genişletilmiş İlk Görüşme",
+        duration: "100 dakika",
+        items: [
+          "Çift ve aile görüşmeleri için önerilir",
+          "Taraflarla ayrı görüşmelere de zaman ayrılır",
+          "Detaylı geçmiş değerlendirmesi",
+        ],
+      },
+    },
+    firstSession: {
+      title: "İlk görüşme zorunlu değil, önerilir",
+      text: "Sürece doğrudan 50 dakikalık bir seansla başlamanız mümkündür. Bununla birlikte ilk görüşmeyi öneriyoruz: Kapsamlı bir ilk görüşmede çalışma hedeflerinin netleştirilmesi, sürecin daha verimli ve odaklı ilerlemesini sağlar. Görüşmenin sonunda somut bir çalışma planı ve gerekli seans sayısına ilişkin gerçekçi bir değerlendirme sunulur. Sürece devam etme yükümlülüğünüz bulunmamaktadır.",
     },
     notes: [
       {
-        title: "Kasa ödemesi var mı?",
-        text: "Hayır. Psikolojik danışmanlık ve koçluk hizmetleri gesetzliche Krankenkasse tarafından karşılanmaz, ödemeler doğrudan size aittir. Bu, randevu için aylarca beklemenize gerek olmaması anlamına da geliyor.",
+        title: "Sağlık sigortası ücreti karşılıyor mu?",
+        text: "Hayır. Seans ücretleri ne yasal ne de özel sağlık sigortası (Krankenkasse) tarafından karşılanır; ücretler doğrudan danışan tarafından ödenir. Bu sayede uzun bekleme süreleri olmaksızın randevu alabilirsiniz.",
       },
       {
         title: "Ödeme nasıl yapılır?",
-        text: "Nakit, PayPal veya banka havalesi ile ödeyebilirsiniz. Ödeme genellikle seans sonunda alınır, uzun süreli süreçlerde aylık toplu fatura da mümkündür.",
+        text: "Yüz yüze seanslarda ücret, seans sonunda nakit olarak ödenir; PayPal veya banka havalesi ile ödeme de mümkündür. Online seanslarda randevu, seans ücretinin önceden ödenmesiyle kesinleşir. Uzun süreli süreçlerde aylık toplu fatura düzenlenebilir.",
       },
       {
-        title: "İptal koşulu nedir?",
-        text: "Randevunuzu en geç 48 saat öncesinden iptal ederseniz herhangi bir ücret alınmaz. Daha geç iptallerde ve gelinmeyen randevularda seans ücretinin tamamı fatura edilir.",
+        title: "İptal koşulları nelerdir?",
+        text: "Randevunuzu en geç 48 saat (2 gün) öncesine kadar yazılı olarak iptal etmeniz hâlinde herhangi bir ücret alınmaz. Bu süreden sonra yapılan iptallerde veya randevuya gelinmemesi durumunda, kaza ve hastalık gibi durumlar hariç olmak üzere seans ücretinin tamamı fatura edilir.",
+      },
+      {
+        title: "Çift ve aile danışmanlığında ilk görüşme ne kadar sürer?",
+        text: "Çift, evlilik ve aile danışmanlığında ilk görüşme 100 dakika olarak planlanır. Bu süre, taraflarla hem birlikte hem de ayrı ayrı görüşmeye imkân tanır.",
+      },
+      {
+        title: "Daha uzun seanslar mümkün mü?",
+        text: "Evet. İhtiyaç hâlinde daha uzun süreli seanslar planlanabilir. Seansın süresi, randevu öncesinde sizinle birlikte belirlenir.",
       },
     ],
   },
@@ -242,54 +261,166 @@ export const tr = {
   faq: {
     heading: "En çok sorulan sorular",
     intro:
-      "İlk kez danışmanlık alacak olanların en sık merak ettikleri. Aradığınızı bulamazsanız yazın, memnuniyetle cevaplarız.",
-    link: "Başka bir sorum var",
+      "Danışmanlık sürecine ilişkin en sık sorulan sorular aşağıda yanıtlanmıştır. Sorunuzun yanıtını bulamamanız hâlinde bizimle iletişime geçebilirsiniz.",
+    link: "Diğer sorularınız için iletişime geçin",
     items: [
-      { id: 1, icon: "👋", iconPosition: "left" as const, question: "İlk görüşmede ne oluyor?", answer: "Tanışıyoruz ve sizi dinliyoruz. Hiçbir şeye karar vermek ya da her şeyi anlatmak zorunda değilsiniz." },
-      { id: 2, question: "Görüşmeler gerçekten Türkçe mi?", answer: "Evet, tamamen Türkçe. İsterseniz Almanca ya da İngilizce de görüşebiliriz." },
-      { id: 3, question: "Kaç görüşme gerekir?", answer: "Bazen dört beş görüşme yetiyor, bazen süreç aylara yayılıyor. İlk görüşmenin sonunda size dürüst bir tahmin veriyoruz." },
-      { id: 4, icon: "🔒", iconPosition: "right" as const, question: "Konuştuklarımız gizli kalıyor mu?", answer: "Evet. Paylaştığınız her şey mesleki sır kapsamında ve kimseyle paylaşılmıyor." },
-      { id: 5, question: "Krankenkasse ödüyor mu?", answer: "Hayır, ücret size ait. Bunun iyi tarafı, randevu için aylarca beklemenize gerek olmaması." },
-      { id: 6, question: "Eşim gelmek istemiyor, tek başıma gelebilir miyim?", answer: "Tabii ki. Tek kişinin değişmesi bile ilişkideki dengeyi değiştirebiliyor." },
-      { id: 7, icon: "💻", iconPosition: "left" as const, question: "Online görüşme de aynı işe yarıyor mu?", answer: "Çoğu konuda evet. Almanya'nın her yerinden katılabilir, yolda zaman kaybetmezsiniz." },
+      {
+        id: 1,
+        icon: "process",
+        question: "Danışmanlık süreci nasıl işler?",
+        answer:
+          "Süreç dört adımdan oluşur: randevunun oluşturulması, ihtiyaçların netleştirildiği ilk görüşme, 50 dakikalık düzenli seanslar ve hedeflere ulaşıldığında sürecin ortak kararla sonlandırılması.",
+      },
+      {
+        id: 2,
+        icon: "meeting",
+        question: "İlk görüşmede neler yapılır?",
+        answer:
+          "İlk görüşmede tanışma gerçekleşir ve ihtiyaçlarınız ayrıntılı olarak değerlendirilir. Bu aşamada herhangi bir karar vermeniz beklenmez. Görüşmenin sonunda size somut bir çalışma planı sunulur.",
+      },
+      {
+        id: 3,
+        icon: "language",
+        question: "Görüşmeler hangi dilde yapılır?",
+        answer: "Danışmanlık dilimiz Türkçedir. Talep edilmesi hâlinde danışmanlık hizmeti İngilizce olarak da sunulmaktadır.",
+      },
+      {
+        id: 4,
+        icon: "duration",
+        question: "Bir seans ne kadar sürer?",
+        answer:
+          "Her seans sabit olarak 50 dakikadır. İlk görüşme, kapsamına göre 75 veya 100 dakika olarak planlanır.",
+      },
+      {
+        id: 5,
+        icon: "privacy",
+        question: "Görüşmelerde paylaşılan bilgiler gizli tutulur mu?",
+        answer:
+          "Evet. Kimliğiniz ve anlattıklarınız hiçbir kurum veya kişiyle paylaşılmaz; görüşmelerde konuşulan her şey mesleki sır kapsamındadır.",
+      },
+      {
+        id: 6,
+        icon: "insurance",
+        question: "Sağlık sigortası ücreti karşılar mı?",
+        answer:
+          "Hayır. Seans ücretleri ne yasal ne de özel sağlık sigortası tarafından karşılanır; ücretler danışan tarafından ödenir. Bu sayede uzun bekleme süreleri olmaksızın randevu alabilirsiniz.",
+      },
+      {
+        id: 7,
+        icon: "single",
+        question: "Eşim görüşmelere katılmak istemiyor; tek başıma başvurabilir miyim?",
+        answer:
+          "Evet. Taraflardan yalnızca birinin sürece katılması da ilişkideki dinamikleri olumlu yönde etkileyebilir.",
+      },
+      {
+        id: 8,
+        icon: "online",
+        question: "Online görüşmeler yüz yüze görüşmeler kadar etkili midir?",
+        answer:
+          "Pek çok konuda evet. Online görüşmelere dünyanın her yerinden katılabilir, ulaşım için zaman ayırmak zorunda kalmazsınız.",
+      },
+      {
+        id: 9,
+        icon: "booking",
+        question: "Online görüşme için randevu nasıl alınır?",
+        answer:
+          "Randevu sayfasından size uygun gün ve saati seçmeniz yeterlidir. Ardından Serdar Külçür sizi bizzat arayarak kısa bir ön görüşme yapar ve randevunuzu oluşturur. Seans ücretinin ödenmesiyle işlemler tamamlanır ve görüşmeniz belirlenen gün ve saatte gerçekleşir.",
+      },
     ],
   },
 
   cta: {
-    title: "İlk adımı atmak en zorudur",
-    text: "Randevu talebinizi bırakın, size dönelim. Ne konuşmak istediğinizi şimdiden bilmeniz gerekmiyor.",
+    title: "Randevunuzu planlayın",
+    text: "Size uygun gün ve saati çevrim içi randevu sistemimiz üzerinden seçebilir ya da bizimle doğrudan iletişime geçebilirsiniz. Ele alınacak konular ve çalışma planı, ilk görüşmede sizinle birlikte belirlenir.",
   },
 
   footer: {
-    emergencyBefore: "Acil bir durumdaysanız lütfen randevu beklemeyin.",
-    emergencyAfter: "ya da Telefonseelsorge'yi arayın:",
-    tagline: "Almanya'da yaşayan Türkçe konuşan bireyler için psikolojik danışmanlık ve koçluk.",
-    pages: "Sayfalar",
+    emergencyBefore: "Acil bir durumda randevu beklemeyin.",
+    emergencyMiddle: "Hayati tehlike söz konusuysa",
+    emergencyAfter:
+      " numaralı acil çağrı hattını arayın. Görüşme desteğine ihtiyaç duymanız hâlinde Telefonseelsorge haftanın 7 günü, 24 saat ücretsiz hizmet vermektedir:",
+    services: "Danışmanlık Alanları",
     addresses: "Adresler",
     contact: "İletişim",
     days: "Pazartesi - Cumartesi",
+    // Kurzform der Öffnungstage je Standort, nur für den Footer.
+    dayShort: {
+      dreieich: "Pzt, Sal, Çar, Cum, Cmt",
+      mannheim: "Yalnızca perşembe",
+    },
+    memberLabel: "VFP üyesi",
+    memberName:
+      "Verband Freier Psychotherapeuten, Heilpraktiker für Psychotherapie und Psychologischer Berater e.V.",
+    copyright: "{year} © {name}. Tüm Hakları Saklıdır.",
+    // Studio-Signatur, bewusst in allen Sprachen gleich.
+    credit: "Created by",
   },
 
   about: {
-    intro:
-      "HAYY Beratung, Almanya'da yaşayan Türkçe konuşan bireyler için kurulmuş bir psikolojik danışmanlık merkezidir. Buradaki temel fikir basit: insan kendini en iyi anadilinde anlatır. Duyguları tercüme etmek zorunda kalmadan, kültürel arka planı baştan açıklamak gerekmeden konuşabilmek süreci hızlandırır ve derinleştirir.",
-    partnersHeading: "Üyelik ve iş birlikleri",
+    messageHeading: "Kurucudan mesaj",
+    message: [
+      "Hayatın iniş çıkışları arasında zaman zaman durup destek aramamız gerekebilir. İşte tam da bu noktada, doğru rehberlikle hayatınızdaki düğümleri çözmek mümkündür.",
+      "Günlük yaşamda karşılaştığımız sorunların bazılarını kendi başımıza çözebilirken, bazıları yaşam kalitemizi düşürerek bizi zorlar. Bu zorlu anlarda çevremizden veya uzmanlardan destek almak önemlidir. Bir sorunun kaynağını doğru anlamak, çözüm yolculuğunun ilk ve en kritik adımıdır.",
+      "Almanya'da yaşayan bir birey olarak, burada karşılaştığınız kültürel, ekonomik ve toplumsal sorunları çok iyi anlıyorum. Bu, sizi daha iyi anlamamı ve sizin için etkili çözümler üretmemi sağlıyor.",
+      "Danışmanlık sürecinde, her bireyin ihtiyaçlarını dikkatle değerlendirerek tamamen kişiselleştirilmiş bir yaklaşım sunuyorum. Amacım; kendinizi ve çevrenizi daha iyi tanımanıza, hayatınızdaki engelleri aşmanıza ve daha huzurlu bir yaşam sürdürmenize rehberlik etmektir.",
+      "Seanslarımızda güvenli, rahat ve gizliliğin sağlandığı bir ortam sunarak hayatınızdaki olumlu değişikliklerin başlangıcına katkıda bulunmayı hedefliyorum. Eğer hayatınızda bir değişim başlatmak istiyorsanız ilk adımı şimdi atabilirsiniz. Bana ulaşarak bu yolculuğa birlikte başlayalım.",
+      "Privat Praxis olmamızın avantajıyla beklemek zorunda kalmadan hemen bugün randevu alabilirsiniz.",
+      "Şifaya vesile olmak dileğiyle…",
+    ],
+    signature: "Serdar Külçür",
+    founderCredentials: [
+      "Hayy Beratung ve Hayy Akademi Kurucusu",
+      "Moodist Psikiyatri Hastanesi ve Akademisi Almanya Temsilcisi",
+      "VFP Üyesi (Verband Freier Psychotherapeuten und Psych. Berater)",
+      "Psikolog – Çift & Evlilik Terapisti",
+      "Uzman Hipnoterapist",
+    ],
+    founderBio:
+      "International Vision Üniversitesinde Psikoloji lisans eğitimi almıştır. 2001 yılında İstanbul Üniversitesi Siyasal Bilgiler Fakültesi'nde lisans eğitimini, İspanya'da Universitat Autonoma de Barcelona'da yüksek lisans (MBA) eğitimini tamamlamıştır. Uzun yıllar çok kültürlü şirketlerde yöneticilik yapmış, çok seyahat etmiş ve farklı ülkelerde yaşamıştır. Profesyonel meslek yaşamı boyunca sayısız eğitime, seminere ve konferansa katılmıştır. 2013 yılından beri Frankfurt'ta yaşamaktadır.",
+
+    // Melek Atmaca Çakmak wird als Kooperationspartnerin geführt und
+    // erscheint ausschließlich hier, nicht auf der Startseite.
+    partnerHeading: "İş birliği",
+    partnerIntro:
+      "Çocuk, genç ve aile alanındaki görüşmelerde pedagojik uzmanlık gerektiren durumlarda iş birliği yürüttüğümüz uzmanlar:",
+    partnerPerson: {
+      name: "Uzm. Pedagog Melek Atmaca Çakmak",
+      role: "Pedagog · Çocuk, Genç ve Aile Danışmanı",
+      photoAlt: "Melek Atmaca Çakmak, uzman pedagog",
+    },
+    partnersHeading: "Üyelik ve kurumsal iş birlikleri",
     partners: [
       {
         name: "VFP",
         full: "Verband Freier Psychotherapeuten, Heilpraktiker für Psychotherapie und Psychologischer Berater",
-        text: "Serdar Külçür VFP üyesidir. Birlik, mesleki standartlar ve sürekli eğitim konusunda bağlayıcı kurallar getirir.",
+        text: "Serdar Külçür VFP üyesidir. Birlik; mesleki standartlar ve sürekli eğitim konusunda bağlayıcı kurallar getirir.",
       },
       {
         name: "Moodist",
         full: "Özel Moodist Psikiyatri ve Nöroloji Hastanesi, İstanbul",
-        text: "Türkiye'nin önde gelen psikiyatri hastanelerinden Moodist ile iş birliğimiz sayesinde, psikiyatrik değerlendirme gerektiren durumlarda danışanlarımızı doğru şekilde yönlendirebiliyoruz.",
+        text: "Türkiye'nin önde gelen psikiyatri hastanelerinden Moodist ile yürüttüğümüz iş birliği sayesinde, psikiyatrik değerlendirme gerektiren durumlarda danışanlarımızı doğru şekilde yönlendirebiliyoruz. Serdar Külçür aynı zamanda Moodist Psikiyatri Hastanesi ve Akademisi'nin Almanya temsilcisidir.",
       },
     ],
   },
 
   legalNote:
-    "HAYY Beratung psikolojik danışmanlık ve koçluk hizmeti sunar. Bu hizmet, Alman yasalarına göre psikoterapi (Psychotherapie) değildir ve hastalıkların teşhis veya tedavisini kapsamaz. Psikoterapi ihtiyacı olduğunu düşündüğümüz durumlarda sizi uygun uzmana yönlendiririz.",
+    "HAYY Beratung psikolojik danışmanlık ve koçluk hizmeti sunar. Bu hizmet, Alman mevzuatı uyarınca psikoterapi (Psychotherapie) niteliğinde değildir ve hastalıkların teşhis veya tedavisini kapsamaz. Psikoterapi ihtiyacı olduğunu değerlendirdiğimiz durumlarda sizi uygun uzmana yönlendiririz.",
+
+  seminars: {
+    eyebrow: "Seminer ve Eğitim",
+    heading: "Kurumunuz için seminer talebi",
+    text: "Okullar, dernekler, camiler ve şirketler için ebeveynlik, iletişim, stres yönetimi ve kültürler arası uyum başlıklarında Türkçe seminer ve atölye programları düzenliyoruz. İçerik ve süre, kurumunuzun ihtiyacına göre birlikte belirlenir.",
+    cta: "Seminer talebi için iletişime geçin",
+    topicsHeading: "Sık talep edilen başlıklar",
+    topics: [
+      "Ebeveyn tutumları ve sınır koyma",
+      "Ergenlik döneminde iletişim",
+      "İki kültür arasında kimlik gelişimi",
+      "İş yerinde stres ve tükenmişlik",
+      "Evlilikte iletişim becerileri",
+      "Kayıp ve yas süreçlerinde destek",
+    ],
+  },
 
   pages: {
     services: {
@@ -297,132 +428,220 @@ export const tr = {
       metaDescription:
         "Çift ve aile danışmanlığı, çocuk ve genç danışmanlığı, business coaching, kayıp ve yas, bireysel danışmanlık, hipnoz. Dreieich ve Mannheim'da Türkçe.",
       title: "Danışmanlık alanlarımız",
-      intro:
-        "Altı farklı alanda çalışıyoruz. Hangisinin size uygun olduğundan emin değilseniz, ilk görüşmede birlikte netleştiriyoruz.",
-      forWhom: "Size uygun olabilir, eğer",
+      forWhom: "Bu destek şu durumlarda uygun olabilir",
     },
     process: {
       metaTitle: "Danışmanlık Süreci | HAYY Beratung",
       metaDescription:
         "Randevudan hedefe ulaşmaya kadar dört adım. Seans süreleri, kaç görüşme gerektiği, online ve yüz yüze seçenekleri, gizlilik.",
       title: "Dört adımda danışmanlık süreci",
-      intro:
-        "İlk kez danışmanlık alacaksanız süreç belirsiz görünebilir. Aşağıda ne olacağını adım adım anlattık.",
-      faqHeading: "Sık sorulanlar",
+      faqHeading: "Sık sorulan sorular",
       imageAlt: "Pencere önünde cam vazoda zeytin dalı, duvara düşen yumuşak yaprak gölgeleri",
     },
     about: {
       metaTitle: "Hakkımızda | HAYY Beratung",
       metaDescription:
-        "Serdar Külçür ve Melek Atmaca Çakmak. VFP üyeliği, Moodist Hastanesi iş birliği ve Almanya'da Türkçe psikolojik danışmanlık yaklaşımımız.",
+        "Serdar Külçür: Psikolog, çift ve evlilik terapisti, uzman hipnoterapist. VFP üyeliği, Moodist Hastanesi temsilciliği ve Almanya'da Türkçe psikolojik danışmanlık yaklaşımımız.",
+      title: "Hakkımızda",
     },
     pricing: {
       metaTitle: "Seans Ücretleri | HAYY Beratung",
       metaDescription:
-        "Standart seans 50 dakika 100 euro, ilk görüşme 100 dakika 200 euro. Ödeme yöntemleri, iptal koşulları ve kasa ödemesi hakkında bilgi.",
-      intro:
-        "Fiyatlarımızı açık şekilde paylaşıyoruz. Görüşmeye başlamadan önce ne ödeyeceğinizi bilmeniz gerektiğini düşünüyoruz.",
-      ctaTitle: "Sorunuz mu var?",
-      ctaText: "Ücretler ya da uygun paket hakkında emin değilseniz yazın, kısaca konuşalım.",
+        "Seans 50 dakika 120 euro. İlk görüşme 75 dakika 180 euro ya da 100 dakika 240 euro. Ödeme yöntemleri, iptal koşulları ve kasa ödemesi hakkında bilgi.",
+      ctaTitle: "Sorularınız mı var?",
+      ctaText: "Ücretler veya size uygun seans süresi hakkındaki sorularınız için bizimle iletişime geçebilirsiniz.",
     },
     contact: {
       metaTitle: "İletişim | HAYY Beratung",
       metaDescription:
-        "Dreieich (Robert-Bosch-Str. 5B) ve Mannheim (Gryphiusweg 38) ofislerimiz, telefon, e-posta ve WhatsApp iletişim bilgileri.",
-      title: "Bize ulaşın",
+        "Dreieich (Robert-Bosch-Str. 5B, Gesundheitswelt) ve Mannheim (Rathenaustraße 17, Villa Eden) ofislerimiz, telefon, e-posta ve WhatsApp iletişim bilgileri.",
+      title: "İletişim",
       intro:
-        "Dreieich ve Mannheim'da yüz yüze görüşüyoruz, Almanya'nın her yerinden online katılabilirsiniz. Hangisi size uygunsa.",
+        "Görüşmeler Dreieich ve Mannheim ofislerimizde yüz yüze ya da dünyanın her yerinden online olarak gerçekleştirilebilir.",
       phone: "Telefon",
-      whatsappNote: "En hızlı yanıt",
+      whatsappNote: "En hızlı iletişim kanalı",
       email: "E-posta",
       instagram: "Instagram",
-      directions: "Yol tarifi al",
+      directions: "Yol tarifi",
       hoursHeading: "Çalışma saatleri",
       hoursText:
-        "Görüşmeler randevu iledir. Çalışma saatleri dışında da randevu talebi bırakabilirsiniz, ilk iş günü size dönüş yapıyoruz.",
-      mapTitle: "{city} ofisi harita",
+        "Görüşmeler yalnızca randevu ile yapılır. Çalışma saatleri dışında iletilen talepler, izleyen ilk iş günü yanıtlanır.",
+      mapTitle: "{city} ofisi uydu görünümü",
+      formHeading: "İletişim formu",
+      formIntro: "Sorularınız için aşağıdaki formu doldurabilirsiniz.",
+      dayNote: {
+        dreieich: "Dreieich ofisinde görüşmeler perşembe günleri dışında, pazartesiden cumartesiye yapılmaktadır.",
+        mannheim: "Mannheim ofisinde görüşmeler yalnızca perşembe günleri yapılmaktadır.",
+      },
     },
     booking: {
       metaTitle: "Randevu Al | HAYY Beratung",
       metaDescription:
-        "Dreieich, Mannheim veya online randevu talebi. Gün ve saat seçin, onay SMS ve e-posta ile gelsin.",
+        "Dreieich, Mannheim veya online randevu. Size uygun gün ve saati seçin; randevu onayı SMS ve e-posta ile iletilir.",
       title: "Randevu al",
       intro:
-        "Ne konuşmak istediğinizi şimdiden bilmeniz gerekmiyor. Gün ve saat seçin, gerisini birlikte netleştiriyoruz.",
-      direct: "Takvim yerine direkt ulaşmak isterseniz:",
+        "Size uygun gün ve saati aşağıdaki takvimden seçebilirsiniz. Talebiniz kısa süre içinde değerlendirilir ve randevunuz tarafınıza onaylanır.",
+      direct: "Bize doğrudan ulaşmak isterseniz:",
       emailShort: "E-posta",
       place: "Görüşme yeri",
-      online: "Online, Almanya'nın her yerinden",
+      online: "Online, dünyanın her yerinden",
       terms: "Ödeme ve iptal koşulları",
       privacy: "Verileriniz yalnızca randevunuz için kullanılır ve üçüncü kişilerle paylaşılmaz.",
       doorAlt: "HAYY Beratung ofisinin açık kapısı",
+    },
+    seminars: {
+      metaTitle: "Seminer Talebi | HAYY Beratung",
+      metaDescription:
+        "Okullar, dernekler ve şirketler için Türkçe seminer ve atölye programları. Ebeveynlik, iletişim, stres yönetimi ve kültürler arası uyum.",
+      title: "Seminer talebi",
+      intro:
+        "Kurumunuz için seminer planlamak istiyorsanız aşağıdaki formu doldurabilirsiniz. Konu, katılımcı sayısı ve tarih sizinle birlikte belirlenir.",
     },
   },
 
   scheduler: {
     title: "Gün ve saat seçin",
-    pickDay: "Önce takvimden bir gün seçin",
+    pickDay: "Lütfen takvimden bir gün seçin",
     bookedHint: "Üstü çizili saatler dolu.",
     booked: "dolu",
     clear: "Temizle",
-    confirm: "Randevu talebini hazırla",
+    confirm: "Randevuyu hazırla",
     place: "Görüşme yeri",
     ready: "Seçiminiz hazır",
     session: "{format} görüşme",
     sendNote:
-      "Talebinizi WhatsApp üzerinden gönderin. Serdar Bey onayladıktan sonra size kısa süre içinde dönüş yapılır.",
-    whatsappConfirm: "WhatsApp'tan onayla",
+      "Randevu talebinizi WhatsApp üzerinden iletebilirsiniz. Talebiniz değerlendirildikten sonra kısa süre içinde tarafınıza dönüş yapılır.",
+    whatsappConfirm: "WhatsApp ile gönder",
     change: "Değiştir",
-    message: "Merhaba, {date} saat {time} için {format} görüşme talebinde bulunmak istiyorum.",
+    message: "Merhaba, {date} saat {time} için {format} görüşme randevusu almak istiyorum.",
   },
 
   booking: {
     steps: ["Hizmet", "Tarih", "Bilgiler"],
     serviceLegend: "Hangi konuda destek istiyorsunuz?",
-    serviceHint: "Emin değilseniz bireysel danışmanlığı seçin, ilk görüşmede netleştiririz.",
-    whenHeading: "Ne zaman uygunsunuz?",
+    serviceHint: "Emin değilseniz bireysel danışmanlığı seçebilirsiniz; konu ilk görüşmede netleştirilir.",
+    whenHeading: "Tercih ettiğiniz tarih ve saat",
     formatAria: "Görüşme yeri",
+    mode: "Görüşme şekli",
+    inPerson: "Yüz yüze",
+    city: "Ofis seçimi",
     day: "Gün",
     time: "Saat",
     loading: "Uygun saatler yükleniyor",
-    noSlots: "Bu gün için uygun saat kalmamış. Başka bir gün seçebilir ya da",
-    noSlotsLink: "WhatsApp'tan yazabilirsiniz",
+    pickDay: "Uygun saatleri görmek için takvimden bir gün seçin.",
+    prevMonth: "Önceki ay",
+    nextMonth: "Sonraki ay",
+    noSlots: "Bu tarih için uygun saat bulunmamaktadır. Başka bir gün seçebilir ya da",
+    noSlotsLink: "uygunluk talebi oluşturabilirsiniz",
     back: "Geri",
     next: "Devam",
-    contactHeading: "Size nasıl ulaşalım?",
+    contactHeading: "İletişim bilgileriniz",
     when: "{date}, saat {time}, {format}",
     name: "Ad Soyad",
     email: "E-posta",
     phone: "Telefon",
-    notes: "Eklemek istedikleriniz",
+    notes: "Ek notlarınız",
     optional: "(isteğe bağlı)",
-    consent: "Verilerimin randevu talebimin işlenmesi amacıyla kaydedilmesini kabul ediyorum.",
+    consent: "Verilerimin randevumun işlenmesi amacıyla kaydedilmesini kabul ediyorum.",
     privacyLink: "Gizlilik metni",
-    submit: "Randevu talebi gönder",
-    successTitle: "Talebiniz bize ulaştı",
+    submit: "Randevu Al",
+    successTitle: "Randevunuz bize ulaştı",
     successText:
-      "{date} günü saat {time} için {format} görüşme talebiniz alındı. Serdar Bey onayladıktan sonra size SMS ve e-posta ile bilgi gelecek. Bu genellikle aynı gün içinde oluyor.",
-    reference: "Talep numaranız:",
-    urgent: "Acele ise WhatsApp'tan yazın",
+      "{date} günü saat {time} için {format} görüşme talebiniz alınmıştır. Randevunuz onaylandığında SMS ve e-posta ile bilgilendirileceksiniz. Onay işlemi genellikle aynı gün içinde tamamlanır.",
+    reference: "Randevu numaranız:",
+    urgent: "Acil durumlarda WhatsApp üzerinden ulaşabilirsiniz",
+    // Anfrage für Sonntage und Zeiten, die der Kalender nicht anbietet.
+    inquiry: {
+      heading: "Uygun bir saat bulamadınız mı?",
+      text: "Pazar günleri ve takvimde görünmeyen saatler için uygunluk talebi bırakabilirsiniz. Size alternatif bir zaman önerilir.",
+      cta: "Uygunluk talebi oluşturun",
+      wishHeading: "Tercih ettiğiniz zaman",
+      wishLabel: "Tercih ettiğiniz gün ve saatler",
+      wishPlaceholder: "Örnek: pazar sabahları ya da hafta içi 20:00 sonrası",
+      submit: "Talebi gönder",
+      successTitle: "Talebiniz bize ulaştı",
+      successText:
+        "Uygunluk talebiniz alındı. Size uygun bir zaman önerisiyle en kısa sürede dönüş yapılacaktır.",
+    },
     errors: {
       service: "Lütfen bir danışmanlık alanı seçin.",
       format: "Lütfen görüşme yerini seçin.",
       date: "Lütfen bir tarih seçin.",
       pastDate: "Geçmiş bir tarih seçilemez.",
       time: "Lütfen bir saat seçin.",
-      name: "Adınızı yazın.",
-      email: "Geçerli bir e-posta adresi yazın.",
-      phone: "Telefon numaranızı yazın.",
+      name: "Lütfen adınızı ve soyadınızı girin.",
+      email: "Lütfen geçerli bir e-posta adresi girin.",
+      phone: "Lütfen telefon numaranızı girin.",
       phoneFormat: "Telefon numarası yalnızca rakam içerebilir.",
-      consent: "Devam etmek için veri işleme onayı gerekiyor.",
+      consent: "Devam etmek için veri işleme onayınız gerekmektedir.",
       form: "Lütfen formdaki eksikleri tamamlayın.",
+      wish: "Lütfen tercih ettiğiniz gün ve saatleri belirtin.",
       notReady: "Online randevu sistemi henüz aktif değil. Lütfen WhatsApp ya da telefon ile ulaşın.",
-      rateLimit: "Kısa sürede çok fazla talep gönderildi. Lütfen biraz sonra tekrar deneyin ya da WhatsApp'tan yazın.",
-      slotTaken: "Bu saat az önce doldu. Lütfen başka bir saat seçin.",
-      slotBlocked: "Bu saat kapalı. Lütfen başka bir saat seçin.",
+      rateLimit:
+        "Kısa sürede çok fazla talep gönderildi. Lütfen bir süre sonra tekrar deneyin ya da WhatsApp üzerinden bize ulaşın.",
+      slotTaken: "Seçtiğiniz saat başka bir randevu için ayrılmıştır. Lütfen başka bir saat seçin.",
+      slotBlocked: "Seçtiğiniz saat randevuya kapalıdır. Lütfen başka bir saat seçin.",
       slotUnavailable: "Bu saat çalışma saatlerimizin dışında. Lütfen başka bir saat seçin.",
-      generic: "Talebiniz gönderilemedi. Lütfen tekrar deneyin ya da WhatsApp'tan yazın.",
+      generic: "Randevunuz gönderilemedi. Lütfen tekrar deneyin ya da WhatsApp üzerinden bize ulaşın.",
     },
+  },
+
+  // Gemeinsame Beschriftungen für die drei Anfrageformulare.
+  forms: {
+    name: "Ad Soyad",
+    email: "E-posta",
+    phone: "Telefon",
+    optional: "(isteğe bağlı)",
+    consent: "Verilerimin talebimin işlenmesi amacıyla kaydedilmesini kabul ediyorum.",
+    privacyLink: "Gizlilik metni",
+    sending: "Gönderiliyor",
+    seminar: {
+      heading: "Seminer talebi formu",
+      organization: "Kurum adı",
+      participants: "Tahmini katılımcı sayısı",
+      message: "Konu, tarih ve beklentileriniz",
+      messagePlaceholder:
+        "Örnek: velilere yönelik ergenlik dönemi semineri, mart ayı içinde bir cumartesi, yaklaşık iki saat.",
+      submit: "Seminer talebi gönder",
+      successTitle: "Talebiniz bize ulaştı",
+      successText:
+        "Seminer talebiniz alındı. Konu, tarih ve kapsam üzerine en kısa sürede sizinle iletişime geçeceğiz.",
+    },
+    contact: {
+      heading: "İletişim formu",
+      intro: "Sorularınız için aşağıdaki formu doldurabilirsiniz.",
+      message: "Mesajınız",
+      messagePlaceholder: "Mesajınızı buraya yazabilirsiniz.",
+      submit: "Mesajı gönder",
+      successTitle: "Mesajınız bize ulaştı",
+      successText: "Mesajınız en kısa sürede yanıtlanacaktır.",
+    },
+    errors: {
+      name: "Lütfen adınızı ve soyadınızı girin.",
+      email: "Lütfen geçerli bir e-posta adresi girin.",
+      phone: "Lütfen telefon numaranızı girin.",
+      phoneFormat: "Telefon numarası yalnızca rakam içerebilir.",
+      message: "Lütfen mesajınızı girin.",
+      organization: "Lütfen kurum adını girin.",
+      consent: "Devam etmek için veri işleme onayınız gerekmektedir.",
+      form: "Lütfen formdaki eksikleri tamamlayın.",
+      rateLimit:
+        "Kısa sürede çok fazla talep gönderildi. Lütfen bir süre sonra tekrar deneyin ya da WhatsApp üzerinden bize ulaşın.",
+      notReady: "Form şu anda devre dışı. Lütfen WhatsApp ya da telefon ile ulaşın.",
+      generic: "Talebiniz gönderilemedi. Lütfen tekrar deneyin ya da WhatsApp üzerinden bize ulaşın.",
+    },
+  },
+
+  cookies: {
+    title: "Çerez onayı",
+    text: "Randevu takvimi ve harita gibi işlevler için gerekli çerezleri kullanıyoruz. Harita Google Maps üzerinden yüklenir; onay vermeden harita yüklenmez.",
+    accept: "Tümünü kabul et",
+    essential: "Yalnızca gerekli olanlar",
+    more: "Datenschutz",
+    mapBlockedTitle: "Harita Google Maps üzerinden yüklenir",
+    mapBlockedText:
+      "Haritayı görüntülemek için Google'a bağlanılması gerekir. Bu sırada IP adresiniz Google'a iletilir.",
+    mapBlockedCta: "Haritayı yükle",
   },
 };
 

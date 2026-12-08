@@ -24,7 +24,7 @@ export default async function ServicesPage({ params }: Props) {
 
   return (
     <>
-      <PageHeader title={p.title} intro={p.intro} />
+      <PageHeader title={p.title} />
 
       <div className="px-5 lg:px-8">
         <div className="mx-auto max-w-5xl divide-y divide-ink/10">

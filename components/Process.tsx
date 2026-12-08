@@ -4,33 +4,46 @@ import { getDictionary } from "@/lib/i18n";
 import Reveal from "./Reveal";
 import SectionLink from "./SectionLink";
 
-/** Zweig-Linie zwischen den Schritten, greift das Baum-Logo auf. */
-function BranchLine() {
+/**
+ * Zweig zwischen zwei Schritten, greift das Baum-Logo auf.
+ * Sitzt in jedem Schritt außer dem letzten und reicht von der Mitte des
+ * eigenen Kreises bis zur Mitte des nächsten. So liegt die Linie immer
+ * genau auf den Kreismitten, egal wie breit die Spalten werden.
+ * Kreis 52px (Mitte bei 26px), Spaltenabstand gap-8 = 32px.
+ */
+function Connector({ index }: { index: number }) {
+  const up = index % 2 === 0;
   return (
-    <svg
-      viewBox="0 0 1000 40"
-      preserveAspectRatio="none"
+    <div
       aria-hidden
-      className="absolute top-[26px] right-0 left-0 hidden h-10 w-full lg:block"
+      className="pointer-events-none absolute top-[16px] left-[26px] -z-10 hidden h-5 w-[calc(100%+32px)] lg:block"
     >
-      <path
-        d="M0 20 C 120 6, 210 34, 330 20 S 540 6, 660 20 S 880 34, 1000 20"
-        fill="none"
-        stroke="var(--color-hayy-blue-soft)"
-        strokeWidth="1.5"
-      />
-      {[165, 415, 665, 855].map((x, i) => (
-        <g key={x} transform={`translate(${x} ${i % 2 === 0 ? 14 : 22})`}>
-          <ellipse
-            rx="9"
-            ry="4"
-            transform={`rotate(${i % 2 === 0 ? -22 : 22})`}
-            fill="var(--color-sage)"
-            fillOpacity="0.55"
-          />
-        </g>
-      ))}
-    </svg>
+      <svg viewBox="0 0 200 20" preserveAspectRatio="none" className="h-full w-full">
+        <path
+          d={up ? "M0 10 C 60 1, 140 1, 200 10" : "M0 10 C 60 19, 140 19, 200 10"}
+          fill="none"
+          stroke="var(--color-hayy-blue-soft)"
+          strokeWidth="1.5"
+          vectorEffect="non-scaling-stroke"
+        />
+      </svg>
+      {/* Blatt separat, damit es durch das Strecken der Linie nicht verzerrt. */}
+      <svg
+        viewBox="0 0 24 12"
+        className="absolute left-1/2 h-3 w-6 -translate-x-1/2"
+        style={{ top: up ? "-3px" : "11px" }}
+      >
+        <ellipse
+          cx="12"
+          cy="6"
+          rx="9"
+          ry="4"
+          transform={`rotate(${up ? -18 : 18} 12 6)`}
+          fill="var(--color-sage)"
+          fillOpacity="0.6"
+        />
+      </svg>
+    </div>
   );
 }
 
@@ -44,13 +57,12 @@ export default function Process({ lang }: { lang: Locale }) {
           <h2 className="display max-w-[18ch] text-3xl text-ink md:text-4xl lg:text-5xl">{d.heading}</h2>
         </Reveal>
 
-        <div className="relative mt-14">
-          <BranchLine />
-
+        <div className="relative isolate mt-14">
           <ol className="grid gap-10 lg:grid-cols-4 lg:gap-8">
             {PROCESS_STEPS.map((step, i) => (
               <Reveal as="li" key={step} delay={i * 90} className="relative">
-                <span className="flex h-13 w-13 items-center justify-center rounded-full bg-hayy-blue text-[15px] font-semibold text-cream">
+                {i < PROCESS_STEPS.length - 1 && <Connector index={i} />}
+                <span className="relative flex h-13 w-13 items-center justify-center rounded-full bg-hayy-blue text-[15px] font-semibold text-cream">
                   {step}
                 </span>
                 <h3 className="display mt-5 text-[22px] text-ink">{d.steps[i].title}</h3>

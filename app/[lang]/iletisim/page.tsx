@@ -1,18 +1,22 @@
+import Link from "next/link";
 import {
   Phone,
   EnvelopeSimple,
   InstagramLogo,
   WhatsappLogo,
   NavigationArrow,
+  Info,
 } from "@phosphor-icons/react/dist/ssr";
-import { BRAND, LOCATIONS, OPENING_TIME, ROUTES } from "@/lib/content";
-import { fill } from "@/lib/i18n/config";
+import { BRAND, LOCATIONS, OPENING_TIME, ROUTES, mapDirectionsUrl } from "@/lib/content";
+import { fill, localizedHref } from "@/lib/i18n/config";
 import { getDictionary } from "@/lib/i18n";
 import { getLang } from "@/lib/i18n/params";
 import { pageMetadata } from "@/lib/i18n/metadata";
 import PageHeader from "@/components/PageHeader";
 import CtaBand from "@/components/CtaBand";
 import Reveal from "@/components/Reveal";
+import MapEmbed from "@/components/MapEmbed";
+import RequestForm from "@/components/RequestForm";
 
 type Props = { params: Promise<{ lang: string }> };
 
@@ -28,8 +32,8 @@ export default async function ContactPage({ params }: Props) {
   const p = d.pages.contact;
 
   const channels = [
-    { icon: Phone, label: BRAND.phone, href: BRAND.phoneHref, note: p.phone, external: false },
     { icon: WhatsappLogo, label: d.common.whatsapp, href: BRAND.whatsapp, note: p.whatsappNote, external: true },
+    { icon: Phone, label: BRAND.phone, href: BRAND.phoneHref, note: p.phone, external: false },
     { icon: EnvelopeSimple, label: BRAND.email, href: `mailto:${BRAND.email}`, note: p.email, external: false },
     { icon: InstagramLogo, label: BRAND.instagramHandle, href: BRAND.instagram, note: p.instagram, external: true },
   ];
@@ -38,8 +42,9 @@ export default async function ContactPage({ params }: Props) {
     <>
       <PageHeader title={p.title} intro={p.intro} />
 
-      <section className="px-5 py-16 lg:px-8 lg:py-24">
+      <section className="px-5 pt-10 pb-16 lg:px-8 lg:pt-12 lg:pb-24">
         <div className="mx-auto max-w-7xl">
+          {/* Direkte Wege zuerst. Wer schreiben will, soll nicht scrollen. */}
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {channels.map(({ icon: Icon, label, href, note, external }, i) => (
               <Reveal key={href} delay={i * 60}>
@@ -56,27 +61,85 @@ export default async function ContactPage({ params }: Props) {
             ))}
           </div>
 
+          {/* Formular direkt unter den Kontaktwegen: niemand soll erst
+              an den Karten vorbeiscrollen, um schreiben zu können. */}
+          <div className="mt-5 grid gap-5 lg:grid-cols-[1.25fr_1fr] lg:items-start">
+            <Reveal>
+              <RequestForm
+                kind="contact"
+                lang={lang}
+                t={d.forms}
+                privacyHref={localizedHref(lang, ROUTES.privacy)}
+                labels={{
+                  heading: d.forms.contact.heading,
+                  intro: d.forms.contact.intro,
+                  messageLabel: d.forms.contact.message,
+                  messagePlaceholder: d.forms.contact.messagePlaceholder,
+                  submit: d.forms.contact.submit,
+                  successTitle: d.forms.contact.successTitle,
+                  successText: d.forms.contact.successText,
+                }}
+              />
+            </Reveal>
+
+            <Reveal delay={70} className="rounded-3xl bg-hayy-blue px-7 py-7 text-cream">
+              <h2 className="display text-2xl">{d.cta.title}</h2>
+              <p className="mt-3 max-w-[46ch] text-[15.5px] leading-relaxed text-cream/90">
+                {d.cta.text}
+              </p>
+              <Link
+                href={localizedHref(lang, ROUTES.booking)}
+                className="mt-6 inline-block rounded-full bg-cream px-7 py-3.5 text-center text-[14.5px] font-semibold whitespace-nowrap text-hayy-blue-deep transition-opacity hover:opacity-90"
+              >
+                {d.common.booking}
+              </Link>
+
+              <dl className="mt-7 flex flex-col gap-3 border-t border-cream/25 pt-6 text-[14px]">
+                {LOCATIONS.map((loc) => (
+                  <div key={loc.key}>
+                    <dt className="font-semibold">{loc.city}</dt>
+                    <dd className="text-cream/80">{p.dayNote[loc.key]}</dd>
+                  </div>
+                ))}
+              </dl>
+            </Reveal>
+          </div>
+
           <div className="mt-14 grid gap-8 lg:grid-cols-2">
             {LOCATIONS.map((loc, i) => (
-              <Reveal as="article" key={loc.city} delay={i * 80} className="overflow-hidden rounded-3xl border border-ink/10 bg-white">
+              <Reveal
+                as="article"
+                key={loc.key}
+                delay={i * 80}
+                className="overflow-hidden rounded-3xl border border-ink/10 bg-white"
+              >
+                {/* Satellitenansicht, erst nach Einwilligung geladen. */}
                 <div className="h-64 w-full">
-                  <iframe
-                    src={`https://maps.google.com/maps?q=${encodeURIComponent(`${loc.street}, ${loc.zip}`)}&output=embed&hl=${lang}`}
+                  <MapEmbed
+                    query={loc.mapsQuery}
                     title={fill(p.mapTitle, { city: loc.city })}
-                    loading="lazy"
-                    allowFullScreen
-                    className="h-full w-full border-0"
+                    lang={lang}
+                    t={d.cookies}
                   />
                 </div>
+
                 <div className="p-7 lg:p-8">
                   <h2 className="display text-2xl text-ink">{loc.city}</h2>
                   <p className="mt-2 text-[15px] leading-relaxed text-muted">
                     {loc.street}
                     <br />
                     {loc.zip}
+                    <br />
+                    <span className="text-ink/60">{loc.building}</span>
                   </p>
+
+                  <p className="mt-4 flex items-start gap-2.5 rounded-2xl bg-sky-mist/50 px-4 py-3 text-[13.5px] leading-relaxed text-ink/75">
+                    <Info size={16} className="mt-0.5 shrink-0 text-hayy-blue" aria-hidden />
+                    {p.dayNote[loc.key]}
+                  </p>
+
                   <a
-                    href={loc.mapsUrl}
+                    href={mapDirectionsUrl(loc.mapsQuery)}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="mt-5 inline-flex items-center gap-2 text-[15px] font-semibold text-hayy-blue transition-colors hover:text-hayy-blue-deep"

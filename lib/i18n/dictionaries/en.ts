@@ -1,24 +1,24 @@
 import type { Dict } from "./tr";
 
-// British English, since the audience lives in Germany. We offer
-// counselling and coaching, never therapy or treatment.
-
+// Same restraint as the German version: counselling and coaching, never
+// therapy, treatment or cure. "Psychological counsellor" is used instead of
+// "psychologist", because the German title is protected by law.
 export const en: Dict = {
   meta: {
-    title: "HAYY Beratung | Psychological Counselling in Turkish in Germany",
+    title: "HAYY Beratung | Turkish-speaking psychological counselling in Germany",
     description:
-      "Psychological counselling in Turkish: in person in Dreieich and Mannheim, online from anywhere in Germany. Couples and family, children and young people, individual counselling, grief support, business coaching, hypnosis coaching.",
+      "Psychological counselling in Turkish: in person in Dreieich and Mannheim, online from anywhere in the world. Couples and family, children and young people, individual counselling, grief support, business coaching, hypnosis coaching.",
   },
 
   common: {
-    booking: "Book a session",
-    whatsapp: "Message on WhatsApp",
+    booking: "Book an appointment",
+    whatsapp: "Message us on WhatsApp",
     homeLabel: "HAYY Beratung, home",
     openMenu: "Open menu",
     closeMenu: "Close menu",
     language: "Choose language",
     legal: "Legal",
-    impressum: "Legal notice",
+    impressum: "Impressum",
     privacy: "Privacy",
   },
 
@@ -26,24 +26,24 @@ export const en: Dict = {
     services: "Areas of counselling",
     process: "Process",
     about: "About us",
-    pricing: "Fees",
     contact: "Contact",
+    pricing: "Fees",
   },
 
   hero: {
     before: "Counselling in",
     highlight: "Turkish",
     after: "in Germany",
-    sub: "In person in Dreieich and Mannheim, online from anywhere in Germany. A place where you can feel at ease.",
+    sub: "In person in Dreieich and Mannheim, online from anywhere in the world. A place where you can feel at ease.",
     secondary: "Areas of counselling",
     alt: "HAYY Beratung counselling room: two armchairs in soft daylight",
   },
 
   trust: [
     "VFP member",
-    "Partnership with Moodist, Istanbul",
+    "Cooperation with Moodist, Istanbul",
     "Dreieich and Mannheim",
-    "Turkish, German, English",
+    "Turkish and English",
   ],
 
   services: {
@@ -68,7 +68,7 @@ export const en: Dict = {
         title: "Child and Youth Counselling",
         text: "Guidance for your child and for you with difficulties at school, with peers and with growing up between two cultures.",
         detail:
-          "Children growing up in Germany move back and forth between two worlds, at home and at school. That can be a gift and sometimes a tiring burden. Melek Atmaca Çakmak works with children and young people in a way that suits their age: through play and drawing with younger children, through direct conversation with teenagers. Parents are never left out; we meet with you regularly as well.",
+          "Children growing up in Germany move back and forth between two worlds, at home and at school. That can be a gift and sometimes a tiring burden. Children and young people are met in a way that suits their age: through play and drawing with younger children, through direct conversation with teenagers. Parents are never left out; we meet with you regularly as well.",
         forWhom: [
           "school performance has dropped unexpectedly",
           "your child has withdrawn or has outbursts of anger",
@@ -132,13 +132,30 @@ export const en: Dict = {
     },
   },
 
+  whyUs: {
+    eyebrow: "Why HAYY Beratung",
+    heading: "In your own language, without having to explain your culture",
+    text: "We offer dependable psychological counselling that takes account of the cultural sensitivities and needs of Turkish-speaking people living in Germany. We develop individual solutions so that you can manage your emotional and mental processes in a healthier way, and we take care that you feel comfortable and safe throughout. By removing the language barrier, we create the trust that comes from being supported in your mother tongue.",
+    link: "About us",
+    benefits: [
+      {
+        title: "Strengthens your ability to cope with difficulty",
+        text: "Everyone meets hard times, and getting through them is not always easy. Psychological counselling helps you develop your ability to deal with stress, anxiety and relationship problems.",
+      },
+      {
+        title: "Supports emotional wellbeing and personal growth",
+        text: "Caring for your emotional wellbeing improves your quality of life. With professional support you can get to know yourself better, discover your strengths and take solid steps towards your personal goals.",
+      },
+    ],
+  },
+
   process: {
     heading: "Counselling in four steps",
     link: "Common questions about the process",
     steps: [
       {
-        title: "Request",
-        text: "Pick a time or send us a WhatsApp message. Once we receive your request, we'll get back to you.",
+        title: "Appointment",
+        text: "Choose a day and time in the calendar or send us a WhatsApp message. Once your appointment is confirmed, we let you know.",
       },
       {
         title: "First consultation",
@@ -156,7 +173,7 @@ export const en: Dict = {
     details: [
       {
         title: "How long are the sessions?",
-        text: "A standard session lasts 50 minutes and the first consultation 100 minutes. The first one is longer because we need enough time to get to know you and plan the process together.",
+        text: "Every session lasts 50 minutes. The first consultation is planned as 75 or 100 minutes, because getting to know you and planning the work together takes more time. In couples, marriage and family counselling the first consultation lasts 100 minutes. Longer sessions can be arranged if needed.",
       },
       {
         title: "How many sessions will I need?",
@@ -164,80 +181,83 @@ export const en: Dict = {
       },
       {
         title: "Online or in person?",
-        text: "Both are possible. You can meet us in person in Dreieich or Mannheim, or join online from anywhere in Germany. For online sessions we use an encrypted video connection.",
+        text: "Both are possible. You can meet us in person in Dreieich or Mannheim, or join online from anywhere in the world. For online sessions we use an encrypted video connection.",
       },
       {
         title: "Is everything confidential?",
-        text: "Yes. Everything you share is covered by professional confidentiality and is never passed on to third parties. In couples and family sessions, anything said in a separate conversation stays confidential too.",
+        text: "Yes. Protecting your privacy is our highest priority. Your identity and everything you share are never disclosed to any institution or person; all conversations are covered by professional confidentiality. In couples and family sessions, anything said in a separate conversation stays confidential too.",
+      },
+      {
+        title: "How do I book an online session?",
+        text: "Choose a suitable day and time on the booking page. Serdar Külçür will then call you personally for a short preliminary conversation and arrange your appointment. Once the session fee has been paid, the booking is complete and your session takes place at the agreed time.",
       },
     ],
   },
 
-  team: {
-    heading: "Two people who speak your language",
-    intro:
-      "Being able to talk without translating your feelings or explaining your culture makes the first step much easier.",
-    link: "Meet the team and our approach",
-    members: {
-      serdar: {
-        role: "Psychological Counsellor, Couples and Marriage Counsellor, Hypnosis Coach",
-        bio: "After many years in multinational companies he turned to counselling. He has lived in Frankfurt since 2013. He studied at Istanbul University, earned an MBA in Barcelona and is currently studying psychology. He brings his intercultural experience into the counselling room.",
-        credentials: ["VFP member", "Moodist Academy representative in Germany"],
-      },
-      melek: {
-        role: "Educationalist, Counsellor for Children, Young People and Families",
-        bio: "She completed her master's degree in educational science at Goethe University Frankfurt and works with children and young people from a humanistic perspective. Her guiding principle is simple: it is people who help people.",
-        credentials: ["M.A. Educational Science, Goethe University"],
-      },
-    },
-  },
-
-  testimonials: {
-    heading: "What our clients say",
-    intro:
-      "Names shortened with permission. Every story is personal, and every journey is different.",
-    items: [
-      { initials: "AY", name: "Ayşe Y.", role: "Couples counselling, Frankfurt", text: "We had been having the same argument for years. Here, for the first time, we could talk without blaming each other. After six sessions the atmosphere at home changed." },
-      { initials: "MK", name: "Murat K.", role: "Individual counselling, Mannheim", text: "I tried in German, but translating my feelings was exhausting. Being able to speak my mother tongue made everything easier." },
-      { initials: "SD", name: "Sevda D.", role: "Child counselling, Darmstadt", text: "My son had withdrawn at school. Ms Atmaca Çakmak worked with him and with us separately. Now he talks to us again." },
-      { initials: "EÖ", name: "Emre Ö.", role: "Grief support, online", text: "I lost my father and couldn't make it to the funeral. Here I wasn't rushed, and that mattered most to me." },
-      { initials: "ZT", name: "Zeynep T.", role: "Business coaching, online", text: "For two years I wondered whether to change jobs. In four sessions the chaos in my head fell into place." },
-      { initials: "HA", name: "Hakan A.", role: "Hypnosis coaching, Dreieich", text: "Honestly, I was sceptical. Since the third session I find it much easier to wind down at night." },
-      { initials: "NB", name: "Nurcan B.", role: "Individual counselling, online", text: "We meet online because I live in a small town. It feels no different from meeting in person, just as warm." },
-      { initials: "CA", name: "Cem A.", role: "First consultation, Frankfurt", text: "Booking was easy and they replied the same day. Not having to wait meant a lot at that moment." },
-      { initials: "FE", name: "Fatma E.", role: "Family counselling, Mannheim", text: "Tension with my mother-in-law was putting a strain on our marriage. In the family sessions we learned to set boundaries." },
-    ],
+  founder: {
+    eyebrow: "Founder",
+    heading: "Serdar Külçür",
+    role: "Psychological counsellor · Couples and marriage counsellor · Hypnosis coach",
+    lead: "As someone who lives in Germany myself, I know the cultural, economic and social questions you face here. That helps me understand you better and work out solutions that actually fit.",
+    link: "Get to know Serdar Külçür and his approach",
+    photoAlt: "Serdar Külçür, founder of HAYY Beratung",
   },
 
   pricing: {
-    eyebrow: "Transparent pricing",
+    eyebrow: "Transparent fees",
     heading: "Session fees",
-    note: "Pay in cash, by PayPal or by bank transfer. You can cancel free of charge up to 48 hours before your appointment.",
-    link: "Full payment and cancellation terms",
+    note: "Payment in cash, by PayPal or bank transfer. Appointments can be cancelled free of charge up to 48 hours in advance.",
+    link: "All payment and cancellation terms",
+    recommended: "Recommended",
     plans: {
       standart: {
-        title: "Standard session",
+        title: "Session",
         duration: "50 minutes",
-        items: ["In person or online", "Individual, couple or family", "Short review at the end of the session"],
+        items: [],
       },
-      ilk: {
+      ilk75: {
         title: "First consultation",
-        duration: "100 minutes",
-        items: ["In-depth introduction and needs assessment", "A plan tailored to you", "Matching you with the right counsellor"],
+        duration: "75 minutes",
+        items: [
+          "Getting to know each other and clarifying your needs",
+          "A plan that suits you",
+          "An honest estimate of how many sessions are needed",
+        ],
       },
+      ilk100: {
+        title: "Extended first consultation",
+        duration: "100 minutes",
+        items: [
+          "Recommended for couples and family sessions",
+          "Time to speak with each side separately as well",
+          "A detailed look at the background",
+        ],
+      },
+    },
+    firstSession: {
+      title: "The first consultation is recommended, not required",
+      text: "You are welcome to start straight away with a 50-minute session. We still recommend the first consultation: clarifying what you want to work on in one longer sitting saves you months of searching. By the end of it you have a concrete plan and a realistic estimate of how many sessions are needed. If it doesn't feel right for you, there is no obligation to continue.",
     },
     notes: [
       {
-        title: "Does health insurance pay?",
-        text: "No. Psychological counselling and coaching are not covered by statutory health insurance, so the fees are paid by you. The upside is that you don't have to wait months for an appointment.",
+        title: "Does health insurance cover this?",
+        text: "No. Neither statutory nor private health insurance covers the session fees; you pay them yourself. The upside is that you do not have to wait months for an appointment.",
       },
       {
         title: "How do I pay?",
-        text: "You can pay in cash, by PayPal or by bank transfer. Payment is usually made at the end of the session; for longer processes a monthly invoice is also possible.",
+        text: "For in-person sessions, the fee is paid in cash at the end of the session; payment by PayPal or bank transfer is also possible. Online appointments are confirmed once the session fee has been paid in advance. For longer processes a monthly invoice is possible.",
       },
       {
-        title: "What is the cancellation policy?",
-        text: "If you cancel at least 48 hours in advance, there is no charge. Later cancellations and missed appointments are charged at the full session fee.",
+        title: "What are the cancellation terms?",
+        text: "If you cancel in writing at least 48 hours (2 days) in advance, there is no charge. For later cancellations and missed appointments the full session fee is invoiced, except in cases such as accident or illness.",
+      },
+      {
+        title: "How long is the first consultation in couples and family counselling?",
+        text: "In couples, marriage and family counselling the first consultation is planned as 100 minutes. This leaves time for joint conversations as well as separate conversations with each partner.",
+      },
+      {
+        title: "Are longer sessions possible?",
+        text: "Yes. Longer sessions can be arranged if needed. The length is agreed with you before the appointment.",
       },
     ],
   },
@@ -245,97 +265,199 @@ export const en: Dict = {
   faq: {
     heading: "Frequently asked questions",
     intro:
-      "What people most often want to know before their first session. If your question isn't here, just write to us.",
+      "What people most often want to know before their first counselling session. If your question isn't here, write to us and we'll gladly answer.",
     link: "I have another question",
     items: [
-      { id: 1, icon: "👋", iconPosition: "left" as const, question: "What happens in the first session?", answer: "We get to know each other and we listen. You don't have to decide anything or tell us everything." },
-      { id: 2, question: "Are the sessions really in Turkish?", answer: "Yes, entirely in Turkish. If you prefer, we can also speak German or English." },
-      { id: 3, question: "How many sessions will I need?", answer: "Sometimes four or five are enough, sometimes the process takes months. After the first consultation we give you an honest estimate." },
-      { id: 4, icon: "🔒", iconPosition: "right" as const, question: "Is what I say kept confidential?", answer: "Yes. Everything you share is covered by professional confidentiality and never passed on." },
-      { id: 5, question: "Does health insurance pay?", answer: "No, the fees are paid by you. The upside is that you don't have to wait months for an appointment." },
-      { id: 6, question: "My partner doesn't want to come. Can I come alone?", answer: "Of course. Even one person changing can shift the balance in a relationship." },
-      { id: 7, icon: "💻", iconPosition: "left" as const, question: "Do online sessions work just as well?", answer: "For most topics, yes. You can join from anywhere in Germany and save yourself the journey." },
+      {
+        id: 1,
+        icon: "process",
+        question: "How does the process work?",
+        answer:
+          "In four steps: you book an appointment in the calendar, in the first consultation we clarify your needs together, we work in regular 50-minute sessions, and when you feel better we close the process together.",
+      },
+      {
+        id: 2,
+        icon: "meeting",
+        question: "What happens in the first session?",
+        answer:
+          "We get to know each other and listen to you. You don't have to decide anything or tell us everything. By the end you have a concrete plan.",
+      },
+      {
+        id: 3,
+        icon: "language",
+        question: "What language are the sessions in?",
+        answer: "Counselling is conducted in Turkish. English is available on request.",
+      },
+      {
+        id: 4,
+        icon: "duration",
+        question: "How long is a session?",
+        answer:
+          "Every session lasts 50 minutes. The first consultation is planned as 75 or 100 minutes depending on its scope.",
+      },
+      {
+        id: 5,
+        icon: "privacy",
+        question: "Is everything confidential?",
+        answer:
+          "Yes. Your identity and everything you share are never disclosed to any institution or person; all conversations are covered by professional confidentiality.",
+      },
+      {
+        id: 6,
+        icon: "insurance",
+        question: "Does health insurance pay?",
+        answer: "No. Neither statutory nor private health insurance covers the fees; you pay them yourself. The upside is that you do not have to wait months for an appointment.",
+      },
+      {
+        id: 7,
+        icon: "single",
+        question: "My partner doesn't want to come. Can I come alone?",
+        answer: "Of course. Even one person changing can shift the balance in a relationship.",
+      },
+      {
+        id: 8,
+        icon: "online",
+        question: "Does an online session work just as well?",
+        answer:
+          "For most topics, yes. You can join from anywhere in the world and save yourself the journey.",
+      },
+      {
+        id: 9,
+        icon: "booking",
+        question: "How do I book an online session?",
+        answer:
+          "Choose a suitable day and time on the booking page. Serdar Külçür will then call you personally for a short preliminary conversation and arrange your appointment. Once the session fee has been paid, the booking is complete and your session takes place at the agreed time.",
+      },
     ],
   },
 
   cta: {
-    title: "The first step is the hardest",
-    text: "Leave a request and we'll get back to you. You don't need to know yet what you'd like to talk about.",
+    title: "Arrange your appointment",
+    text: "Choose a suitable day and time through our online booking system, or contact us directly. The topics and the way forward are agreed with you in the first conversation.",
   },
 
   footer: {
-    emergencyBefore: "If you are in an acute crisis, please don't wait for an appointment. Call",
-    emergencyAfter: "or the Telefonseelsorge helpline:",
-    tagline: "Psychological counselling and coaching for Turkish-speaking people in Germany.",
-    pages: "Pages",
+    emergencyBefore: "In an acute crisis, please don't wait for an appointment.",
+    emergencyMiddle: "If there is danger to life, call",
+    emergencyAfter:
+      ". If you need to talk, Telefonseelsorge is available free of charge around the clock:",
+    services: "Areas of counselling",
     addresses: "Addresses",
     contact: "Contact",
     days: "Monday to Saturday",
+    dayShort: {
+      dreieich: "Mon, Tue, Wed, Fri, Sat",
+      mannheim: "Thursdays only",
+    },
+    memberLabel: "Member of the VFP",
+    memberName:
+      "Verband Freier Psychotherapeuten, Heilpraktiker für Psychotherapie und Psychologischer Berater e.V.",
+    copyright: "{year} © {name}. All rights reserved.",
+    // Studio-Signatur, bewusst in allen Sprachen gleich.
+    credit: "Created by",
   },
 
   about: {
-    intro:
-      "HAYY Beratung is a psychological counselling practice for Turkish-speaking people in Germany. The idea behind it is simple: we express ourselves best in our mother tongue. When you don't have to translate your feelings or explain your cultural background first, the conversation becomes faster and deeper.",
-    partnersHeading: "Memberships and partnerships",
+    messageHeading: "A word from the founder",
+    message: [
+      "Among the ups and downs of life there are moments when we need to stop and look for support. That is exactly where the right guidance makes it possible to untie the knots in your life.",
+      "Some of the problems we meet in daily life we can solve on our own; others lower our quality of life and weigh on us. In those difficult moments it matters to seek support, from the people around us or from professionals. Understanding the source of a problem correctly is the first and most critical step on the way to a solution.",
+      "As someone who lives in Germany myself, I know the cultural, economic and social questions you face here. That helps me understand you better and work out solutions that actually fit.",
+      "In counselling I look carefully at each person's needs and work with a fully individual approach. My aim is to guide you towards understanding yourself and the people around you better, overcoming the obstacles in your life and living more peacefully.",
+      "By offering a safe, relaxed and confidential setting in our sessions, I hope to contribute to the beginning of positive change in your life. If you want to start that change, you can take the first step now. Get in touch and let us begin this journey together.",
+      "Because we are a private practice, you can get an appointment today without having to wait.",
+      "Wishing to be of help on the way to healing …",
+    ],
+    signature: "Serdar Külçür",
+    founderCredentials: [
+      "Founder of Hayy Beratung and Hayy Akademi",
+      "Germany representative of Moodist Psychiatric Hospital and Academy",
+      "VFP member (Verband Freier Psychotherapeuten und Psych. Berater)",
+      "Psychological counsellor – couples and marriage counsellor",
+      "Hypnosis coach",
+    ],
+    founderBio:
+      "He completed a bachelor's degree in psychology at International Vision University. In 2001 he graduated from the Faculty of Political Sciences at Istanbul University, and went on to complete an MBA at the Universitat Autònoma de Barcelona in Spain. He spent many years in management roles at multicultural companies, travelled widely and lived in several countries. Throughout his professional life he has taken part in countless training courses, seminars and conferences. He has lived in Frankfurt since 2013.",
+
+    partnerHeading: "Cooperation",
+    partnerIntro:
+      "When sessions with children, young people and families call for pedagogical expertise, we work together with the following specialists:",
+    partnerPerson: {
+      name: "Melek Atmaca Çakmak, M.A.",
+      role: "Pedagogue · Counsellor for children, young people and families",
+      photoAlt: "Melek Atmaca Çakmak, pedagogue",
+    },
+    partnersHeading: "Memberships and cooperations",
     partners: [
       {
         name: "VFP",
         full: "Verband Freier Psychotherapeuten, Heilpraktiker für Psychotherapie und Psychologischer Berater",
-        text: "Serdar Külçür is a member of the VFP, a German professional association that sets binding rules on professional standards and ongoing training.",
+        text: "Serdar Külçür is a member of the VFP. The association commits its members to professional standards and ongoing training.",
       },
       {
         name: "Moodist",
-        full: "Moodist Psychiatry and Neurology Hospital, Istanbul",
-        text: "Our partnership with Moodist, one of Turkey's leading psychiatric hospitals, allows us to refer clients to the right place when a psychiatric assessment is needed.",
+        full: "Moodist Hospital for Psychiatry and Neurology, Istanbul",
+        text: "Through our cooperation with Moodist, one of Turkey's leading psychiatric hospitals, we can refer clients appropriately when a psychiatric assessment is needed. Serdar Külçür is also the Germany representative of Moodist Psychiatric Hospital and its Academy.",
       },
     ],
   },
 
   legalNote:
-    "HAYY Beratung offers psychological counselling and coaching. Under German law this is not psychotherapy (Psychotherapie) and does not include diagnosing or treating illness. If we feel that psychotherapy would be appropriate, we will refer you to a suitable specialist.",
+    "HAYY Beratung provides psychological counselling and coaching. Under German law this service is not psychotherapy and does not include the diagnosis or treatment of illness. If we believe psychotherapy is indicated, we refer you to a suitable professional.",
+
+  seminars: {
+    eyebrow: "Seminars and training",
+    heading: "Request a seminar for your organisation",
+    text: "For schools, associations, community organisations and companies we run seminars and workshops in Turkish on parenting, communication, stress management and intercultural life. Content and length are agreed together, based on what your organisation needs.",
+    cta: "Get in touch about a seminar",
+    topicsHeading: "Frequently requested topics",
+    topics: [
+      "Parenting attitudes and setting boundaries",
+      "Communication during adolescence",
+      "Identity development between two cultures",
+      "Stress and burnout at work",
+      "Communication skills in marriage",
+      "Support through loss and grief",
+    ],
+  },
 
   pages: {
     services: {
-      metaTitle: "Areas of Counselling | HAYY Beratung",
+      metaTitle: "Areas of counselling | HAYY Beratung",
       metaDescription:
-        "Couples and family counselling, child and youth counselling, business coaching, grief support, individual counselling, hypnosis coaching. In Turkish in Dreieich and Mannheim.",
+        "Couples and family counselling, child and youth counselling, business coaching, grief support, individual counselling, hypnosis coaching. In Turkish, in Dreieich and Mannheim.",
       title: "Our areas of counselling",
-      intro:
-        "We work in six areas. If you're not sure which one fits you, we'll work it out together in the first consultation.",
-      forWhom: "This may be right for you if",
+      forWhom: "This may suit you if",
     },
     process: {
-      metaTitle: "The Counselling Process | HAYY Beratung",
+      metaTitle: "The counselling process | HAYY Beratung",
       metaDescription:
-        "From your request to your goal in four steps. Session length, number of sessions, online or in person, confidentiality.",
+        "From appointment to goal in four steps. Session length, how many sessions are needed, online and in-person options, confidentiality.",
       title: "Counselling in four steps",
-      intro:
-        "If this is your first time in counselling, the process may feel uncertain. Here we explain step by step what to expect.",
       faqHeading: "Common questions",
       imageAlt: "Olive branch in a glass vase by the window, soft leaf shadows on the wall",
     },
     about: {
-      metaTitle: "About Us | HAYY Beratung",
+      metaTitle: "About us | HAYY Beratung",
       metaDescription:
-        "Serdar Külçür and Melek Atmaca Çakmak. VFP membership, partnership with Moodist and our approach to psychological counselling in Turkish in Germany.",
+        "Serdar Külçür: psychological counsellor, couples and marriage counsellor, hypnosis coach. VFP membership, representation of Moodist Hospital and our approach to counselling in Turkish.",
+      title: "About us",
     },
     pricing: {
-      metaTitle: "Fees | HAYY Beratung",
+      metaTitle: "Session fees | HAYY Beratung",
       metaDescription:
-        "Standard session 50 minutes for 100 euros, first consultation 100 minutes for 200 euros. Information on payment, cancellation and health insurance.",
-      intro:
-        "We share our fees openly. We believe you should know what you'll pay before you start.",
-      ctaTitle: "Any questions?",
+        "Session 50 minutes 120 euros. First consultation 75 minutes 180 euros or 100 minutes 240 euros. Information on payment, cancellation and health insurance.",
+      ctaTitle: "Do you have a question?",
       ctaText:
-        "If you're unsure about the fees or which option suits you, write to us and we'll have a quick chat.",
+        "For questions about our fees or the right session length, please get in touch with us.",
     },
     contact: {
       metaTitle: "Contact | HAYY Beratung",
       metaDescription:
-        "Our offices in Dreieich (Robert-Bosch-Str. 5B) and Mannheim (Gryphiusweg 38), phone, email and WhatsApp.",
+        "Our locations in Dreieich (Robert-Bosch-Str. 5B, Gesundheitswelt) and Mannheim (Rathenaustraße 17, Villa Eden), phone, email and WhatsApp.",
       title: "Get in touch",
       intro:
-        "We meet in person in Dreieich and Mannheim, and you can join online from anywhere in Germany. Whatever suits you best.",
+        "We meet in person in Dreieich and Mannheim, and you can join online from anywhere in the world. Whichever suits you.",
       phone: "Phone",
       whatsappNote: "Fastest reply",
       email: "Email",
@@ -343,54 +465,74 @@ export const en: Dict = {
       directions: "Get directions",
       hoursHeading: "Opening hours",
       hoursText:
-        "Sessions are by appointment. You can leave a request outside opening hours too, and we'll get back to you on the next working day.",
-      mapTitle: "Map of the {city} office",
+        "Sessions are by appointment. You can also leave a request outside opening hours; we'll get back to you on the next working day.",
+      mapTitle: "Satellite view of the {city} office",
+      formHeading: "Leave a message",
+      formIntro: "You can use the form below for your questions.",
+      dayNote: {
+        dreieich: "On every day except Thursday, sessions take place at the Dreieich office.",
+        mannheim: "At the Mannheim office, sessions take place on Thursdays only.",
+      },
     },
     booking: {
-      metaTitle: "Book a Session | HAYY Beratung",
+      metaTitle: "Book an appointment | HAYY Beratung",
       metaDescription:
-        "Request a session in Dreieich, Mannheim or online. Choose a day and time, and confirmation arrives by text message and email.",
-      title: "Book a session",
+        "Book an appointment in Dreieich, Mannheim or online. Choose a day and time; confirmation arrives by SMS and email.",
+      title: "Book an appointment",
       intro:
-        "You don't need to know yet what you'd like to talk about. Choose a day and time, and we'll work out the rest together.",
-      direct: "Prefer to get in touch directly?",
+        "Choose a suitable day and time in the calendar below. We review your request promptly and confirm your appointment.",
+      direct: "If you'd rather get in touch directly:",
       emailShort: "Email",
-      place: "Location",
-      online: "Online, from anywhere in Germany",
+      place: "Where the session takes place",
+      online: "Online, from anywhere in the world",
       terms: "Payment and cancellation terms",
-      privacy: "Your details are only used for your appointment and are never shared with third parties.",
-      doorAlt: "The open front door of the HAYY Beratung practice",
+      privacy: "Your data is used only for your appointment and is never passed on to third parties.",
+      doorAlt: "The open entrance door of the HAYY Beratung practice",
+    },
+    seminars: {
+      metaTitle: "Request a seminar | HAYY Beratung",
+      metaDescription:
+        "Seminars and workshops in Turkish for schools, associations and companies. Parenting, communication, stress management and intercultural life.",
+      title: "Request a seminar",
+      intro:
+        "If you would like to plan a seminar for your organisation, fill in the form below. We'll work out the topic, number of participants and date together with you.",
     },
   },
 
   scheduler: {
     title: "Choose a day and time",
     pickDay: "First pick a day in the calendar",
-    bookedHint: "Crossed-out times are already booked.",
-    booked: "booked",
-    clear: "Clear",
-    confirm: "Prepare booking request",
-    place: "Location",
+    bookedHint: "Times with a line through them are taken.",
+    booked: "taken",
+    clear: "Reset",
+    confirm: "Prepare appointment",
+    place: "Where the session takes place",
     ready: "Your selection is ready",
     session: "{format} session",
     sendNote:
-      "Send your request via WhatsApp. Once Serdar Külçür confirms, we'll get back to you shortly.",
+      "Send your preferred time via WhatsApp. Once it is confirmed, we'll get back to you shortly.",
     whatsappConfirm: "Confirm via WhatsApp",
     change: "Change",
-    message: "Hello, I'd like to request a {format} session on {date} at {time}.",
+    message: "Hello, I would like to book a {format} session on {date} at {time}.",
   },
 
   booking: {
     steps: ["Area", "Date", "Details"],
     serviceLegend: "What would you like support with?",
-    serviceHint: "If you're unsure, choose individual counselling. We'll clarify everything in the first consultation.",
+    serviceHint: "If you're unsure, choose individual counselling; we'll clarify it in the first session.",
     whenHeading: "When suits you?",
-    formatAria: "Location",
+    formatAria: "Where the session takes place",
+    mode: "Type of session",
+    inPerson: "In person",
+    city: "At which office?",
     day: "Day",
     time: "Time",
     loading: "Loading available times",
-    noSlots: "There are no times left on this day. Choose another day or",
-    noSlotsLink: "message us on WhatsApp",
+    pickDay: "Choose a day in the calendar to see the available times.",
+    prevMonth: "Previous month",
+    nextMonth: "Next month",
+    noSlots: "No times are left for this day. Choose another day or",
+    noSlotsLink: "leave an availability request",
     back: "Back",
     next: "Continue",
     contactHeading: "How can we reach you?",
@@ -398,34 +540,106 @@ export const en: Dict = {
     name: "Full name",
     email: "Email",
     phone: "Phone",
-    notes: "Anything you'd like to add",
+    notes: "Anything else you'd like to tell us",
     optional: "(optional)",
-    consent: "I agree that my details may be stored to process my booking request.",
-    privacyLink: "Privacy policy",
-    submit: "Send booking request",
-    successTitle: "We've received your request",
+    consent: "I agree that my details may be stored in order to process my appointment.",
+    privacyLink: "Privacy notice",
+    submit: "Book appointment",
+    successTitle: "Your appointment has reached us",
     successText:
-      "Your request for a {format} session on {date} at {time} has been received. Once Serdar Külçür confirms, you'll receive a text message and an email. This usually happens the same day.",
-    reference: "Your request number:",
+      "Your {format} session on {date} at {time} has been recorded. Once it is confirmed you will receive an SMS and an email, usually on the same day.",
+    reference: "Your appointment number:",
     urgent: "If it's urgent, message us on WhatsApp",
+    inquiry: {
+      heading: "Couldn't find a suitable time?",
+      text: "For Sundays and times the calendar doesn't offer, you can leave an availability request. We'll suggest an alternative time for you.",
+      cta: "Leave an availability request",
+      wishHeading: "Your preferred time",
+      wishLabel: "Which days and times suit you?",
+      wishPlaceholder: "For example: Sunday mornings, or weekdays after 8 pm",
+      submit: "Send request",
+      successTitle: "Your request has reached us",
+      successText:
+        "Your availability request has been received. We'll get back to you as soon as possible with a time that suits you.",
+    },
     errors: {
       service: "Please choose an area of counselling.",
-      format: "Please choose a location.",
+      format: "Please choose where the session takes place.",
       date: "Please choose a date.",
-      pastDate: "You can't choose a date in the past.",
+      pastDate: "A date in the past is not possible.",
       time: "Please choose a time.",
       name: "Please enter your name.",
       email: "Please enter a valid email address.",
       phone: "Please enter your phone number.",
       phoneFormat: "The phone number may only contain digits.",
-      consent: "We need your consent to data processing to continue.",
+      consent: "We need your consent to data processing in order to continue.",
       form: "Please complete the form.",
-      notReady: "Online booking isn't active yet. Please reach us via WhatsApp or phone.",
-      rateLimit: "Too many requests were sent in a short time. Please try again later or message us on WhatsApp.",
-      slotTaken: "This time has just been booked. Please choose another.",
-      slotBlocked: "This time isn't available. Please choose another.",
-      slotUnavailable: "This time is outside our opening hours. Please choose another.",
-      generic: "Your request couldn't be sent. Please try again or message us on WhatsApp.",
+      wish: "Please tell us which days and times suit you.",
+      notReady: "Online booking is not active yet. Please reach us by WhatsApp or phone.",
+      rateLimit:
+        "Too many requests were sent in a short time. Please try again later or message us on WhatsApp.",
+      slotTaken: "That time was just taken. Please choose another.",
+      slotBlocked: "That time is not available. Please choose another.",
+      slotUnavailable: "That time is outside our opening hours. Please choose another.",
+      generic: "Your appointment could not be sent. Please try again or message us on WhatsApp.",
     },
+  },
+
+  forms: {
+    name: "Full name",
+    email: "Email",
+    phone: "Phone",
+    optional: "(optional)",
+    consent: "I agree that my details may be stored in order to process my request.",
+    privacyLink: "Privacy notice",
+    sending: "Sending",
+    seminar: {
+      heading: "Seminar request form",
+      organization: "Name of the organisation",
+      participants: "Estimated number of participants",
+      message: "Topic, date and what you are hoping for",
+      messagePlaceholder:
+        "For example: a parents' seminar on adolescence, on a Saturday in March, about two hours.",
+      submit: "Send seminar request",
+      successTitle: "Your request has reached us",
+      successText:
+        "Your seminar request has been received. We'll be in touch shortly about the topic, date and scope.",
+    },
+    contact: {
+      heading: "Leave a message",
+      intro: "You can use the form below for your questions. No scrolling needed.",
+      message: "Your message",
+      messagePlaceholder: "How can we help?",
+      submit: "Send message",
+      successTitle: "Your message has reached us",
+      successText: "We'll get back to you as soon as possible.",
+    },
+    errors: {
+      name: "Please enter your name.",
+      email: "Please enter a valid email address.",
+      phone: "Please enter your phone number.",
+      phoneFormat: "The phone number may only contain digits.",
+      message: "Please write a few sentences.",
+      organization: "Please enter the name of the organisation.",
+      consent: "We need your consent to data processing in order to continue.",
+      form: "Please complete the form.",
+      rateLimit:
+        "Too many requests were sent in a short time. Please try again later or message us on WhatsApp.",
+      notReady: "The form is not active right now. Please reach us by WhatsApp or phone.",
+      generic:
+        "Your request could not be sent. Please try again or message us on WhatsApp.",
+    },
+  },
+
+  cookies: {
+    title: "Cookie consent",
+    text: "We use necessary cookies for features such as the appointment calendar and the map. The map is loaded via Google Maps; without your consent it is not loaded.",
+    accept: "Accept all",
+    essential: "Necessary only",
+    more: "Privacy",
+    mapBlockedTitle: "The map is loaded via Google Maps",
+    mapBlockedText:
+      "Displaying the map requires a connection to Google. Your IP address is transmitted to Google in the process.",
+    mapBlockedCta: "Load map",
   },
 };

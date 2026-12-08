@@ -1,7 +1,5 @@
 "use server";
 
-import { createHash } from "crypto";
-import { headers } from "next/headers";
 import { createClient } from "@/lib/supabase/server";
 import { isSupabaseConfigured } from "@/lib/supabase/config";
 import { DEFAULT_LOCALE, hasLocale, type Locale } from "@/lib/i18n/config";
@@ -12,17 +10,9 @@ import {
   type BookingResult,
   type SessionFormat,
 } from "@/lib/booking";
-
-/**
- * IP nur gehasht weitergeben. Das reicht fürs Rate-Limit und vermeidet,
- * dass eine personenbeziehbare Adresse in der Datenbank landet.
- */
-async function ipHash(): Promise<string> {
-  const h = await headers();
-  const raw = h.get("x-forwarded-for")?.split(",")[0]?.trim() || h.get("x-real-ip") || "unknown";
-  const salt = process.env.RATE_LIMIT_SALT ?? "hayy-beratung";
-  return createHash("sha256").update(`${salt}:${raw}`).digest("hex");
-}
+import { ipHash } from "@/lib/server/ip";
+import { notifyClient, notifyCounselorAppointment } from "@/lib/server/notify";
+import type { Appointment } from "@/lib/admin";
 
 /** Freie Slots für Datum und Ort. Liest nie fremde Termine aus. */
 export async function getFreeSlots(date: string, location: SessionFormat): Promise<string[]> {
@@ -76,17 +66,22 @@ export async function createBooking(raw: unknown): Promise<BookingResult> {
     return { ok: false, error: translateDbError(error.message, e) };
   }
 
-  // Benachrichtigung an die Beratung. Phase 5 ersetzt das durch
-  // Resend-E-Mail und Twilio-SMS/WhatsApp.
-  await notifyCounselor(String(data), v.name, v.date, v.time, v.sessionFormat);
+  // Eingangsbestätigung an die Person und Hinweis an die Beratung.
+  const appointment: Appointment = {
+    id: String(data),
+    client_name: v.name,
+    email: v.email,
+    phone: v.phone,
+    service_type: v.serviceType,
+    session_format: v.sessionFormat,
+    requested_date: v.date,
+    requested_time: v.time,
+    status: "pending",
+    notes: v.notes || null,
+    locale: v.locale,
+    created_at: new Date().toISOString(),
+  };
+  await Promise.all([notifyClient(appointment, "received"), notifyCounselorAppointment(appointment)]);
 
   return { ok: true, reference: String(data).slice(0, 8).toUpperCase() };
-}
-
-async function notifyCounselor(id: string, name: string, date: string, time: string, format: string) {
-  if (process.env.NOTIFICATIONS_DRY_RUN !== "false") {
-    console.log(`[randevu] yeni talep ${id}: ${name}, ${date} ${time}, ${format}`);
-    return;
-  }
-  // TODO Phase 5: Resend + Twilio anbinden.
 }

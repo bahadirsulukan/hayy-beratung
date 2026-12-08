@@ -4,43 +4,34 @@ import { useEffect, useState, useTransition } from "react";
 import { CheckCircle, CircleNotch, Info } from "@phosphor-icons/react";
 import { BRAND, type ServiceId } from "@/lib/content";
 import {
-  SESSION_FORMATS,
+  LOCATION_KEYS,
   FORMAT_LABELS,
+  allowedWeekdays,
+  isOpenOn,
   makeBookingSchema,
   formatDate,
   type SessionFormat,
 } from "@/lib/booking";
-import { DATE_TAGS, fill, type Locale } from "@/lib/i18n/config";
+import { fill, type Locale } from "@/lib/i18n/config";
 import type { Dict } from "@/lib/i18n/dictionaries/tr";
 import { createBooking, getFreeSlots } from "./actions";
-
-/** Nächste 21 Tage ohne Sonntag. */
-function upcomingDays(lang: Locale, count = 21) {
-  const out: { iso: string; day: string; weekday: string }[] = [];
-  const d = new Date();
-  d.setHours(0, 0, 0, 0);
-  while (out.length < count) {
-    d.setDate(d.getDate() + 1);
-    if (d.getDay() === 0) continue;
-    out.push({
-      iso: `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`,
-      day: String(d.getDate()),
-      weekday: d.toLocaleDateString(DATE_TAGS[lang], { weekday: "short" }),
-    });
-  }
-  return out;
-}
+import MonthCalendar from "./MonthCalendar";
 
 export default function BookingForm({
   lang,
   t,
+  dayNotes,
   services,
   privacyHref,
+  onNoSlots,
 }: {
   lang: Locale;
   t: Dict["booking"];
+  dayNotes: Dict["pages"]["contact"]["dayNote"];
   services: { id: ServiceId; title: string }[];
   privacyHref: string;
+  /** Springt zum Formular für Wunschtermine außerhalb des Kalenders. */
+  onNoSlots: () => void;
 }) {
   const [step, setStep] = useState(0);
   const [service, setService] = useState<ServiceId | null>(null);
@@ -55,7 +46,21 @@ export default function BookingForm({
   const [reference, setReference] = useState<string | null>(null);
   const [pending, startTransition] = useTransition();
 
-  const days = upcomingDays(lang);
+  const mode: "online" | "inPerson" = format === "online" ? "online" : "inPerson";
+
+  const pill = (active: boolean) =>
+    `rounded-full px-5 py-2 text-[14px] font-medium transition-colors ${
+      active ? "bg-hayy-blue text-cream" : "text-ink/70 hover:text-ink"
+    }`;
+
+  // Ortwechsel kann den gewählten Tag ungültig machen, etwa Dienstag in
+  // Mannheim. Dann Auswahl zurücksetzen, statt einen toten Termin zu senden.
+  useEffect(() => {
+    if (date && !isOpenOn(format, date)) {
+      setDate(null);
+      setTime(null);
+    }
+  }, [format, date]);
 
   // Slots neu laden, sobald Datum oder Ort wechselt.
   useEffect(() => {
@@ -175,49 +180,91 @@ export default function BookingForm({
           <div>
             <h2 className="display text-2xl text-ink">{t.whenHeading}</h2>
 
-            <div role="radiogroup" aria-label={t.formatAria} className="mt-5 inline-flex rounded-full bg-warm-sand p-1">
-              {SESSION_FORMATS.map((f) => (
+            {/* Erst online oder vor Ort. Die Stadt wird nur bei einem
+                Präsenztermin gefragt, online hat keinen Standort. */}
+            <div className="mt-5">
+              <h3 className="text-[13px] font-semibold tracking-wide text-ink">{t.mode}</h3>
+              <div
+                role="radiogroup"
+                aria-label={t.mode}
+                className="mt-3 inline-flex rounded-full bg-warm-sand p-1"
+              >
                 <button
-                  key={f}
                   type="button"
                   role="radio"
-                  aria-checked={format === f}
-                  onClick={() => setFormat(f)}
-                  className={`rounded-full px-5 py-2 text-[14px] font-medium transition-colors ${
-                    format === f ? "bg-hayy-blue text-cream" : "text-ink/70 hover:text-ink"
-                  }`}
+                  aria-checked={mode === "online"}
+                  onClick={() => setFormat("online")}
+                  className={pill(mode === "online")}
                 >
-                  {FORMAT_LABELS[f]}
+                  {FORMAT_LABELS.online}
                 </button>
-              ))}
-            </div>
-
-            <div className="mt-7">
-              <h3 className="text-[13px] font-semibold tracking-wide text-ink">{t.day}</h3>
-              <div className="mt-3 flex gap-2 overflow-x-auto pb-2">
-                {days.map((d) => (
-                  <button
-                    key={d.iso}
-                    type="button"
-                    onClick={() => setDate(d.iso)}
-                    aria-pressed={date === d.iso}
-                    className={`flex shrink-0 flex-col items-center rounded-2xl border px-4 py-2.5 transition-colors ${
-                      date === d.iso
-                        ? "border-hayy-blue bg-hayy-blue text-cream"
-                        : "border-ink/12 text-ink/75 hover:border-hayy-blue/50"
-                    }`}
-                  >
-                    <span className="text-[11px] uppercase">{d.weekday}</span>
-                    <span className="text-[17px] font-semibold">{d.day}</span>
-                  </button>
-                ))}
+                <button
+                  type="button"
+                  role="radio"
+                  aria-checked={mode === "inPerson"}
+                  onClick={() => setFormat("dreieich")}
+                  className={pill(mode === "inPerson")}
+                >
+                  {t.inPerson}
+                </button>
               </div>
             </div>
 
-            {date && (
-              <div className="mt-7">
-                <h3 className="text-[13px] font-semibold tracking-wide text-ink">{t.time}</h3>
-                {slots === null ? (
+            {mode === "inPerson" && (
+              <div className="mt-6">
+                <h3 className="text-[13px] font-semibold tracking-wide text-ink">{t.city}</h3>
+                <div
+                  role="radiogroup"
+                  aria-label={t.city}
+                  className="mt-3 inline-flex rounded-full bg-warm-sand p-1"
+                >
+                  {LOCATION_KEYS.map((c) => (
+                    <button
+                      key={c}
+                      type="button"
+                      role="radio"
+                      aria-checked={format === c}
+                      onClick={() => setFormat(c)}
+                      className={pill(format === c)}
+                    >
+                      {FORMAT_LABELS[c]}
+                    </button>
+                  ))}
+                </div>
+                <p className="mt-3 flex max-w-[52ch] items-start gap-2.5 rounded-2xl bg-sky-mist/50 px-4 py-3 text-[13.5px] leading-relaxed text-ink/75">
+                  <Info size={16} className="mt-0.5 shrink-0 text-hayy-blue" aria-hidden />
+                  {dayNotes[format === "mannheim" ? "mannheim" : "dreieich"]}
+                </p>
+              </div>
+            )}
+
+            {/* Kalender links, Uhrzeiten rechts. Auf dem Handy untereinander. */}
+            <div className="mt-7 grid gap-8 md:grid-cols-[minmax(0,360px)_1fr] md:gap-10">
+              <div>
+                <h3 className="text-[13px] font-semibold tracking-wide text-ink">{t.day}</h3>
+                <div className="mt-3">
+                  <MonthCalendar
+                    lang={lang}
+                    openWeekdays={allowedWeekdays(format)}
+                    value={date}
+                    onChange={setDate}
+                    labels={{ prev: t.prevMonth, next: t.nextMonth }}
+                  />
+                </div>
+              </div>
+
+              <div>
+                <h3 className="text-[13px] font-semibold tracking-wide text-ink">
+                  {t.time}
+                  {date && (
+                    <span className="ml-2 font-normal text-muted">· {formatDate(date, lang)}</span>
+                  )}
+                </h3>
+                {!date ? (
+                  <p className="mt-3 rounded-2xl bg-warm-sand/60 p-4 text-[14.5px] leading-relaxed text-muted">
+                    {t.pickDay}
+                  </p>
+                ) : slots === null ? (
                   <p className="mt-3 flex items-center gap-2 text-[14.5px] text-muted">
                     <CircleNotch size={16} className="animate-spin" aria-hidden />
                     {t.loading}
@@ -225,25 +272,24 @@ export default function BookingForm({
                 ) : slots.length === 0 ? (
                   <p className="mt-3 rounded-2xl bg-warm-sand/70 p-4 text-[14.5px] leading-relaxed text-muted">
                     {t.noSlots}{" "}
-                    <a
-                      href={BRAND.whatsapp}
-                      target="_blank"
-                      rel="noopener noreferrer"
+                    <button
+                      type="button"
+                      onClick={onNoSlots}
                       className="font-semibold text-hayy-blue underline underline-offset-2"
                     >
                       {t.noSlotsLink}
-                    </a>
+                    </button>
                     .
                   </p>
                 ) : (
-                  <div className="mt-3 flex flex-wrap gap-2">
+                  <div className="mt-3 grid grid-cols-3 gap-2 sm:grid-cols-4 md:grid-cols-3 lg:grid-cols-4">
                     {slots.map((s) => (
                       <button
                         key={s}
                         type="button"
                         onClick={() => setTime(s)}
                         aria-pressed={time === s}
-                        className={`rounded-full border px-5 py-2.5 text-[14.5px] font-medium transition-colors ${
+                        className={`rounded-full border py-2.5 text-[14.5px] font-medium transition-colors ${
                           time === s
                             ? "border-hayy-blue bg-hayy-blue text-cream"
                             : "border-ink/12 text-ink/75 hover:border-hayy-blue/50"
@@ -255,7 +301,7 @@ export default function BookingForm({
                   </div>
                 )}
               </div>
-            )}
+            </div>
 
             <div className="mt-9 flex gap-3">
               <button

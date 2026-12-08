@@ -4,15 +4,42 @@ import * as React from "react";
 import { motion, useReducedMotion } from "motion/react";
 import * as Accordion from "@radix-ui/react-accordion";
 import { Minus, Plus } from "lucide-react";
+import {
+  Path,
+  Handshake,
+  Translate,
+  Clock,
+  LockSimple,
+  Wallet,
+  User,
+  VideoCamera,
+  CalendarCheck,
+  Question,
+  type Icon,
+} from "@phosphor-icons/react";
 import { cn } from "@/lib/utils";
 
 interface FAQItem {
   id: number;
   question: string;
   answer: string;
+  /** Schlüssel aus ICONS. Unbekannte Schlüssel fallen auf ein Fragezeichen zurück. */
   icon?: string;
-  iconPosition?: "left" | "right";
 }
+
+// Schlichte Linien-Icons statt Emojis: einheitlich, ruhig, passend zu
+// einer seriösen Praxis-Website.
+const ICONS: Record<string, Icon> = {
+  process: Path,
+  meeting: Handshake,
+  language: Translate,
+  duration: Clock,
+  privacy: LockSimple,
+  insurance: Wallet,
+  single: User,
+  online: VideoCamera,
+  booking: CalendarCheck,
+};
 
 interface FaqAccordionProps {
   data: FAQItem[];
@@ -54,7 +81,7 @@ export function FaqAccordion({
               <Accordion.Trigger className="flex w-full items-center justify-start gap-x-4 text-left">
                 <div
                   className={cn(
-                    "relative flex items-center space-x-2 rounded-xl p-2 transition-colors",
+                    "flex items-center gap-3 rounded-xl py-2 pr-3 pl-2.5 transition-colors",
                     openItem === item.id.toString()
                       ? // bewusst dunkleres Blau: primary auf primary/20 erreicht kein WCAG AA
                         "bg-primary/15 text-hayy-blue-deep"
@@ -62,22 +89,7 @@ export function FaqAccordion({
                     questionClassName,
                   )}
                 >
-                  {item.icon && (
-                    <span
-                      className={cn(
-                        "absolute bottom-6",
-                        item.iconPosition === "right" ? "right-0" : "left-0",
-                      )}
-                      style={{
-                        transform:
-                          item.iconPosition === "right"
-                            ? "rotate(7deg)"
-                            : "rotate(-4deg)",
-                      }}
-                    >
-                      {item.icon}
-                    </span>
-                  )}
+                  {item.icon && <FaqIcon name={item.icon} active={openItem === item.id.toString()} />}
                   <span className="font-medium">{item.question}</span>
                 </div>
 
@@ -122,5 +134,20 @@ export function FaqAccordion({
         ))}
       </Accordion.Root>
     </div>
+  );
+}
+
+function FaqIcon({ name, active }: { name: string; active: boolean }) {
+  const Glyph = ICONS[name] ?? Question;
+  return (
+    <span
+      aria-hidden
+      className={cn(
+        "flex h-8 w-8 shrink-0 items-center justify-center rounded-full transition-colors",
+        active ? "bg-white text-hayy-blue-deep" : "bg-white/70 text-hayy-blue",
+      )}
+    >
+      <Glyph size={17} weight="light" />
+    </span>
   );
 }

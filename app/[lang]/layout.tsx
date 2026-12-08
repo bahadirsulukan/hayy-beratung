@@ -3,6 +3,7 @@ import { EB_Garamond, Figtree } from "next/font/google";
 import "../globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import CookieConsent from "@/components/CookieConsent";
 import { LOCALES, languageAlternates, localizedHref } from "@/lib/i18n/config";
 import { getDictionary } from "@/lib/i18n";
 import { getLang } from "@/lib/i18n/params";
@@ -68,6 +69,7 @@ export default async function RootLayout({ children, params }: Props) {
         />
         <main className="flex-1">{children}</main>
         <Footer lang={lang} />
+        <CookieConsent lang={lang} t={d.cookies} />
       </body>
     </html>
   );

@@ -22,7 +22,7 @@ export default async function ProcessPage({ params }: Props) {
 
   return (
     <>
-      <PageHeader title={p.title} intro={p.intro} />
+      <PageHeader title={p.title} />
 
       <section className="px-5 py-16 lg:px-8 lg:py-24">
         <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-[1fr_420px] lg:gap-16">

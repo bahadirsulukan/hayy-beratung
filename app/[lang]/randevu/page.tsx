@@ -9,7 +9,7 @@ import { pageMetadata } from "@/lib/i18n/metadata";
 import { isSupabaseConfigured } from "@/lib/supabase/config";
 import PageHeader from "@/components/PageHeader";
 import Reveal from "@/components/Reveal";
-import BookingForm from "./BookingForm";
+import BookingSection from "./BookingSection";
 import MockScheduler from "./MockScheduler";
 
 type Props = { params: Promise<{ lang: string }> };
@@ -34,9 +34,11 @@ export default async function BookingPage({ params }: Props) {
         <div className="mx-auto grid max-w-7xl gap-10 lg:grid-cols-[1fr_360px] lg:gap-14">
           <Reveal>
             {bookingReady ? (
-              <BookingForm
+              <BookingSection
                 lang={lang}
                 t={d.booking}
+                forms={d.forms}
+                dayNotes={d.pages.contact.dayNote}
                 services={SERVICES.map((s) => ({ id: s.id, title: d.services.items[s.id].title }))}
                 privacyHref={localizedHref(lang, ROUTES.privacy)}
               />
@@ -71,9 +73,14 @@ export default async function BookingPage({ params }: Props) {
                     {p.online}
                   </p>
                   {LOCATIONS.map((loc) => (
-                    <p key={loc.city} className="flex items-start gap-3 text-[14.5px] leading-relaxed text-ink/75">
+                    <p key={loc.key} className="flex items-start gap-3 text-[14.5px] leading-relaxed text-ink/75">
                       <MapPin size={18} className="mt-0.5 shrink-0 text-hayy-blue" aria-hidden />
-                      {loc.city}, {loc.street}
+                      <span>
+                        {loc.city}, {loc.street}
+                        <span className="mt-0.5 block text-[13px] text-ink/50">
+                          {d.pages.contact.dayNote[loc.key]}
+                        </span>
+                      </span>
                     </p>
                   ))}
                 </div>

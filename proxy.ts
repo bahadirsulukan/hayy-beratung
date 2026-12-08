@@ -1,5 +1,6 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { DEFAULT_LOCALE, LOCALES, hasLocale, type Locale } from "@/lib/i18n/config";
+import { updateAdminSession } from "@/lib/supabase/middleware";
 
 /**
  * Sprache für Adressen ohne Präfix bestimmen.
@@ -26,8 +27,14 @@ function preferredLocale(request: NextRequest): Locale {
   return wanted.map((w) => w.lang).find(hasLocale) ?? DEFAULT_LOCALE;
 }
 
-export function proxy(request: NextRequest) {
+export async function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl;
+
+  // Der Admin-Bereich ist einsprachig und bekommt deshalb kein
+  // Sprachpräfix. Stattdessen wird hier die Session erneuert und geprüft.
+  if (pathname === "/admin" || pathname.startsWith("/admin/")) {
+    return updateAdminSession(request);
+  }
 
   const hasPrefix = LOCALES.some(
     (l) => pathname === `/${l}` || pathname.startsWith(`/${l}/`),
