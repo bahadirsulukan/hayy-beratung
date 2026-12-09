@@ -483,7 +483,7 @@ export const de: Dict = {
     booking: {
       metaTitle: "Termin vereinbaren | HAYY Beratung",
       metaDescription:
-        "Termin in Dreieich, Mannheim oder online. Tag und Uhrzeit wählen, die Bestätigung kommt per SMS und E-Mail.",
+        "Termin in Dreieich, Mannheim oder online. Tag und Uhrzeit wählen, die Bestätigung kommt per E-Mail.",
       title: "Termin vereinbaren",
       intro:
         "Wählen Sie im Kalender einen passenden Tag und eine Uhrzeit. Wir prüfen Ihre Anfrage zeitnah und bestätigen Ihnen den Termin.",
@@ -553,7 +553,7 @@ export const de: Dict = {
     submit: "Termin vereinbaren",
     successTitle: "Ihr Termin ist bei uns angekommen",
     successText:
-      "Ihr Termin für ein Gespräch ({format}) am {date} um {time} Uhr ist eingegangen. Sobald er bestätigt ist, erhalten Sie eine SMS und eine E-Mail. Das geschieht in der Regel noch am selben Tag.",
+      "Ihr Termin für ein Gespräch ({format}) am {date} um {time} Uhr ist eingegangen. Sobald er bestätigt ist, erhalten Sie eine E-Mail. Das geschieht in der Regel noch am selben Tag.",
     reference: "Ihre Terminnummer:",
     urgent: "Wenn es eilt, schreiben Sie uns per WhatsApp",
     inquiry: {

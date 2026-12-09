@@ -477,7 +477,7 @@ export const en: Dict = {
     booking: {
       metaTitle: "Book an appointment | HAYY Beratung",
       metaDescription:
-        "Book an appointment in Dreieich, Mannheim or online. Choose a day and time; confirmation arrives by SMS and email.",
+        "Book an appointment in Dreieich, Mannheim or online. Choose a day and time; confirmation arrives by email.",
       title: "Book an appointment",
       intro:
         "Choose a suitable day and time in the calendar below. We review your request promptly and confirm your appointment.",
@@ -547,7 +547,7 @@ export const en: Dict = {
     submit: "Book appointment",
     successTitle: "Your appointment has reached us",
     successText:
-      "Your {format} session on {date} at {time} has been recorded. Once it is confirmed you will receive an SMS and an email, usually on the same day.",
+      "Your {format} session on {date} at {time} has been recorded. Once it is confirmed you will receive an email, usually on the same day.",
     reference: "Your appointment number:",
     urgent: "If it's urgent, message us on WhatsApp",
     inquiry: {

@@ -477,7 +477,7 @@ export const tr = {
     booking: {
       metaTitle: "Randevu Al | HAYY Beratung",
       metaDescription:
-        "Dreieich, Mannheim veya online randevu. Size uygun gün ve saati seçin; randevu onayı SMS ve e-posta ile iletilir.",
+        "Dreieich, Mannheim veya online randevu. Size uygun gün ve saati seçin; randevu onayı e-posta ile iletilir.",
       title: "Randevu al",
       intro:
         "Size uygun gün ve saati aşağıdaki takvimden seçebilirsiniz. Talebiniz kısa süre içinde değerlendirilir ve randevunuz tarafınıza onaylanır.",
@@ -547,7 +547,7 @@ export const tr = {
     submit: "Randevu Al",
     successTitle: "Randevunuz bize ulaştı",
     successText:
-      "{date} günü saat {time} için {format} görüşme talebiniz alınmıştır. Randevunuz onaylandığında SMS ve e-posta ile bilgilendirileceksiniz. Onay işlemi genellikle aynı gün içinde tamamlanır.",
+      "{date} günü saat {time} için {format} görüşme talebiniz alınmıştır. Randevunuz onaylandığında e-posta ile bilgilendirileceksiniz. Onay işlemi genellikle aynı gün içinde tamamlanır.",
     reference: "Randevu numaranız:",
     urgent: "Acil durumlarda WhatsApp üzerinden ulaşabilirsiniz",
     // Anfrage für Sonntage und Zeiten, die der Kalender nicht anbietet.
