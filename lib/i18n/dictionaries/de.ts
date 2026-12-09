@@ -12,7 +12,7 @@ export const de: Dict = {
   meta: {
     title: "HAYY Beratung | Psychologische Beratung auf Türkisch in Deutschland",
     description:
-      "Psychologische Beratung auf Türkisch: persönlich in Dreieich und Mannheim, online aus aller Welt. Paar- und Familienberatung, Kinder und Jugendliche, Einzelberatung, Trauerbegleitung, Business Coaching, Hypnose-Coaching.",
+      "Psychologische Beratung auf Türkisch mit Serdar Külçür: persönlich in Dreieich und Mannheim, online aus aller Welt. Paar- und Familienberatung, Kinder und Jugendliche, Einzelberatung, Trauerbegleitung, Business Coaching, Hypnose-Coaching.",
   },
 
   common: {
@@ -36,17 +36,17 @@ export const de: Dict = {
   },
 
   hero: {
-    before: "Beratung auf",
-    highlight: "Türkisch",
-    after: "in Deutschland",
-    sub: "Persönlich in Dreieich und Mannheim, online aus aller Welt. Ein Ort, an dem Sie sich wohlfühlen können.",
+    before: "Ihre Gefühle",
+    highlight: "ohne Übersetzung",
+    after: "teilen",
+    sub: "Mit Serdar Külçür persönlich in Dreieich und Mannheim oder online von überall auf der Welt.",
     secondary: "Beratungsbereiche",
     alt: "Beratungsraum von HAYY Beratung: zwei Sessel im weichen Tageslicht",
   },
 
   trust: [
     "Mitglied im VFP",
-    "Kooperation mit Moodist, Istanbul",
+    "Kooperation mit dem Moodist Krankenhaus",
     "Dreieich und Mannheim",
     "Türkisch und Englisch",
   ],
@@ -58,27 +58,27 @@ export const de: Dict = {
     items: {
       "cift-aile": {
         title: "Paar-, Ehe- und Familienberatung",
-        text: "Wenn die Kommunikation stockt und Vertrauen verletzt wurde, gehen wir den Weg gemeinsam. Es geht nicht darum, wer recht hat, sondern darum, einander wieder zu hören.",
+        text: "Professionelle Unterstützung für Paare und Familien in Zeiten, in denen die Kommunikation schwierig geworden und Vertrauen verletzt ist. Ziel ist nicht, festzustellen, wer recht hat, sondern das gegenseitige Verständnis wiederherzustellen.",
         detail:
-          "Die meisten Paare kommen zu uns, weil sie weniger vom Inhalt ihrer Streits erschöpft sind als von der Art, wie sie streiten. Dasselbe Thema kehrt in immer neuen Worten zurück, und beide fühlen sich unverstanden. In den Gesprächen machen wir diesen Kreislauf gemeinsam sichtbar und finden heraus, an welcher Stelle Sie einander verlieren. Bei Bedarf sprechen wir auch einzeln mit Ihnen. Unterschiedliche Erwartungen, etwa wenn ein Partner in Deutschland und der andere in der Türkei aufgewachsen ist, werden ebenfalls Teil des Gesprächs.",
+          "Die meisten Paare kommen zu uns, weil sie weniger vom Inhalt ihrer Streits erschöpft sind als von der Art, wie sie streiten. Dasselbe Thema kehrt in immer neuen Worten zurück, und beide fühlen sich unverstanden. In den Gesprächen wird dieser Kreislauf sichtbar gemacht und herausgearbeitet, an welcher Stelle die Entfremdung in der Beziehung begonnen hat. Bei Bedarf finden auch Einzelgespräche mit beiden Seiten statt. Unterschiedliche Erwartungen von Partnern, die in Deutschland und in der Türkei aufgewachsen sind, werden ebenfalls als Teil des Prozesses betrachtet.",
         forWhom: [
-          "Sie immer wieder denselben Streit führen",
-          "Vertrauen durch ein Ereignis beschädigt wurde",
-          "Sie zwischen Trennung und Weitermachen schwanken",
-          "Sie sich bei der Erziehung nicht einig sind",
-          "die Einmischung der Familien Sie belastet",
+          "Sie häufig ähnliche Auseinandersetzungen erleben",
+          "das Vertrauen in Ihrer Beziehung verletzt wurde",
+          "es Ihnen schwerfällt, über die Zukunft Ihrer Beziehung zu entscheiden",
+          "Sie bei der Erziehung keine gemeinsame Haltung finden",
+          "die Einmischung älterer Familienmitglieder Sie belastet",
         ],
       },
       "cocuk-genc": {
         title: "Kinder- und Jugendberatung",
-        text: "Begleitung für Ihr Kind und für Sie bei Schwierigkeiten in der Schule, mit Gleichaltrigen und beim Aufwachsen zwischen zwei Kulturen.",
+        text: "Begleitung für Kinder, Jugendliche und Eltern bei Schwierigkeiten in der Schule, mit Gleichaltrigen und beim Aufwachsen zwischen zwei Kulturen.",
         detail:
-          "Kinder, die in Deutschland aufwachsen, pendeln zwischen zwei Welten: zu Hause und in der Schule. Das kann eine Bereicherung sein und manchmal eine anstrengende Last. Mit Kindern und Jugendlichen wird in einer Sprache gearbeitet, die ihrem Alter entspricht: mit Jüngeren über Spiel und Malen, mit Jugendlichen im direkten Gespräch. Eltern bleiben dabei nicht außen vor, auch mit Ihnen sprechen wir in regelmäßigen Abständen.",
+          "Kinder, die in Deutschland aufwachsen, leben zu Hause und in der Schule zwischen zwei kulturellen Rahmen. Das kann eine Bereicherung sein, mitunter aber auch zu einer ernsthaften Belastung werden. Mit Kindern und Jugendlichen wird altersgerecht gearbeitet: mit Jüngeren über Spiel und Malen, mit Jugendlichen im direkten Gespräch. Die Eltern werden einbezogen, und auch mit ihnen finden in regelmäßigen Abständen Gespräche statt.",
         forWhom: [
-          "die Schulleistungen unerwartet nachgelassen haben",
+          "die Schulleistungen Ihres Kindes deutlich nachgelassen haben",
           "Ihr Kind sich zurückzieht oder Wutausbrüche hat",
           "Sie Mobbing vermuten",
-          "die Kommunikation in der Pubertät abgerissen ist",
+          "die Kommunikation in der Pubertät stark nachgelassen hat",
           "es in der Familie eine Trennung, einen Umzug oder einen Verlust gab",
         ],
       },
@@ -86,52 +86,52 @@ export const de: Dict = {
         title: "Business Coaching",
         text: "Strukturierte Begleitung bei Karriereentscheidungen, Überlastung im Job und Kommunikationsproblemen am Arbeitsplatz.",
         detail:
-          "Serdar Külçür war viele Jahre Führungskraft in internationalen Unternehmen. Die Sprache der Geschäftswelt müssen Sie ihm deshalb nicht erst erklären. Wir arbeiten strukturiert an beruflichen Übergängen, Teamführung, dem Ankommen in der deutschen Arbeitskultur und frühen Warnsignalen von Überlastung.",
+          "Serdar Külçür war viele Jahre Führungskraft in internationalen Unternehmen. Dank dieser Erfahrung werden die Dynamiken der Geschäftswelt im Coaching richtig eingeordnet. Gearbeitet wird strukturiert an beruflichen Übergängen, Teamführung, dem Ankommen in der deutschen Arbeitskultur und frühen Warnsignalen von Überlastung.",
         forWhom: [
           "Sie über einen Jobwechsel nachdenken, sich aber nicht entscheiden können",
-          "die Montagmorgen immer schwerer werden",
-          "es im Team ständig Konflikte gibt",
-          "Ihnen die deutsche Arbeitskultur Mühe macht",
+          "das Berufsleben für Sie zu einer immer größeren Last geworden ist",
+          "Sie im Team anhaltende Konflikte erleben",
+          "es Ihnen schwerfällt, sich an die deutsche Arbeitskultur anzupassen",
           "Sie die Idee der Selbstständigkeit klären möchten",
         ],
       },
       yas: {
         title: "Trauer- und Verlustbegleitung",
-        text: "Nach dem Verlust eines geliebten Menschen, einer Beziehung oder der Heimat müssen Sie nicht allein bleiben. Trauer hat ihr eigenes Tempo, und das respektieren wir.",
+        text: "Professionelle Begleitung nach dem Verlust eines nahestehenden Menschen, einer Beziehung oder der Heimat. Jeder Trauerprozess hat seinen eigenen Verlauf, und dieser Verlauf wird respektiert.",
         detail:
-          "Trauer entsteht nicht nur durch den Tod. Auch das Ende einer Beziehung, der Verlust der Gesundheit oder eine zurückgelassene Heimat sind Trauerprozesse. Verluste in der Fremde bringen eigene Schwierigkeiten mit sich: nicht rechtzeitig zur Beerdigung zu kommen, fern von vertrauten Ritualen zu sein, niemanden in der Nähe zu haben, mit dem man den Schmerz teilen kann. In diesen Gesprächen werden Sie nicht gedrängt. Es geht nicht ums Vergessen, sondern darum, mit dem Verlust leben zu lernen.",
+          "Trauer entsteht nicht nur durch den Tod. Auch das Ende einer Beziehung, der Verlust der Gesundheit oder eine zurückgelassene Heimat sind Trauerprozesse. Verluste in der Fremde bringen eigene Schwierigkeiten mit sich: nicht rechtzeitig zur Beerdigung zu kommen, fern von vertrauten Ritualen zu sein, niemanden in der Nähe zu haben, mit dem man den Schmerz teilen kann. In diesen Gesprächen bestimmen Sie das Tempo. Es geht nicht ums Vergessen, sondern darum, mit dem Verlust leben zu lernen.",
         forWhom: [
           "Sie einen nahestehenden Menschen verloren haben",
-          "Sie es nicht rechtzeitig zur Beerdigung geschafft haben",
+          "Sie an der Beerdigung eines nahestehenden Menschen nicht teilnehmen konnten",
           "ein Gefühl der Leere schon lange anhält",
-          "Sie nach einer Scheidung oder Trennung nicht wieder Fuß fassen",
+          "es Ihnen schwerfällt, sich nach einer Scheidung oder Trennung wieder zu fangen",
           "Sie um das trauern, was Sie mit der Migration zurückgelassen haben",
         ],
       },
       bireysel: {
         title: "Einzelberatung und Coaching",
-        text: "Einzelgespräche zu innerer Anspannung, Stress, Selbstvertrauen und Lebensentscheidungen. Eine Stunde, die nur Ihnen gehört.",
+        text: "Einzelgespräche zu innerer Unruhe, Stress, Selbstvertrauen und wichtigen Lebensentscheidungen. Die Gespräche geben Ihnen Zeit, sich selbst besser kennenzulernen.",
         detail:
-          "Manchmal lässt sich das Problem gar nicht genau benennen, man spürt nur, dass etwas nicht stimmt. Genau dafür sind Einzelgespräche da: eine Stunde in der Woche, die nur Ihnen gehört und in der Sie niemandem Rechenschaft schulden. Innere Unruhe, der Umgang mit Stress, Selbstvertrauen, Grenzen setzen und große Lebensentscheidungen sind die Themen, mit denen wir am häufigsten arbeiten.",
+          "Manchmal lässt sich eine Schwierigkeit nicht klar benennen; man spürt nur, dass etwas nicht stimmt. Einzelgespräche geben Ihnen Zeit, solche Situationen in einem strukturierten Rahmen zu betrachten. Innere Unruhe, der Umgang mit Stress, Selbstvertrauen, Grenzen setzen und wichtige Lebensentscheidungen gehören zu den häufigsten Themen.",
         forWhom: [
-          "Sie ständig innerlich angespannt sind",
-          "es Ihnen schwerfällt, Nein zu sagen",
-          "eine große Entscheidung vor Ihnen liegt",
-          "Sie Raum suchen, sich selbst besser kennenzulernen",
+          "Sie ständig innere Unruhe und Anspannung spüren",
+          "es Ihnen schwerfällt, Grenzen zu setzen",
+          "eine wichtige Entscheidung vor Ihnen liegt",
+          "Sie sich selbst besser kennenlernen möchten",
           "Sie sich in Deutschland einsam fühlen",
         ],
       },
       hipnoz: {
         title: "Hypnose-Coaching",
-        text: "Hypnosegestützte Arbeit zu Entspannung, Prüfungsnervosität und Gewohnheiten.",
+        text: "Hypnosegestützte Arbeit zu Schlafrhythmus, Prüfungsnervosität und Gewohnheiten.",
         detail:
-          "Hypnose bedeutet nicht, wie im Film die Kontrolle zu verlieren. Sie ist ein Zustand tiefer Entspannung und Konzentration: Sie wissen jederzeit, was geschieht, und tun nichts, was Sie nicht möchten. Serdar Külçür setzt diese Methode begleitend ein, vor allem zur Entspannung vor dem Einschlafen, bei Nervosität vor Prüfungen und Präsentationen sowie bei der Veränderung von Gewohnheiten.",
+          "Anders als oft angenommen bedeutet Hypnose keinen Kontrollverlust. Sie ist ein Zustand tiefer Entspannung und Konzentration: Sie bleiben die ganze Zeit bei Bewusstsein, und nichts geschieht gegen Ihren Willen. Serdar Külçür setzt diese Methode begleitend ein, vor allem beim Schlafrhythmus, bei Nervosität vor Prüfungen und Präsentationen sowie bei der Veränderung von Gewohnheiten.",
         forWhom: [
-          "Sie abends schwer abschalten können",
-          "Sie vor Prüfungen oder Präsentationen blockieren",
+          "es Ihnen schwerfällt, einzuschlafen",
+          "Sie vor Prüfungen oder Präsentationen starke Nervosität spüren",
           "Sie eine Gewohnheit ablegen möchten",
-          "Sie viel körperliche Anspannung spüren",
-          "Sie lernen möchten, sich zu entspannen",
+          "Sie starke körperliche Anspannung spüren",
+          "Sie Entspannungstechniken lernen möchten",
         ],
       },
     },
@@ -160,19 +160,19 @@ export const de: Dict = {
     steps: [
       {
         title: "Termin",
-        text: "Wählen Sie im Kalender einen Tag und eine Uhrzeit oder schreiben Sie uns per WhatsApp. Sobald Ihr Termin bestätigt ist, erhalten Sie eine Nachricht.",
+        text: "Wählen Sie im Online-Kalender einen passenden Tag und eine Uhrzeit oder fragen Sie einen Termin per WhatsApp an. Sobald Ihr Termin bestätigt ist, werden Sie informiert.",
       },
       {
         title: "Erstgespräch",
-        text: "Im Kennenlerngespräch klären wir gemeinsam, was Sie brauchen, und entwerfen einen Plan, der zu Ihnen passt.",
+        text: "Im Kennenlerngespräch wird Ihr Anliegen gemeinsam geklärt und ein persönlicher Arbeitsplan erstellt.",
       },
       {
         title: "Zusammenarbeit",
-        text: "Wir arbeiten in regelmäßigen Sitzungen. Jede Sitzung dauert 50 Minuten und gehört ganz Ihnen.",
+        text: "Der Prozess wird in regelmäßigen Sitzungen fortgeführt. Jede Sitzung dauert 50 Minuten.",
       },
       {
         title: "Ziel erreicht",
-        text: "Wenn es Ihnen besser geht, beenden wir die Begleitung gemeinsam. Die Tür bleibt immer offen.",
+        text: "Sind die vereinbarten Ziele erreicht, wird der Prozess in gemeinsamer Entscheidung abgeschlossen. Bei Bedarf können Sie jederzeit erneut Unterstützung in Anspruch nehmen.",
       },
     ],
     details: [
@@ -182,15 +182,15 @@ export const de: Dict = {
       },
       {
         title: "Wie viele Sitzungen sind nötig?",
-        text: "Das hängt ganz vom Thema und von Ihnen ab. Manchen reichen vier oder fünf Gespräche, andere Prozesse erstrecken sich über Monate. Nach dem Erstgespräch geben wir Ihnen eine ehrliche Einschätzung und empfehlen nie mehr Sitzungen als nötig.",
+        text: "Die Anzahl der Sitzungen hängt vom Thema und von der Person ab. Manchen reichen vier oder fünf Gespräche, andere Prozesse erstrecken sich über Monate. Nach dem Erstgespräch geben wir Ihnen eine ehrliche Einschätzung und empfehlen nie mehr Sitzungen als nötig.",
       },
       {
         title: "Online oder vor Ort?",
         text: "Beides ist möglich. Sie können uns in Dreieich oder Mannheim persönlich treffen oder von überall auf der Welt online teilnehmen. Für Online-Gespräche nutzen wir eine verschlüsselte Videoverbindung.",
       },
       {
-        title: "Bleibt alles vertraulich?",
-        text: "Ja. Der Schutz Ihrer Privatsphäre hat für uns höchste Priorität. Ihre Identität und alles, was Sie erzählen, werden an keine Institution und keine Person weitergegeben; alle Gespräche unterliegen der Schweigepflicht. Auch bei Paar- und Familiengesprächen bleiben Einzelgespräche vertraulich.",
+        title: "Wie wird die Vertraulichkeit gewährleistet?",
+        text: "Der Schutz Ihrer Privatsphäre hat für uns höchste Priorität. Ihre Identität und alles, was Sie erzählen, werden an keine Institution und keine Person weitergegeben; alle Gespräche unterliegen der Schweigepflicht. Auch bei Paar- und Familiengesprächen bleiben Einzelgespräche vertraulich.",
       },
       {
         title: "Wie buche ich ein Online-Gespräch?",
@@ -225,7 +225,7 @@ export const de: Dict = {
         duration: "75 Minuten",
         items: [
           "Kennenlernen und Bedarfsklärung",
-          "Ein Ablaufplan, der zu Ihnen passt",
+          "Ein persönlicher Ablaufplan",
           "Eine ehrliche Einschätzung, wie viele Gespräche nötig sind",
         ],
       },
@@ -241,19 +241,19 @@ export const de: Dict = {
     },
     firstSession: {
       title: "Das Erstgespräch ist nicht Pflicht, aber empfohlen",
-      text: "Sie können direkt mit einer Sitzung von 50 Minuten beginnen. Wir empfehlen dennoch das Erstgespräch: In einer einzigen längeren Sitzung zu klären, woran Sie arbeiten möchten, erspart Ihnen eine monatelange Suche. Am Ende dieses Gesprächs haben Sie einen konkreten Plan und eine realistische Einschätzung, wie viele Sitzungen nötig sind. Wenn es für Sie nicht passt, müssen Sie nicht weitermachen.",
+      text: "Sie können direkt mit einer Sitzung von 50 Minuten beginnen. Wir empfehlen dennoch das Erstgespräch: Werden die Arbeitsziele in einem ausführlichen Erstgespräch geklärt, verläuft der Prozess effizienter und gezielter. Am Ende des Gesprächs erhalten Sie einen konkreten Arbeitsplan und eine realistische Einschätzung, wie viele Sitzungen nötig sind. Sie sind nicht verpflichtet, den Prozess fortzusetzen.",
     },
     notes: [
       {
         title: "Zahlt die Krankenkasse?",
-        text: "Nein. Weder die gesetzliche noch die private Krankenversicherung übernimmt die Sitzungskosten; Sie tragen sie selbst. Dafür müssen Sie nicht monatelang auf einen Termin warten.",
+        text: "Nein. Weder die gesetzliche noch die private Krankenversicherung übernimmt die Sitzungskosten; sie werden direkt von Ihnen bezahlt. Dadurch erhalten Sie einen Termin ohne lange Wartezeiten.",
       },
       {
         title: "Wie wird bezahlt?",
         text: "Bei Sitzungen vor Ort wird am Ende der Sitzung bar bezahlt; eine Zahlung per PayPal oder Überweisung ist ebenfalls möglich. Online-Termine werden mit der vorherigen Zahlung des Sitzungshonorars verbindlich. Bei längeren Prozessen ist eine monatliche Sammelrechnung möglich.",
       },
       {
-        title: "Wie funktioniert die Absage?",
+        title: "Welche Stornobedingungen gelten?",
         text: "Wenn Sie Ihren Termin spätestens 48 Stunden (2 Tage) vorher schriftlich absagen, entstehen keine Kosten. Bei späteren Absagen und nicht wahrgenommenen Terminen wird das volle Sitzungshonorar berechnet, ausgenommen sind Fälle wie Unfall oder Krankheit.",
       },
       {
@@ -270,22 +270,22 @@ export const de: Dict = {
   faq: {
     heading: "Häufig gestellte Fragen",
     intro:
-      "Was Menschen vor ihrer ersten Beratung am häufigsten wissen möchten. Wenn Ihre Frage nicht dabei ist, schreiben Sie uns gern.",
-    link: "Ich habe eine andere Frage",
+      "Hier finden Sie Antworten auf die häufigsten Fragen zur Beratung. Wenn Ihre Frage nicht beantwortet wird, können Sie gern Kontakt mit uns aufnehmen.",
+    link: "Für weitere Fragen Kontakt aufnehmen",
     items: [
       {
         id: 1,
         icon: "process",
         question: "Wie läuft die Beratung ab?",
         answer:
-          "In vier Schritten: Sie vereinbaren im Kalender einen Termin, im Erstgespräch klären wir gemeinsam Ihr Anliegen, wir arbeiten in regelmäßigen Sitzungen von 50 Minuten, und wenn es Ihnen besser geht, beenden wir die Begleitung gemeinsam.",
+          "Der Prozess besteht aus vier Schritten: der Terminvereinbarung, dem Erstgespräch, in dem Ihr Anliegen geklärt wird, regelmäßigen Sitzungen von 50 Minuten und dem gemeinsam beschlossenen Abschluss, sobald die Ziele erreicht sind.",
       },
       {
         id: 2,
         icon: "meeting",
-        question: "Was passiert im ersten Gespräch?",
+        question: "Was geschieht im Erstgespräch?",
         answer:
-          "Wir lernen uns kennen und hören Ihnen zu. Sie müssen nichts entscheiden und nicht alles erzählen. Am Ende haben Sie einen konkreten Plan.",
+          "Im Erstgespräch lernen wir uns kennen, und Ihr Anliegen wird ausführlich betrachtet. In diesem Stadium wird keine Entscheidung von Ihnen erwartet. Am Ende des Gesprächs erhalten Sie einen konkreten Arbeitsplan.",
       },
       {
         id: 3,
@@ -303,29 +303,29 @@ export const de: Dict = {
       {
         id: 5,
         icon: "privacy",
-        question: "Bleibt alles vertraulich?",
+        question: "Werden die Inhalte der Gespräche vertraulich behandelt?",
         answer:
           "Ja. Ihre Identität und alles, was Sie erzählen, werden an keine Institution und keine Person weitergegeben; alle Gespräche unterliegen der Schweigepflicht.",
       },
       {
         id: 6,
         icon: "insurance",
-        question: "Zahlt die Krankenkasse?",
-        answer: "Nein. Weder die gesetzliche noch die private Krankenversicherung übernimmt die Kosten; Sie tragen sie selbst. Dafür müssen Sie nicht monatelang auf einen Termin warten.",
+        question: "Übernimmt die Krankenkasse die Kosten?",
+        answer: "Nein. Weder die gesetzliche noch die private Krankenversicherung übernimmt die Sitzungskosten; sie werden von Ihnen selbst bezahlt. Dadurch erhalten Sie einen Termin ohne lange Wartezeiten.",
       },
       {
         id: 7,
         icon: "single",
-        question: "Mein Partner möchte nicht mitkommen. Kann ich allein kommen?",
+        question: "Mein Partner möchte nicht an den Gesprächen teilnehmen. Kann ich allein kommen?",
         answer:
-          "Selbstverständlich. Schon wenn sich eine Person verändert, kann sich das Gleichgewicht in der Beziehung verschieben.",
+          "Ja. Auch wenn nur eine Seite am Prozess teilnimmt, kann sich das positiv auf die Dynamik der Beziehung auswirken.",
       },
       {
         id: 8,
         icon: "online",
-        question: "Funktioniert ein Online-Gespräch genauso gut?",
+        question: "Sind Online-Gespräche so wirksam wie Gespräche vor Ort?",
         answer:
-          "Bei den meisten Themen ja. Sie können von überall auf der Welt teilnehmen und sparen sich den Weg.",
+          "Bei vielen Themen ja. Sie können von überall auf der Welt teilnehmen und müssen keine Zeit für die Anfahrt einplanen.",
       },
       {
         id: 9,
@@ -414,7 +414,7 @@ export const de: Dict = {
   seminars: {
     eyebrow: "Seminare und Fortbildung",
     heading: "Seminaranfrage für Ihre Einrichtung",
-    text: "Für Schulen, Vereine, Gemeinden und Unternehmen gestalten wir Seminare und Workshops auf Türkisch zu Erziehung, Kommunikation, Stressbewältigung und interkulturellem Zusammenleben. Inhalt und Dauer legen wir gemeinsam nach dem Bedarf Ihrer Einrichtung fest.",
+    text: "Für Schulen, Vereine, Moscheegemeinden und Unternehmen gestalten wir Seminare und Workshops auf Türkisch zu Erziehung, Kommunikation, Stressbewältigung und interkulturellem Zusammenleben. Inhalt und Dauer legen wir gemeinsam nach dem Bedarf Ihrer Einrichtung fest.",
     cta: "Für eine Seminaranfrage Kontakt aufnehmen",
     topicsHeading: "Häufig angefragte Themen",
     topics: [
@@ -433,7 +433,7 @@ export const de: Dict = {
       metaDescription:
         "Paar- und Familienberatung, Kinder- und Jugendberatung, Business Coaching, Trauerbegleitung, Einzelberatung, Hypnose-Coaching. Auf Türkisch in Dreieich und Mannheim.",
       title: "Unsere Beratungsbereiche",
-      forWhom: "Das passt zu Ihnen, wenn",
+      forWhom: "Diese Unterstützung kann passend sein, wenn",
     },
     process: {
       metaTitle: "Ablauf der Beratung | HAYY Beratung",
@@ -450,7 +450,7 @@ export const de: Dict = {
       title: "Über uns",
     },
     pricing: {
-      metaTitle: "Preise | HAYY Beratung",
+      metaTitle: "Sitzungspreise | HAYY Beratung",
       metaDescription:
         "Sitzung 50 Minuten 120 Euro. Erstgespräch 75 Minuten 180 Euro oder 100 Minuten 240 Euro. Informationen zu Zahlung, Absage und Krankenkasse.",
       ctaTitle: "Haben Sie Fragen?",
@@ -461,22 +461,22 @@ export const de: Dict = {
       metaTitle: "Kontakt | HAYY Beratung",
       metaDescription:
         "Unsere Standorte in Dreieich (Robert-Bosch-Str. 5B, Gesundheitswelt) und Mannheim (Rathenaustraße 17, Villa Eden), Telefon, E-Mail und WhatsApp.",
-      title: "So erreichen Sie uns",
+      title: "Kontakt",
       intro:
-        "Wir beraten persönlich in Dreieich und Mannheim, online können Sie von überall auf der Welt teilnehmen. Ganz wie es für Sie passt.",
+        "Die Gespräche finden persönlich in unseren Praxen in Dreieich und Mannheim oder online von überall auf der Welt statt.",
       phone: "Telefon",
-      whatsappNote: "Schnellste Antwort",
+      whatsappNote: "Schnellster Kontaktweg",
       email: "E-Mail",
       instagram: "Instagram",
       directions: "Route planen",
       hoursHeading: "Öffnungszeiten",
       hoursText:
-        "Gespräche finden nach Vereinbarung statt. Auch außerhalb der Öffnungszeiten können Sie eine Anfrage hinterlassen, wir melden uns am nächsten Werktag.",
+        "Gespräche finden ausschließlich nach Terminvereinbarung statt. Anfragen außerhalb der Öffnungszeiten werden am nächsten Werktag beantwortet.",
       mapTitle: "Satellitenansicht Standort {city}",
-      formHeading: "Nachricht hinterlassen",
+      formHeading: "Kontaktformular",
       formIntro: "Für Ihre Fragen können Sie das folgende Formular ausfüllen.",
       dayNote: {
-        dreieich: "An allen Tagen außer Donnerstag finden die Gespräche in Dreieich statt.",
+        dreieich: "In Dreieich finden die Gespräche von Montag bis Samstag statt, außer donnerstags.",
         mannheim: "Am Standort Mannheim finden Gespräche ausschließlich donnerstags statt.",
       },
     },
@@ -524,13 +524,13 @@ export const de: Dict = {
 
   booking: {
     steps: ["Bereich", "Termin", "Angaben"],
-    serviceLegend: "Wobei dürfen wir Sie unterstützen?",
-    serviceHint: "Wenn Sie unsicher sind, wählen Sie Einzelberatung. Im Erstgespräch klären wir alles Weitere.",
-    whenHeading: "Wann passt es Ihnen?",
+    serviceLegend: "Wobei wünschen Sie Unterstützung?",
+    serviceHint: "Wenn Sie unsicher sind, können Sie Einzelberatung wählen; das Thema wird im Erstgespräch geklärt.",
+    whenHeading: "Ihr gewünschtes Datum und Ihre Uhrzeit",
     formatAria: "Ort des Gesprächs",
     mode: "Art des Gesprächs",
     inPerson: "Vor Ort",
-    city: "An welchem Standort?",
+    city: "Standort",
     day: "Tag",
     time: "Uhrzeit",
     loading: "Freie Zeiten werden geladen",
@@ -541,12 +541,12 @@ export const de: Dict = {
     noSlotsLink: "hinterlassen Sie eine Terminanfrage",
     back: "Zurück",
     next: "Weiter",
-    contactHeading: "Wie erreichen wir Sie?",
+    contactHeading: "Ihre Kontaktdaten",
     when: "{date}, {time} Uhr, {format}",
     name: "Vor- und Nachname",
     email: "E-Mail",
     phone: "Telefon",
-    notes: "Was Sie uns noch mitteilen möchten",
+    notes: "Zusätzliche Hinweise",
     optional: "(optional)",
     consent: "Ich bin einverstanden, dass meine Angaben zur Bearbeitung meines Termins gespeichert werden.",
     privacyLink: "Datenschutzerklärung",
@@ -613,10 +613,10 @@ export const de: Dict = {
         "Ihre Seminaranfrage ist eingegangen. Wir melden uns schnellstmöglich zu Thema, Termin und Umfang bei Ihnen.",
     },
     contact: {
-      heading: "Nachricht hinterlassen",
-      intro: "Für Ihre Fragen können Sie das folgende Formular ausfüllen. Scrollen ist nicht nötig.",
+      heading: "Kontaktformular",
+      intro: "Für Ihre Fragen können Sie das folgende Formular ausfüllen.",
       message: "Ihre Nachricht",
-      messagePlaceholder: "Wie können wir Ihnen helfen?",
+      messagePlaceholder: "Ihre Nachricht an uns",
       submit: "Nachricht senden",
       successTitle: "Ihre Nachricht ist bei uns angekommen",
       successText: "Wir melden uns schnellstmöglich bei Ihnen.",
@@ -626,7 +626,7 @@ export const de: Dict = {
       email: "Bitte geben Sie eine gültige E-Mail-Adresse ein.",
       phone: "Bitte geben Sie Ihre Telefonnummer ein.",
       phoneFormat: "Die Telefonnummer darf nur Ziffern enthalten.",
-      message: "Bitte schreiben Sie ein paar Sätze.",
+      message: "Bitte geben Sie Ihre Nachricht ein.",
       organization: "Bitte geben Sie den Namen der Einrichtung ein.",
       consent: "Um fortzufahren, benötigen wir Ihre Einwilligung zur Datenverarbeitung.",
       form: "Bitte vervollständigen Sie das Formular.",

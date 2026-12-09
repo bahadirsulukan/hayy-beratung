@@ -4,27 +4,15 @@ import { updateAdminSession } from "@/lib/supabase/middleware";
 
 /**
  * Sprache für Adressen ohne Präfix bestimmen.
- * 1. Eine bewusst gewählte Sprache (Cookie aus dem Sprachumschalter) gewinnt.
- * 2. Steht Türkisch irgendwo in den Browsersprachen, nehmen wir Türkisch.
- *    Viele Menschen der Zielgruppe haben ihr Handy auf Deutsch eingestellt,
- *    sprechen aber lieber Türkisch.
- * 3. Sonst die erste unterstützte Browsersprache, am Ende Türkisch.
+ * Die Seite startet immer auf Türkisch, unabhängig von der Browsersprache:
+ * Die Zielgruppe spricht Türkisch, hat das Handy aber oft auf Deutsch.
+ * Nur wer im Sprachumschalter selbst gewechselt hat (Cookie), bekommt
+ * beim nächsten Besuch seine Wahl.
  */
 function preferredLocale(request: NextRequest): Locale {
   const chosen = request.cookies.get("NEXT_LOCALE")?.value;
   if (chosen && hasLocale(chosen)) return chosen;
-
-  const wanted = (request.headers.get("accept-language") ?? "")
-    .split(",")
-    .map((part) => {
-      const [tag, q] = part.trim().split(";q=");
-      return { lang: tag.slice(0, 2).toLowerCase(), q: q ? parseFloat(q) : 1 };
-    })
-    .filter((w) => w.lang)
-    .sort((a, b) => b.q - a.q);
-
-  if (wanted.some((w) => w.lang === "tr")) return "tr";
-  return wanted.map((w) => w.lang).find(hasLocale) ?? DEFAULT_LOCALE;
+  return DEFAULT_LOCALE;
 }
 
 export async function proxy(request: NextRequest) {

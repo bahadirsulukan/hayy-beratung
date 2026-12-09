@@ -7,7 +7,7 @@ export const en: Dict = {
   meta: {
     title: "HAYY Beratung | Turkish-speaking psychological counselling in Germany",
     description:
-      "Psychological counselling in Turkish: in person in Dreieich and Mannheim, online from anywhere in the world. Couples and family, children and young people, individual counselling, grief support, business coaching, hypnosis coaching.",
+      "Psychological counselling in Turkish with Serdar Külçür: in person in Dreieich and Mannheim, online from anywhere in the world. Couples and family, children and young people, individual counselling, grief support, business coaching, hypnosis coaching.",
   },
 
   common: {
@@ -31,17 +31,17 @@ export const en: Dict = {
   },
 
   hero: {
-    before: "Counselling in",
-    highlight: "Turkish",
-    after: "in Germany",
-    sub: "In person in Dreieich and Mannheim, online from anywhere in the world. A place where you can feel at ease.",
+    before: "Share your feelings",
+    highlight: "without translation",
+    after: "",
+    sub: "With Serdar Külçür in person in Dreieich and Mannheim, or online from anywhere in the world.",
     secondary: "Areas of counselling",
     alt: "HAYY Beratung counselling room: two armchairs in soft daylight",
   },
 
   trust: [
     "VFP member",
-    "Cooperation with Moodist, Istanbul",
+    "Cooperation with Moodist Hospital",
     "Dreieich and Mannheim",
     "Turkish and English",
   ],
@@ -53,27 +53,27 @@ export const en: Dict = {
     items: {
       "cift-aile": {
         title: "Couples, Marriage and Family Counselling",
-        text: "When communication breaks down and trust has been hurt, we find the way forward together. It is not about who is right, but about hearing each other again.",
+        text: "Professional support for couples and families at times when communication has become difficult and trust has been damaged. The aim is not to decide who is right, but to restore mutual understanding.",
         detail:
-          "Most couples come to us worn out less by what they argue about than by how they argue. The same topic keeps coming back in different words, and both feel misunderstood. In our sessions we make this cycle visible together and find where you lose each other. When helpful, we also meet with each of you separately. Different expectations, for example when one partner grew up in Germany and the other in Turkey, become part of the conversation too.",
+          "Most couples come to us worn out less by what they argue about than by how they argue. The same topic keeps coming back in different words, and both feel misunderstood. In the sessions this cycle is made visible, and the point where the distance in the relationship began is identified. Where needed, separate sessions with each partner also take place. The different expectations of partners who grew up in Germany and in Turkey are treated as part of the process as well.",
         forWhom: [
-          "you keep having the same argument",
-          "trust has been damaged by something that happened",
-          "you are torn between separating and staying together",
-          "you disagree about raising your children",
-          "family interference is weighing on your relationship",
+          "you often find yourselves in similar arguments",
+          "trust in your relationship has been damaged",
+          "you find it hard to decide about the future of your relationship",
+          "you can't find a shared approach to raising your children",
+          "interference from older family members is weighing on you",
         ],
       },
       "cocuk-genc": {
         title: "Child and Youth Counselling",
-        text: "Guidance for your child and for you with difficulties at school, with peers and with growing up between two cultures.",
+        text: "Guidance for children, young people and parents with difficulties at school, with peers and with growing up between two cultures.",
         detail:
-          "Children growing up in Germany move back and forth between two worlds, at home and at school. That can be a gift and sometimes a tiring burden. Children and young people are met in a way that suits their age: through play and drawing with younger children, through direct conversation with teenagers. Parents are never left out; we meet with you regularly as well.",
+          "Children growing up in Germany live between two different cultural frameworks, at home and at school. This can be enriching, but at times it can also become a real burden. Work with children and young people is suited to their age: through play and drawing with younger children, through direct conversation with teenagers. Parents are involved in the process and are also met at regular intervals.",
         forWhom: [
-          "school performance has dropped unexpectedly",
+          "your child's school performance has dropped noticeably",
           "your child has withdrawn or has outbursts of anger",
           "you suspect bullying",
-          "communication has broken down during the teenage years",
+          "communication has weakened seriously during the teenage years",
           "the family has been through a separation, a move or a loss",
         ],
       },
@@ -81,52 +81,52 @@ export const en: Dict = {
         title: "Business Coaching",
         text: "Structured support with career decisions, work overload and communication problems in the workplace.",
         detail:
-          "Serdar Külçür spent many years as a manager in multinational companies, so you won't need to explain the language of business to him. We work in a structured way on career transitions, leading teams, settling into German work culture and the early warning signs of overload.",
+          "Serdar Külçür spent many years as a manager in multinational companies, and this experience means the dynamics of the business world are properly understood in coaching sessions. The work is structured around career transitions, leading teams, settling into German work culture and the early warning signs of overload.",
         forWhom: [
           "you are thinking about changing jobs but can't decide",
-          "Monday mornings are getting heavier",
-          "there is constant conflict in your team",
-          "German work culture is hard for you to adjust to",
+          "working life has become an increasingly heavy burden for you",
+          "you are dealing with ongoing conflict in your team",
+          "you find it hard to adapt to German work culture",
           "you want to clarify the idea of starting your own business",
         ],
       },
       yas: {
         title: "Grief and Loss Support",
-        text: "After losing a loved one, a relationship or your homeland, you don't have to go through it alone. Grief has its own pace, and we respect it.",
+        text: "Professional support after the loss of a loved one, a relationship or your homeland. Every grieving process has its own course, and that course is respected.",
         detail:
-          "Grief doesn't only come with death. The end of a relationship, the loss of health or a homeland left behind are also forms of grief. Losses abroad bring their own difficulties: not making it to the funeral in time, being far from familiar rituals, having no one nearby to share the pain with. In these sessions you won't be rushed. The goal is not to forget, but to learn to live with the loss.",
+          "Grief doesn't only come with death. The end of a relationship, the loss of health or a homeland left behind are also forms of grief. Losses abroad bring their own difficulties: not making it to the funeral in time, being far from familiar rituals, having no one nearby to share the pain with. In these sessions the process moves at your pace. The goal is not to forget, but to learn to live with the loss.",
         forWhom: [
           "you have lost someone close to you",
-          "you couldn't make it to the funeral",
+          "you were unable to attend the funeral of someone close to you",
           "a feeling of emptiness has lasted a long time",
-          "you are struggling to recover after a divorce or separation",
+          "you are finding it hard to recover after a divorce or separation",
           "you are grieving what you left behind when you emigrated",
         ],
       },
       bireysel: {
         title: "Individual Counselling and Coaching",
-        text: "One-to-one sessions on inner tension, stress, self-confidence and life decisions. An hour that belongs only to you.",
+        text: "One-to-one work on anxiety, stress, self-confidence and important life decisions. The sessions give you time set aside to get to know yourself better.",
         detail:
-          "Sometimes you can't quite name the problem; you just feel that something isn't right. That is exactly what individual sessions are for: an hour each week that is yours alone, where you don't owe anyone an explanation. Inner restlessness, handling stress, self-confidence, setting boundaries and big life decisions are the topics we work on most often.",
+          "Sometimes a difficulty can't be clearly named; you only feel that something isn't right. Individual sessions give you time set aside to look at such situations within a structured framework. Anxiety, stress management, self-confidence, setting boundaries and important life decisions are among the most common topics.",
         forWhom: [
-          "you constantly feel on edge",
-          "you find it hard to say no",
-          "a big decision lies ahead of you",
-          "you want space to get to know yourself better",
+          "you constantly feel anxious and uneasy",
+          "you find it hard to set boundaries",
+          "you are facing an important decision",
+          "you want to get to know yourself better",
           "you feel lonely in Germany",
         ],
       },
       hipnoz: {
         title: "Hypnosis Coaching",
-        text: "Hypnosis-supported work on relaxation, exam nerves and habits.",
+        text: "Hypnosis-supported work on sleep patterns, exam anxiety and habits.",
         detail:
-          "Hypnosis doesn't mean losing control the way it looks in films. It is a state of deep relaxation and focus: you are aware of what is happening at all times and you won't do anything you don't want to. Serdar Külçür uses this method as a supporting tool, especially for winding down before sleep, for nerves before exams and presentations, and for changing habits.",
+          "Contrary to popular belief, hypnosis is not a state in which you lose control. It is a state of deep relaxation and focus: you remain conscious throughout, and nothing happens against your will. Serdar Külçür uses this method as a supporting tool, especially for sleep patterns, for nerves before exams and presentations, and for changing habits.",
         forWhom: [
-          "you find it hard to switch off in the evening",
-          "you freeze before exams or presentations",
+          "you find it hard to fall asleep",
+          "you feel intense anxiety before exams or presentations",
           "you want to break a habit",
-          "you carry a lot of physical tension",
-          "you want to learn how to relax",
+          "you experience strong physical tension",
+          "you want to learn relaxation techniques",
         ],
       },
     },
@@ -155,19 +155,19 @@ export const en: Dict = {
     steps: [
       {
         title: "Appointment",
-        text: "Choose a day and time in the calendar or send us a WhatsApp message. Once your appointment is confirmed, we let you know.",
+        text: "Choose a suitable day and time in the online calendar or request an appointment via WhatsApp. Once your appointment is confirmed, you will be notified.",
       },
       {
         title: "First consultation",
-        text: "In a getting-to-know-you session we clarify what you need and put together a plan that suits you.",
+        text: "In the introductory session your needs are clarified together and a personal work plan is created.",
       },
       {
         title: "Working together",
-        text: "We continue with regular sessions. Each lasts 50 minutes, time that is entirely yours.",
+        text: "The process continues with regular sessions. Each session lasts 50 minutes.",
       },
       {
         title: "Reaching your goal",
-        text: "When you feel better, we bring the process to a close together. The door always stays open.",
+        text: "Once the agreed goals have been reached, the process is closed by mutual decision. If you need it, you can always seek support again.",
       },
     ],
     details: [
@@ -177,15 +177,15 @@ export const en: Dict = {
       },
       {
         title: "How many sessions will I need?",
-        text: "That depends entirely on the topic and on you. For some clients four or five sessions are enough; other processes take months. At the end of the first consultation we give you an honest estimate, and we never recommend more sessions than necessary.",
+        text: "The number of sessions depends on the topic and the person. For some clients four or five sessions are enough; other processes take months. At the end of the first consultation we give you an honest estimate, and we never recommend more sessions than necessary.",
       },
       {
         title: "Online or in person?",
         text: "Both are possible. You can meet us in person in Dreieich or Mannheim, or join online from anywhere in the world. For online sessions we use an encrypted video connection.",
       },
       {
-        title: "Is everything confidential?",
-        text: "Yes. Protecting your privacy is our highest priority. Your identity and everything you share are never disclosed to any institution or person; all conversations are covered by professional confidentiality. In couples and family sessions, anything said in a separate conversation stays confidential too.",
+        title: "How is confidentiality ensured?",
+        text: "Protecting your privacy is our highest priority. Your identity and everything you share are never disclosed to any institution or person; all conversations are covered by professional confidentiality. In couples and family sessions, anything said in a separate conversation stays confidential too.",
       },
       {
         title: "How do I book an online session?",
@@ -220,7 +220,7 @@ export const en: Dict = {
         duration: "75 minutes",
         items: [
           "Getting to know each other and clarifying your needs",
-          "A plan that suits you",
+          "A personal process plan",
           "An honest estimate of how many sessions are needed",
         ],
       },
@@ -236,12 +236,12 @@ export const en: Dict = {
     },
     firstSession: {
       title: "The first consultation is recommended, not required",
-      text: "You are welcome to start straight away with a 50-minute session. We still recommend the first consultation: clarifying what you want to work on in one longer sitting saves you months of searching. By the end of it you have a concrete plan and a realistic estimate of how many sessions are needed. If it doesn't feel right for you, there is no obligation to continue.",
+      text: "You are welcome to start straight away with a 50-minute session. We still recommend the first consultation: clarifying your goals in a thorough first consultation makes the process more efficient and focused. At the end you receive a concrete work plan and a realistic estimate of how many sessions are needed. You are under no obligation to continue.",
     },
     notes: [
       {
         title: "Does health insurance cover this?",
-        text: "No. Neither statutory nor private health insurance covers the session fees; you pay them yourself. The upside is that you do not have to wait months for an appointment.",
+        text: "No. Neither statutory nor private health insurance covers the session fees; they are paid directly by the client. This means you can get an appointment without long waiting times.",
       },
       {
         title: "How do I pay?",
@@ -265,22 +265,22 @@ export const en: Dict = {
   faq: {
     heading: "Frequently asked questions",
     intro:
-      "What people most often want to know before their first counselling session. If your question isn't here, write to us and we'll gladly answer.",
-    link: "I have another question",
+      "The most frequently asked questions about counselling are answered below. If you can't find the answer to your question, please get in touch with us.",
+    link: "Get in touch with other questions",
     items: [
       {
         id: 1,
         icon: "process",
         question: "How does the process work?",
         answer:
-          "In four steps: you book an appointment in the calendar, in the first consultation we clarify your needs together, we work in regular 50-minute sessions, and when you feel better we close the process together.",
+          "The process has four steps: booking the appointment, a first consultation in which your needs are clarified, regular 50-minute sessions, and closing the process by mutual decision once the goals have been reached.",
       },
       {
         id: 2,
         icon: "meeting",
-        question: "What happens in the first session?",
+        question: "What happens in the first consultation?",
         answer:
-          "We get to know each other and listen to you. You don't have to decide anything or tell us everything. By the end you have a concrete plan.",
+          "In the first consultation we get to know each other and your needs are looked at in detail. You are not expected to make any decision at this stage. At the end you receive a concrete work plan.",
       },
       {
         id: 3,
@@ -298,28 +298,28 @@ export const en: Dict = {
       {
         id: 5,
         icon: "privacy",
-        question: "Is everything confidential?",
+        question: "Is what I share in sessions kept confidential?",
         answer:
           "Yes. Your identity and everything you share are never disclosed to any institution or person; all conversations are covered by professional confidentiality.",
       },
       {
         id: 6,
         icon: "insurance",
-        question: "Does health insurance pay?",
-        answer: "No. Neither statutory nor private health insurance covers the fees; you pay them yourself. The upside is that you do not have to wait months for an appointment.",
+        question: "Does health insurance cover the fees?",
+        answer: "No. Neither statutory nor private health insurance covers the session fees; they are paid by the client. This means you can get an appointment without long waiting times.",
       },
       {
         id: 7,
         icon: "single",
-        question: "My partner doesn't want to come. Can I come alone?",
-        answer: "Of course. Even one person changing can shift the balance in a relationship.",
+        question: "My partner doesn't want to take part. Can I come on my own?",
+        answer: "Yes. Even when only one partner takes part, it can have a positive effect on the dynamics of the relationship.",
       },
       {
         id: 8,
         icon: "online",
-        question: "Does an online session work just as well?",
+        question: "Are online sessions as effective as in-person sessions?",
         answer:
-          "For most topics, yes. You can join from anywhere in the world and save yourself the journey.",
+          "For many topics, yes. You can join from anywhere in the world and don't need to set aside time for travel.",
       },
       {
         id: 9,
@@ -408,7 +408,7 @@ export const en: Dict = {
   seminars: {
     eyebrow: "Seminars and training",
     heading: "Request a seminar for your organisation",
-    text: "For schools, associations, community organisations and companies we run seminars and workshops in Turkish on parenting, communication, stress management and intercultural life. Content and length are agreed together, based on what your organisation needs.",
+    text: "For schools, associations, mosques and companies we run seminars and workshops in Turkish on parenting, communication, stress management and intercultural life. Content and length are agreed together, based on what your organisation needs.",
     cta: "Get in touch about a seminar",
     topicsHeading: "Frequently requested topics",
     topics: [
@@ -427,7 +427,7 @@ export const en: Dict = {
       metaDescription:
         "Couples and family counselling, child and youth counselling, business coaching, grief support, individual counselling, hypnosis coaching. In Turkish, in Dreieich and Mannheim.",
       title: "Our areas of counselling",
-      forWhom: "This may suit you if",
+      forWhom: "This support may be suitable if",
     },
     process: {
       metaTitle: "The counselling process | HAYY Beratung",
@@ -455,22 +455,22 @@ export const en: Dict = {
       metaTitle: "Contact | HAYY Beratung",
       metaDescription:
         "Our locations in Dreieich (Robert-Bosch-Str. 5B, Gesundheitswelt) and Mannheim (Rathenaustraße 17, Villa Eden), phone, email and WhatsApp.",
-      title: "Get in touch",
+      title: "Contact",
       intro:
-        "We meet in person in Dreieich and Mannheim, and you can join online from anywhere in the world. Whichever suits you.",
+        "Sessions take place in person at our offices in Dreieich and Mannheim, or online from anywhere in the world.",
       phone: "Phone",
-      whatsappNote: "Fastest reply",
+      whatsappNote: "Fastest way to reach us",
       email: "Email",
       instagram: "Instagram",
       directions: "Get directions",
-      hoursHeading: "Opening hours",
+      hoursHeading: "Working hours",
       hoursText:
-        "Sessions are by appointment. You can also leave a request outside opening hours; we'll get back to you on the next working day.",
+        "Sessions are by appointment only. Requests sent outside working hours are answered on the next working day.",
       mapTitle: "Satellite view of the {city} office",
-      formHeading: "Leave a message",
+      formHeading: "Contact form",
       formIntro: "You can use the form below for your questions.",
       dayNote: {
-        dreieich: "On every day except Thursday, sessions take place at the Dreieich office.",
+        dreieich: "At the Dreieich office, sessions take place Monday to Saturday, except Thursdays.",
         mannheim: "At the Mannheim office, sessions take place on Thursdays only.",
       },
     },
@@ -519,12 +519,12 @@ export const en: Dict = {
   booking: {
     steps: ["Area", "Date", "Details"],
     serviceLegend: "What would you like support with?",
-    serviceHint: "If you're unsure, choose individual counselling; we'll clarify it in the first session.",
-    whenHeading: "When suits you?",
+    serviceHint: "If you're unsure, you can choose individual counselling; the topic will be clarified in the first consultation.",
+    whenHeading: "Your preferred date and time",
     formatAria: "Where the session takes place",
     mode: "Type of session",
     inPerson: "In person",
-    city: "At which office?",
+    city: "Office",
     day: "Day",
     time: "Time",
     loading: "Loading available times",
@@ -535,12 +535,12 @@ export const en: Dict = {
     noSlotsLink: "leave an availability request",
     back: "Back",
     next: "Continue",
-    contactHeading: "How can we reach you?",
+    contactHeading: "Your contact details",
     when: "{date}, {time}, {format}",
     name: "Full name",
     email: "Email",
     phone: "Phone",
-    notes: "Anything else you'd like to tell us",
+    notes: "Additional notes",
     optional: "(optional)",
     consent: "I agree that my details may be stored in order to process my appointment.",
     privacyLink: "Privacy notice",
@@ -606,10 +606,10 @@ export const en: Dict = {
         "Your seminar request has been received. We'll be in touch shortly about the topic, date and scope.",
     },
     contact: {
-      heading: "Leave a message",
-      intro: "You can use the form below for your questions. No scrolling needed.",
+      heading: "Contact form",
+      intro: "You can use the form below for your questions.",
       message: "Your message",
-      messagePlaceholder: "How can we help?",
+      messagePlaceholder: "Write your message here.",
       submit: "Send message",
       successTitle: "Your message has reached us",
       successText: "We'll get back to you as soon as possible.",
@@ -619,7 +619,7 @@ export const en: Dict = {
       email: "Please enter a valid email address.",
       phone: "Please enter your phone number.",
       phoneFormat: "The phone number may only contain digits.",
-      message: "Please write a few sentences.",
+      message: "Please enter your message.",
       organization: "Please enter the name of the organisation.",
       consent: "We need your consent to data processing in order to continue.",
       form: "Please complete the form.",
