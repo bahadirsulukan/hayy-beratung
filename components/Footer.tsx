@@ -117,7 +117,7 @@ export default function Footer({ lang }: { lang: Locale }) {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label={`Instagram ${BRAND.instagramHandle}`}
-                className="flex h-10 w-10 items-center justify-center rounded-xl transition-transform hover:scale-105"
+                className="flex h-10 w-10 items-center justify-center rounded-2xl transition-transform hover:scale-105"
               >
                 <InstagramBrandIcon />
               </a>
@@ -267,8 +267,8 @@ function InstagramBrandIcon() {
           <stop offset="0.9" stopColor="#285AEB" />
         </radialGradient>
       </defs>
-      <rect width="48" height="48" rx="12" fill="url(#ig-grad)" />
-      <rect x="11" y="11" width="26" height="26" rx="8" fill="none" stroke="#fff" strokeWidth="3" />
+      <rect width="48" height="48" rx="16" fill="url(#ig-grad)" />
+      <rect x="11" y="11" width="26" height="26" rx="9.5" fill="none" stroke="#fff" strokeWidth="3" />
       <circle cx="24" cy="24" r="6.2" fill="none" stroke="#fff" strokeWidth="3" />
       <circle cx="31.4" cy="16.6" r="1.9" fill="#fff" />
     </svg>
