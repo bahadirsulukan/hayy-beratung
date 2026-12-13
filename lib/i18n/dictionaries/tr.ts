@@ -220,6 +220,9 @@ export const tr = {
     note: "Nakit, PayPal veya banka havalesi ile ödeme yapılabilir. Randevunuzu en geç 48 saat öncesine kadar ücretsiz iptal edebilirsiniz.",
     link: "Ödeme ve iptal koşullarının tamamı",
     recommended: "Önerilen",
+    // Umschalter in der Erstgespräch-Karte, z. B. "75 dk"
+    minutesShort: "{n} dk",
+    durationToggle: "Görüşme süresi",
     plans: {
       standart: {
         title: "Seans",
@@ -242,6 +245,15 @@ export const tr = {
           "Çift ve aile görüşmeleri için önerilir",
           "Taraflarla ayrı görüşmelere de zaman ayrılır",
           "Detaylı geçmiş değerlendirmesi",
+        ],
+      },
+      online: {
+        title: "Online Görüşme",
+        duration: "50 dakika",
+        items: [
+          "Dünyanın her yerinden katılım",
+          "Şifreli video bağlantısı",
+          "Randevu, seans ücretinin önceden ödenmesiyle kesinleşir",
         ],
       },
     },

@@ -230,6 +230,8 @@ export const de: Dict = {
     note: "Zahlung bar, per PayPal oder Überweisung. Termine können bis 48 Stunden vorher kostenfrei abgesagt werden.",
     link: "Alle Zahlungs- und Stornobedingungen",
     recommended: "Empfohlen",
+    minutesShort: "{n} Min.",
+    durationToggle: "Dauer des Gesprächs",
     plans: {
       standart: {
         title: "Sitzung",
@@ -252,6 +254,15 @@ export const de: Dict = {
           "Empfohlen für Paar- und Familiengespräche",
           "Zeit, auch einzeln mit beiden Seiten zu sprechen",
           "Ausführliche Betrachtung der Vorgeschichte",
+        ],
+      },
+      online: {
+        title: "Online-Gespräch",
+        duration: "50 Minuten",
+        items: [
+          "Teilnahme von überall auf der Welt",
+          "Verschlüsselte Videoverbindung",
+          "Der Termin wird mit der vorherigen Zahlung verbindlich",
         ],
       },
     },

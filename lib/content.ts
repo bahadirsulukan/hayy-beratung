@@ -126,22 +126,33 @@ export const FOUNDER = {
   photoPosition: "50% 22%",
 };
 
-export type PlanId = "standart" | "ilk75" | "ilk100";
+export type PlanId = "standart" | "ilk75" | "ilk100" | "online";
 
 /**
- * Eine Sitzung dauert immer 50 Minuten. Das Erstgespräch ist länger, weil
- * Kennenlernen und Planung Zeit brauchen, und ist empfohlen, nicht Pflicht.
+ * Eine Sitzung dauert standardmäßig 50 Minuten. Das Erstgespräch ist länger,
+ * weil Kennenlernen und Planung Zeit brauchen. Online kostet dasselbe wie vor
+ * Ort; die bisherige Website unterscheidet die Preise nicht.
+ *
+ * Flache Liste für die Preisübersicht auf der Terminseite. Auf der Seite
+ * "Ücretler" werden ilk75 und ilk100 zu einer Karte mit Umschalter
+ * zusammengefasst (PRICING_CARDS).
  */
 export const PRICING: {
   id: PlanId;
   minutes: number;
   price: string;
-  /** Hervorgehoben: das empfohlene Erstgespräch. */
-  featured: boolean;
 }[] = [
-  { id: "standart", minutes: 50, price: "120 €", featured: false },
-  { id: "ilk75", minutes: 75, price: "180 €", featured: true },
-  { id: "ilk100", minutes: 100, price: "240 €", featured: false },
+  { id: "standart", minutes: 50, price: "120 €" },
+  { id: "ilk75", minutes: 75, price: "180 €" },
+  { id: "ilk100", minutes: 100, price: "240 €" },
+  { id: "online", minutes: 50, price: "120 €" },
+];
+
+/** Karten auf der Seite "Ücretler". Mehrere ids = Umschalter in einer Karte. */
+export const PRICING_CARDS: { ids: PlanId[]; featured: boolean }[] = [
+  { ids: ["standart"], featured: false },
+  { ids: ["ilk75", "ilk100"], featured: true },
+  { ids: ["online"], featured: false },
 ];
 
 export const PROCESS_STEPS = ["01", "02", "03", "04"];

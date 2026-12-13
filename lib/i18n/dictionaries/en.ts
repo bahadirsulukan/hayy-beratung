@@ -225,6 +225,8 @@ export const en: Dict = {
     note: "Payment in cash, by PayPal or bank transfer. Appointments can be cancelled free of charge up to 48 hours in advance.",
     link: "All payment and cancellation terms",
     recommended: "Recommended",
+    minutesShort: "{n} min",
+    durationToggle: "Session length",
     plans: {
       standart: {
         title: "Session",
@@ -247,6 +249,15 @@ export const en: Dict = {
           "Recommended for couples and family sessions",
           "Time to speak with each side separately as well",
           "A detailed look at the background",
+        ],
+      },
+      online: {
+        title: "Online session",
+        duration: "50 minutes",
+        items: [
+          "Join from anywhere in the world",
+          "Encrypted video connection",
+          "Confirmed once the session fee is paid in advance",
         ],
       },
     },
