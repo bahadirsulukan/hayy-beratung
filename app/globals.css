@@ -122,6 +122,8 @@ body {
 }
 
 .intro {
+  /* Tempo-Faktor, wird von Intro.tsx gesetzt (PACE). */
+  --pace: 1;
   position: fixed;
   inset: 0;
   z-index: 100;
@@ -213,27 +215,27 @@ html.intro-active .hero-image-in {
 }
 
 .intro:is([data-state="play"], [data-state="leave"]) .intro-autumn {
-  animation: intro-grow 1.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation: intro-grow calc(1.5s * var(--pace)) cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 .intro:is([data-state="play"], [data-state="leave"]) .intro-green {
-  animation: intro-split 1.7s cubic-bezier(0.65, 0, 0.35, 1) 1.15s both;
+  animation: intro-split calc(1.7s * var(--pace)) cubic-bezier(0.65, 0, 0.35, 1) calc(1.15s * var(--pace)) both;
 }
 .intro:is([data-state="play"], [data-state="leave"]) .intro-glow {
-  animation: intro-glow 1.7s cubic-bezier(0.65, 0, 0.35, 1) 1.15s both;
+  animation: intro-glow calc(1.7s * var(--pace)) cubic-bezier(0.65, 0, 0.35, 1) calc(1.15s * var(--pace)) both;
 }
 .intro:is([data-state="play"], [data-state="leave"]) .intro-logo {
-  animation: intro-rise 0.9s cubic-bezier(0.16, 1, 0.3, 1) 2.2s both;
+  animation: intro-rise calc(0.9s * var(--pace)) cubic-bezier(0.16, 1, 0.3, 1) calc(2.2s * var(--pace)) both;
 }
 .intro:is([data-state="play"], [data-state="leave"]) .intro-title {
-  animation: intro-rise 0.9s cubic-bezier(0.16, 1, 0.3, 1) 2.4s both;
+  animation: intro-rise calc(0.9s * var(--pace)) cubic-bezier(0.16, 1, 0.3, 1) calc(2.4s * var(--pace)) both;
 }
 .intro[data-state="leave"] {
-  animation: intro-leave 0.95s cubic-bezier(0.7, 0, 0.2, 1) both;
+  animation: intro-leave 1.2s cubic-bezier(0.7, 0, 0.2, 1) both;
   pointer-events: none;
 }
 .intro[data-state="leave"] .intro-tree,
 .intro[data-state="leave"] .intro-text {
-  animation: intro-lift 0.95s cubic-bezier(0.7, 0, 0.2, 1) both;
+  animation: intro-lift 1.2s cubic-bezier(0.7, 0, 0.2, 1) both;
 }
 
 /* Fallende Herbstblätter: außen fällt, innen pendelt. */

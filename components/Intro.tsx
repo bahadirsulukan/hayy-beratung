@@ -2,9 +2,11 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 
+// Tempo: alle Zeiten des Intros werden damit multipliziert (größer = langsamer).
+const PACE = 1.7;
 // Ablauf in ms, passend zu den Keyframes in globals.css.
-const LEAVE_AT = 4000;
-const LEAVE_DURATION = 950;
+const LEAVE_AT = 4000 * PACE;
+const LEAVE_DURATION = 1200;
 // Laden die Bilder nicht rechtzeitig, wird das Intro übersprungen statt zu warten.
 const LOAD_TIMEOUT = 3000;
 
@@ -97,7 +99,12 @@ export default function Intro({ title, skipLabel }: { title: string; skipLabel: 
   if (state === "done") return null;
 
   return (
-    <div className="intro" data-state={state} onClick={leave}>
+    <div
+      className="intro"
+      data-state={state}
+      onClick={leave}
+      style={{ "--pace": PACE } as React.CSSProperties}
+    >
       <div className="intro-tree" aria-hidden="true">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img ref={autumn} src="/images/intro/tree-autumn.webp" alt="" className="intro-autumn" fetchPriority="high" />
@@ -113,8 +120,8 @@ export default function Intro({ title, skipLabel }: { title: string; skipLabel: 
                 left: `${l.x}%`,
                 top: `${l.y}%`,
                 "--leaf-size": `${l.s}px`,
-                "--leaf-delay": `${l.delay}s`,
-                "--leaf-dur": `${l.dur}s`,
+                "--leaf-delay": `${l.delay * PACE}s`,
+                "--leaf-dur": `${l.dur * PACE}s`,
                 "--leaf-dx": `${l.dx / 100}`,
                 "--leaf-r": `${l.r}deg`,
                 color: l.c,
