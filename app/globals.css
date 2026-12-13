@@ -233,6 +233,26 @@ html.intro-active .hero-image-in {
   animation: intro-leave 1.2s cubic-bezier(0.7, 0, 0.2, 1) both;
   pointer-events: none;
 }
+/* Beim Verlassen Endzustände fest setzen statt Animationen weiterlaufen zu
+   lassen: Safari startet sie sonst beim Zustandswechsel neu (Herbstbaum
+   wächst erneut). */
+.intro[data-state="leave"] .intro-autumn,
+.intro[data-state="leave"] .intro-green,
+.intro[data-state="leave"] .intro-logo,
+.intro[data-state="leave"] .intro-title {
+  animation: none;
+  opacity: 1;
+  clip-path: none;
+  transform: none;
+}
+.intro[data-state="leave"] .intro-green {
+  --split: 50%;
+}
+.intro.intro[data-state="leave"] .intro-glow,
+.intro.intro[data-state="leave"] .intro-leaf {
+  animation: none;
+  opacity: 0;
+}
 .intro[data-state="leave"] .intro-tree,
 .intro[data-state="leave"] .intro-text {
   animation: intro-lift 1.2s cubic-bezier(0.7, 0, 0.2, 1) both;
