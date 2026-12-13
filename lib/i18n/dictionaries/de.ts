@@ -16,7 +16,7 @@ export const de: Dict = {
   },
 
   common: {
-    booking: "Termin vereinbaren",
+    booking: "Termin anfragen",
     whatsapp: "Per WhatsApp schreiben",
     homeLabel: "HAYY Beratung, Startseite",
     openMenu: "Menü öffnen",
@@ -503,10 +503,10 @@ export const de: Dict = {
       },
     },
     booking: {
-      metaTitle: "Termin vereinbaren | HAYY Beratung",
+      metaTitle: "Terminanfrage | HAYY Beratung",
       metaDescription:
         "Termin in Dreieich, Mannheim oder online. Tag und Uhrzeit wählen, die Bestätigung kommt per E-Mail.",
-      title: "Termin vereinbaren",
+      title: "Termin anfragen",
       intro:
         "Wählen Sie im Kalender einen passenden Tag und eine Uhrzeit. Wir prüfen Ihre Anfrage zeitnah und bestätigen Ihnen den Termin.",
       direct: "Lieber direkt Kontakt aufnehmen:",
@@ -572,7 +572,7 @@ export const de: Dict = {
     optional: "(optional)",
     consent: "Ich bin einverstanden, dass meine Angaben zur Bearbeitung meines Termins gespeichert werden.",
     privacyLink: "Datenschutzerklärung",
-    submit: "Termin vereinbaren",
+    submit: "Terminanfrage senden",
     successTitle: "Ihr Termin ist bei uns angekommen",
     successText:
       "Ihr Termin für ein Gespräch ({format}) am {date} um {time} Uhr ist eingegangen. Sobald er bestätigt ist, erhalten Sie eine E-Mail. Das geschieht in der Regel noch am selben Tag.",

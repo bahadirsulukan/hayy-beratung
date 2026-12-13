@@ -193,9 +193,9 @@ const COPY: Record<Lang, Record<AppointmentEvent, { subject: string; lines: stri
 };
 
 const LABELS: Record<Lang, { hello: string; when: string; where: string; regards: string; book: string }> = {
-  tr: { hello: "Sayın", when: "Tarih", where: "Yer", regards: "Saygılarımızla", book: "Randevu al" },
+  tr: { hello: "Sayın", when: "Tarih", where: "Yer", regards: "Saygılarımızla", book: "Randevu talep et" },
   de: { hello: "Guten Tag", when: "Termin", where: "Ort", regards: "Herzliche Grüße", book: "Termin anfragen" },
-  en: { hello: "Dear", when: "Date", where: "Place", regards: "Best regards", book: "Book an appointment" },
+  en: { hello: "Dear", when: "Date", where: "Place", regards: "Best regards", book: "Request an appointment" },
 };
 
 /** Schlichtes, mailclient-taugliches HTML: Tabellen-Layout, Inline-Styles. */

@@ -6,7 +6,7 @@ export const tr = {
   },
 
   common: {
-    booking: "Randevu Al",
+    booking: "Randevu talep et",
     whatsapp: "WhatsApp ile iletişim",
     homeLabel: "HAYY Beratung, ana sayfa",
     openMenu: "Menüyü aç",
@@ -494,10 +494,10 @@ export const tr = {
       },
     },
     booking: {
-      metaTitle: "Randevu Al | HAYY Beratung",
+      metaTitle: "Randevu Talebi | HAYY Beratung",
       metaDescription:
         "Dreieich, Mannheim veya online randevu. Size uygun gün ve saati seçin; randevu onayı e-posta ile iletilir.",
-      title: "Randevu al",
+      title: "Randevu talep et",
       intro:
         "Size uygun gün ve saati aşağıdaki takvimden seçebilirsiniz. Talebiniz kısa süre içinde değerlendirilir ve randevunuz tarafınıza onaylanır.",
       direct: "Bize doğrudan ulaşmak isterseniz:",
@@ -563,7 +563,7 @@ export const tr = {
     optional: "(isteğe bağlı)",
     consent: "Verilerimin randevumun işlenmesi amacıyla kaydedilmesini kabul ediyorum.",
     privacyLink: "Gizlilik metni",
-    submit: "Randevu Al",
+    submit: "Randevu talebi gönder",
     successTitle: "Randevunuz bize ulaştı",
     successText:
       "{date} günü saat {time} için {format} görüşme talebiniz alınmıştır. Randevunuz onaylandığında e-posta ile bilgilendirileceksiniz. Onay işlemi genellikle aynı gün içinde tamamlanır.",

@@ -11,7 +11,7 @@ export const en: Dict = {
   },
 
   common: {
-    booking: "Book an appointment",
+    booking: "Request an appointment",
     whatsapp: "Message us on WhatsApp",
     homeLabel: "HAYY Beratung, home",
     openMenu: "Open menu",
@@ -498,10 +498,10 @@ export const en: Dict = {
       },
     },
     booking: {
-      metaTitle: "Book an appointment | HAYY Beratung",
+      metaTitle: "Request an appointment | HAYY Beratung",
       metaDescription:
         "Book an appointment in Dreieich, Mannheim or online. Choose a day and time; confirmation arrives by email.",
-      title: "Book an appointment",
+      title: "Request an appointment",
       intro:
         "Choose a suitable day and time in the calendar below. We review your request promptly and confirm your appointment.",
       direct: "If you'd rather get in touch directly:",
@@ -567,7 +567,7 @@ export const en: Dict = {
     optional: "(optional)",
     consent: "I agree that my details may be stored in order to process my appointment.",
     privacyLink: "Privacy notice",
-    submit: "Book appointment",
+    submit: "Send appointment request",
     successTitle: "Your appointment has reached us",
     successText:
       "Your {format} session on {date} at {time} has been recorded. Once it is confirmed you will receive an email, usually on the same day.",

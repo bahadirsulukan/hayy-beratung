@@ -383,7 +383,7 @@ export default function BookingForm({
                 type="button"
                 onClick={submit}
                 disabled={pending}
-                className="flex items-center gap-2 rounded-full bg-hayy-blue px-7 py-3 text-[14.5px] font-semibold text-cream transition-colors hover:bg-hayy-blue-deep disabled:opacity-60"
+                className="flex flex-1 items-center justify-center gap-2 rounded-full bg-hayy-blue px-7 py-3 text-center text-[14.5px] font-semibold text-cream transition-colors hover:bg-hayy-blue-deep disabled:opacity-60 sm:flex-none"
               >
                 {pending && <CircleNotch size={16} className="animate-spin" aria-hidden />}
                 {t.submit}
