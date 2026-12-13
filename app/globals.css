@@ -218,10 +218,10 @@ html.intro-active .hero-image-in {
   animation: intro-grow calc(1.5s * var(--pace)) cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 .intro:is([data-state="play"], [data-state="leave"]) .intro-green {
-  animation: intro-split calc(1.7s * var(--pace)) cubic-bezier(0.65, 0, 0.35, 1) calc(1.15s * var(--pace)) both;
+  animation: intro-split calc(1.4s * var(--pace)) cubic-bezier(0.65, 0, 0.35, 1) calc(1s * var(--pace)) both;
 }
 .intro:is([data-state="play"], [data-state="leave"]) .intro-glow {
-  animation: intro-glow calc(1.7s * var(--pace)) cubic-bezier(0.65, 0, 0.35, 1) calc(1.15s * var(--pace)) both;
+  animation: intro-glow calc(1.4s * var(--pace)) cubic-bezier(0.65, 0, 0.35, 1) calc(1s * var(--pace)) both;
 }
 .intro:is([data-state="play"], [data-state="leave"]) .intro-logo {
   animation: intro-rise calc(0.9s * var(--pace)) cubic-bezier(0.16, 1, 0.3, 1) calc(2.2s * var(--pace)) both;
