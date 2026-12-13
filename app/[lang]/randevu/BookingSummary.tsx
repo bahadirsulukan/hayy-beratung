@@ -89,7 +89,11 @@ export default function BookingSummary({
             {date ? (
               <div className="font-medium text-ink">
                 {formatDate(date, lang)}
-                {time && <span className="block font-normal text-ink/75">{time}</span>}
+                {time && (
+                  <span className="block font-normal text-ink/75">
+                    {time} – {endTime(time, minutes)}
+                  </span>
+                )}
               </div>
             ) : (
               <div className="text-muted">{s.pickDate}</div>
@@ -111,4 +115,11 @@ export default function BookingSummary({
       </p>
     </div>
   );
+}
+
+/** "10:00" + 75 Minuten -> "11:15" */
+function endTime(start: string, minutes: number): string {
+  const [h, m] = start.split(":").map(Number);
+  const total = h * 60 + m + minutes;
+  return `${String(Math.floor(total / 60) % 24).padStart(2, "0")}:${String(total % 60).padStart(2, "0")}`;
 }

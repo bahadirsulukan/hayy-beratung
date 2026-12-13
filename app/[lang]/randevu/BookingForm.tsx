@@ -273,8 +273,9 @@ export default function BookingForm({
               </div>
             )}
 
-            {/* Kalender links, Uhrzeiten rechts. Auf dem Handy untereinander. */}
-            <div className="mt-7 grid gap-8 md:grid-cols-[minmax(0,360px)_1fr] md:gap-10">
+            {/* Kalender links, Uhrzeiten rechts. Untereinander auf dem Handy und bei
+                lg, wo die Infokarte daneben den Platz braucht. */}
+            <div className="mt-7 grid gap-8 md:grid-cols-[minmax(0,360px)_1fr] md:gap-10 lg:grid-cols-1 xl:grid-cols-[minmax(0,360px)_1fr]">
               <div>
                 <h3 className="text-[13px] font-semibold tracking-wide text-ink">{t.day}</h3>
                 <div className="mt-3">
