@@ -192,7 +192,7 @@ export default function Footer({ lang }: { lang: Locale }) {
       {/* Abschlussleiste über die volle Breite: Copyright ganz links,
           Rechtliches ganz rechts, nur der Studio-Credit in der Mitte. */}
       <div className="border-t border-ink/8 bg-warm-sand/40">
-        <div className="grid w-full gap-3 px-5 py-5 text-center text-[11.5px] tracking-[0.12em] text-muted uppercase lg:grid-cols-[1fr_auto_1fr] lg:items-center lg:gap-8 lg:px-10 lg:text-left">
+        <div className="grid w-full gap-3 px-5 py-5 text-center text-[11.5px] tracking-[0.12em] text-muted uppercase lg:grid-cols-[1fr_auto_1fr] lg:items-center lg:gap-8 lg:px-16 lg:text-left">
           <p>
             {before}
             {/* Firmenname ist türkisch: auch auf DE/EN mit türkischen
