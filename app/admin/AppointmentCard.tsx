@@ -56,6 +56,12 @@ export default function AppointmentCard({
           <dd className="text-ink/80">{FORMAT_LABELS[a.session_format]}</dd>
         </div>
         <div className="flex gap-2">
+          <dt className="text-muted">Süre:</dt>
+          <dd className="text-ink/80">
+            {a.session_minutes ?? 50} dk{(a.session_minutes ?? 50) > 50 ? " · İlk görüşme" : ""}
+          </dd>
+        </div>
+        <div className="flex gap-2">
           <dt className="text-muted">Konu:</dt>
           <dd className="text-ink/80">{serviceTitle}</dd>
         </div>

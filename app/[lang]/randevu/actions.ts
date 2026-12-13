@@ -9,17 +9,26 @@ import {
   translateDbError,
   type BookingResult,
   type SessionFormat,
+  type SessionLength,
 } from "@/lib/booking";
 import { ipHash } from "@/lib/server/ip";
 import { notifyClient, notifyCounselorAppointment } from "@/lib/server/notify";
 import type { Appointment } from "@/lib/admin";
 
-/** Freie Slots für Datum und Ort. Liest nie fremde Termine aus. */
-export async function getFreeSlots(date: string, location: SessionFormat): Promise<string[]> {
+/** Freie Startzeiten für Datum, Ort und Dauer. Liest nie fremde Termine aus. */
+export async function getFreeSlots(
+  date: string,
+  location: SessionFormat,
+  minutes: SessionLength = 50,
+): Promise<string[]> {
   if (!isSupabaseConfigured()) return [];
 
   const supabase = await createClient();
-  const { data, error } = await supabase.rpc("free_slots", { p_date: date, p_location: location });
+  const { data, error } = await supabase.rpc("free_slots", {
+    p_date: date,
+    p_location: location,
+    p_minutes: minutes,
+  });
 
   if (error || !data) return [];
   return (data as { slot: string }[]).map((r) => r.slot.slice(0, 5));
@@ -60,6 +69,7 @@ export async function createBooking(raw: unknown): Promise<BookingResult> {
     p_notes: v.notes ?? "",
     p_locale: v.locale,
     p_ip_hash: await ipHash(),
+    p_session_minutes: v.sessionMinutes,
   });
 
   if (error) {
@@ -74,6 +84,7 @@ export async function createBooking(raw: unknown): Promise<BookingResult> {
     phone: v.phone,
     service_type: v.serviceType,
     session_format: v.sessionFormat,
+    session_minutes: v.sessionMinutes,
     requested_date: v.date,
     requested_time: v.time,
     status: "pending",

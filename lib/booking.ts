@@ -1,10 +1,24 @@
 import { z } from "zod";
-import { LOCATION_BY_KEY, SERVICE_IDS, type LocationKey } from "./content";
+import { LOCATION_BY_KEY, SERVICE_IDS, type LocationKey, type PlanId } from "./content";
 import { DATE_TAGS, LOCALES, type Locale } from "./i18n/config";
 import type { Dict } from "./i18n/dictionaries/tr";
 
 export const SESSION_FORMATS = ["online", "dreieich", "mannheim"] as const;
 export type SessionFormat = (typeof SESSION_FORMATS)[number];
+
+/**
+ * Gesprächsdauer in Minuten: 50 = Sitzung, 75 und 100 = Erstgespräch.
+ * Längere Termine belegen auch den folgenden Slot, das prüft die Datenbank.
+ */
+export const SESSION_LENGTHS = [50, 75, 100] as const;
+export type SessionLength = (typeof SESSION_LENGTHS)[number];
+
+/** Welche Preiszeile zu Dauer und Ort gehört. Online kostet wie eine Sitzung. */
+export function planFor(minutes: SessionLength, format: SessionFormat): PlanId {
+  if (minutes === 75) return "ilk75";
+  if (minutes === 100) return "ilk100";
+  return format === "online" ? "online" : "standart";
+}
 
 /** Die Städte sind nur bei Präsenzterminen relevant. */
 export const LOCATION_KEYS = ["dreieich", "mannheim"] as const;
@@ -45,6 +59,7 @@ export function makeBookingSchema(e: BookingErrors) {
     locale: z.enum(LOCALES),
     serviceType: z.enum(SERVICE_IDS, { message: e.service }),
     sessionFormat: z.enum(SESSION_FORMATS, { message: e.format }),
+    sessionMinutes: z.union([z.literal(50), z.literal(75), z.literal(100)], { message: e.length }),
     date: z
       .string()
       .regex(/^\d{4}-\d{2}-\d{2}$/, e.date)

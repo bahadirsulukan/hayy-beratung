@@ -192,10 +192,10 @@ const COPY: Record<Lang, Record<AppointmentEvent, { subject: string; lines: stri
   },
 };
 
-const LABELS: Record<Lang, { hello: string; when: string; where: string; regards: string; book: string }> = {
-  tr: { hello: "Sayın", when: "Tarih", where: "Yer", regards: "Saygılarımızla", book: "Randevu talep et" },
-  de: { hello: "Guten Tag", when: "Termin", where: "Ort", regards: "Herzliche Grüße", book: "Termin anfragen" },
-  en: { hello: "Dear", when: "Date", where: "Place", regards: "Best regards", book: "Request an appointment" },
+const LABELS: Record<Lang, { hello: string; when: string; where: string; duration: string; minutes: string; regards: string; book: string }> = {
+  tr: { hello: "Sayın", when: "Tarih", where: "Yer", duration: "Süre", minutes: "dakika", regards: "Saygılarımızla", book: "Randevu talep et" },
+  de: { hello: "Guten Tag", when: "Termin", where: "Ort", duration: "Dauer", minutes: "Minuten", regards: "Herzliche Grüße", book: "Termin anfragen" },
+  en: { hello: "Dear", when: "Date", where: "Place", duration: "Length", minutes: "minutes", regards: "Best regards", book: "Request an appointment" },
 };
 
 /** Schlichtes, mailclient-taugliches HTML: Tabellen-Layout, Inline-Styles. */
@@ -243,8 +243,9 @@ export async function notifyClient(a: Appointment, event: AppointmentEvent) {
       ? { href: `${siteUrl()}/${lang}/randevu`, label: l.book }
       : undefined;
 
-  const html = layout(greeting, c.lines, [[l.when, when], [l.where, where]], footer, cta);
-  const text = [greeting, "", ...c.lines, "", `${l.when}: ${when}`, `${l.where}: ${where}`, "", footer].join("\n");
+  const duration = `${a.session_minutes ?? 50} ${l.minutes}`;
+  const html = layout(greeting, c.lines, [[l.when, when], [l.duration, duration], [l.where, where]], footer, cta);
+  const text = [greeting, "", ...c.lines, "", `${l.when}: ${when}`, `${l.duration}: ${duration}`, `${l.where}: ${where}`, "", footer].join("\n");
 
   await Promise.all([
     sendEmail(a.email, c.subject, html, text),
@@ -261,6 +262,7 @@ export async function notifyCounselorAppointment(a: Appointment) {
   const details: [string, string][] = [
     ["Danışan", a.client_name],
     ["Tarih", when],
+    ["Süre", `${a.session_minutes ?? 50} dakika${(a.session_minutes ?? 50) > 50 ? " (ilk görüşme)" : ""}`],
     ["Yer", place(a, "tr")],
     ["Telefon", a.phone],
     ["E-posta", a.email],

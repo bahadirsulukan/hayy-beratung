@@ -18,6 +18,8 @@ export type Appointment = {
   phone: string;
   service_type: string;
   session_format: SessionFormat;
+  /** 50, 75 oder 100. Ältere Termine ohne Angabe gelten als 50. */
+  session_minutes?: number | null;
   requested_date: string;
   requested_time: string;
   status: "pending" | "confirmed" | "rejected" | "cancelled";

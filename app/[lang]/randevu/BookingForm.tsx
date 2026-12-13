@@ -2,7 +2,7 @@
 
 import { useEffect, useState, useTransition } from "react";
 import { CheckCircle, CircleNotch, Info } from "@phosphor-icons/react";
-import { BRAND, type ServiceId } from "@/lib/content";
+import { BRAND, PRICING, type ServiceId } from "@/lib/content";
 import {
   LOCATION_KEYS,
   FORMAT_LABELS,
@@ -10,12 +10,15 @@ import {
   isOpenOn,
   makeBookingSchema,
   formatDate,
+  planFor,
+  SESSION_LENGTHS,
   type SessionFormat,
 } from "@/lib/booking";
 import { fill, type Locale } from "@/lib/i18n/config";
 import type { Dict } from "@/lib/i18n/dictionaries/tr";
 import { createBooking, getFreeSlots } from "./actions";
 import MonthCalendar from "./MonthCalendar";
+import { useBookingSelection } from "./BookingSelection";
 
 export default function BookingForm({
   lang,
@@ -35,9 +38,13 @@ export default function BookingForm({
 }) {
   const [step, setStep] = useState(0);
   const [service, setService] = useState<ServiceId | null>(null);
-  const [format, setFormat] = useState<SessionFormat>("online");
-  const [date, setDate] = useState<string | null>(null);
-  const [time, setTime] = useState<string | null>(null);
+  // Dauer, Ort, Tag und Uhrzeit liegen im gemeinsamen Zustand, damit die
+  // Infokarte neben dem Formular live mitläuft.
+  const { selection, update } = useBookingSelection();
+  const { minutes, format, date, time } = selection;
+  const setFormat = (v: SessionFormat) => update({ format: v });
+  const setDate = (v: string | null) => update({ date: v });
+  const setTime = (v: string | null) => update({ time: v });
   const [slots, setSlots] = useState<string[] | null>(null);
   const [form, setForm] = useState({ name: "", email: "", phone: "", notes: "" });
   const [consent, setConsent] = useState(false);
@@ -56,25 +63,23 @@ export default function BookingForm({
   // Ortwechsel kann den gewählten Tag ungültig machen, etwa Dienstag in
   // Mannheim. Dann Auswahl zurücksetzen, statt einen toten Termin zu senden.
   useEffect(() => {
-    if (date && !isOpenOn(format, date)) {
-      setDate(null);
-      setTime(null);
-    }
-  }, [format, date]);
+    if (date && !isOpenOn(format, date)) update({ date: null, time: null });
+  }, [format, date, update]);
 
-  // Slots neu laden, sobald Datum oder Ort wechselt.
+  // Slots neu laden, sobald Datum, Ort oder Dauer wechselt. Ein längeres
+  // Gespräch hat weniger freie Startzeiten, weil es den nächsten Slot mitbelegt.
   useEffect(() => {
     if (!date) return;
     let active = true;
     setSlots(null);
-    setTime(null);
-    getFreeSlots(date, format).then((s) => {
+    update({ time: null });
+    getFreeSlots(date, format, minutes).then((s) => {
       if (active) setSlots(s);
     });
     return () => {
       active = false;
     };
-  }, [date, format]);
+  }, [date, format, minutes, update]);
 
   function submit() {
     setFormError(null);
@@ -83,6 +88,7 @@ export default function BookingForm({
       locale: lang,
       serviceType: service ?? "",
       sessionFormat: format,
+      sessionMinutes: minutes,
       date: date ?? "",
       time: time ?? "",
       name: form.name,
@@ -180,9 +186,38 @@ export default function BookingForm({
           <div>
             <h2 className="display text-2xl text-ink">{t.whenHeading}</h2>
 
+            {/* Gesprächsart: bestimmt Dauer, Preis und freie Uhrzeiten. */}
+            <div className="mt-5">
+              <h3 className="text-[13px] font-semibold tracking-wide text-ink">{t.lengthLegend}</h3>
+              <div role="radiogroup" aria-label={t.lengthLegend} className="mt-3 grid gap-2.5 sm:grid-cols-3">
+                {SESSION_LENGTHS.map((m) => {
+                  const active = minutes === m;
+                  const price = PRICING.find((p) => p.id === planFor(m, format))?.price;
+                  return (
+                    <button
+                      key={m}
+                      type="button"
+                      role="radio"
+                      aria-checked={active}
+                      onClick={() => update({ minutes: m })}
+                      className={`rounded-2xl border p-4 text-left transition-colors ${
+                        active ? "border-hayy-blue bg-primary/10" : "border-ink/12 hover:border-hayy-blue/50"
+                      }`}
+                    >
+                      <span className="block text-[15px] font-medium text-ink">{t.lengthOptions[m]}</span>
+                      <span className="mt-1 block text-[13.5px] text-muted">
+                        {fill(t.minutes, { n: String(m) })} · {price}
+                      </span>
+                    </button>
+                  );
+                })}
+              </div>
+              <p className="mt-3 max-w-[60ch] text-[13.5px] leading-relaxed text-muted">{t.lengthHint}</p>
+            </div>
+
             {/* Erst online oder vor Ort. Die Stadt wird nur bei einem
                 Präsenztermin gefragt, online hat keinen Standort. */}
-            <div className="mt-5">
+            <div className="mt-7">
               <h3 className="text-[13px] font-semibold tracking-wide text-ink">{t.mode}</h3>
               <div
                 role="radiogroup"

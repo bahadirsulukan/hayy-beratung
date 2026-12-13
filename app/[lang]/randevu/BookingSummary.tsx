@@ -1,0 +1,114 @@
+"use client";
+
+import Link from "next/link";
+import { CalendarBlank, Clock, MapPin, Monitor, ShieldCheck } from "@phosphor-icons/react";
+import { LOCATION_BY_KEY, PRICING, mapDirectionsUrl } from "@/lib/content";
+import { formatDate, planFor } from "@/lib/booking";
+import { fill, type Locale } from "@/lib/i18n/config";
+import type { Dict } from "@/lib/i18n/dictionaries/tr";
+import { useBookingSelection } from "./BookingSelection";
+
+/** Infokarte neben dem Formular: zeigt live, was gerade gewählt ist. */
+export default function BookingSummary({
+  lang,
+  t,
+  dayNotes,
+  terms,
+  termsHref,
+  privacy,
+}: {
+  lang: Locale;
+  t: Dict["booking"];
+  dayNotes: Dict["pages"]["contact"]["dayNote"];
+  terms: string;
+  termsHref: string;
+  privacy: string;
+}) {
+  const { selection } = useBookingSelection();
+  const { minutes, format, date, time } = selection;
+  const s = t.summary;
+  const price = PRICING.find((p) => p.id === planFor(minutes, format))?.price;
+
+  return (
+    <div className="p-7">
+      <h2 className="text-[13px] font-semibold tracking-wide text-ink">{s.heading}</h2>
+
+      {/* aria-live: Screenreader hören die neue Auswahl, ohne die Karte zu suchen. */}
+      <div aria-live="polite" className="mt-4 flex flex-col divide-y divide-ink/8">
+        <div className="flex items-start gap-3 pb-4">
+          <Clock size={18} className="mt-0.5 shrink-0 text-hayy-blue" aria-hidden />
+          <div className="min-w-0 flex-1">
+            <span className="sr-only">{s.type}</span>
+            <div className="text-[15px] font-semibold text-ink">{t.lengthOptions[minutes]}</div>
+            <div className="text-[13.5px] text-muted">{fill(t.minutes, { n: String(minutes) })}</div>
+          </div>
+          <div className="text-right">
+            <span className="sr-only">{s.price}</span>
+            <div className="display text-[28px] leading-none text-hayy-blue">{price}</div>
+          </div>
+        </div>
+
+        <div className="flex items-start gap-3 py-4">
+          {format === "online" ? (
+            <Monitor size={18} className="mt-0.5 shrink-0 text-hayy-blue" aria-hidden />
+          ) : (
+            <MapPin size={18} className="mt-0.5 shrink-0 text-hayy-blue" aria-hidden />
+          )}
+          <div className="text-[14.5px] leading-relaxed text-ink/75">
+            <span className="sr-only">{s.place}</span>
+            {format === "online" ? (
+              <div>
+                <span className="font-medium text-ink">{s.online}</span>
+                <span className="mt-1 block text-[13px] text-ink/50">{s.onlineNote}</span>
+              </div>
+            ) : (
+              <div>
+                <span className="font-medium text-ink">{LOCATION_BY_KEY[format].city}</span>
+                <span className="block">
+                  {LOCATION_BY_KEY[format].street}, {LOCATION_BY_KEY[format].zip}
+                </span>
+                <span className="block text-[13px] text-ink/50">{LOCATION_BY_KEY[format].building}</span>
+                <span className="mt-1 block text-[13px] text-ink/50">{dayNotes[format]}</span>
+                <a
+                  href={mapDirectionsUrl(LOCATION_BY_KEY[format].mapsQuery)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-1.5 inline-block text-[13.5px] font-semibold text-hayy-blue hover:text-hayy-blue-deep"
+                >
+                  {s.directions}
+                </a>
+              </div>
+            )}
+          </div>
+        </div>
+
+        <div className="flex items-start gap-3 pt-4">
+          <CalendarBlank size={18} className="mt-0.5 shrink-0 text-hayy-blue" aria-hidden />
+          <div className="text-[14.5px] leading-relaxed">
+            <span className="sr-only">{s.date}</span>
+            {date ? (
+              <div className="font-medium text-ink">
+                {formatDate(date, lang)}
+                {time && <span className="block font-normal text-ink/75">{time}</span>}
+              </div>
+            ) : (
+              <div className="text-muted">{s.pickDate}</div>
+            )}
+          </div>
+        </div>
+      </div>
+
+      <Link
+        href={termsHref}
+        className="mt-6 inline-block text-[14.5px] font-semibold text-hayy-blue transition-colors hover:text-hayy-blue-deep"
+      >
+        {terms}
+      </Link>
+
+      <p className="mt-6 flex items-start gap-2.5 border-t border-ink/10 pt-6 text-[13.5px] leading-relaxed text-muted">
+        <ShieldCheck size={17} className="mt-0.5 shrink-0 text-sage" aria-hidden />
+        {privacy}
+      </p>
+    </div>
+  );
+}
