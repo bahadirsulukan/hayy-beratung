@@ -154,18 +154,21 @@ export const PRICING: {
 /**
  * Zahlungsdaten für die Seite /odeme. Leere Felder blenden die jeweilige
  * Zahlungsart aus, statt falsche Daten zu zeigen.
- * paypalMe: nur der Name aus paypal.me/NAME, ohne Link.
+ * paypalMe: nur der Name aus paypal.me/NAME, ohne Link. Ist er gesetzt,
+ * gibt es einen PayPal-QR-Code mit Betrag. Sonst wird an paypalEmail gezahlt.
+ * Holder in der amtlichen Schreibweise wie bei der Bank (Külcür).
  */
 export const PAYMENT = {
-  holder: "",
-  iban: "",
+  holder: "Serdar Külcür",
+  iban: "DE97 5004 0000 0405 3518 00",
   bic: "",
-  bank: "",
+  bank: "Commerzbank",
   paypalMe: "",
+  paypalEmail: "hayyberatung@gmail.com",
 };
 
 /** Öffentliche Links zur Zahlungsseite erst zeigen, wenn eine Zahlungsart eingetragen ist. */
-export const PAYMENT_READY = Boolean(PAYMENT.paypalMe || (PAYMENT.holder && PAYMENT.iban));
+export const PAYMENT_READY = Boolean(PAYMENT.paypalMe || PAYMENT.paypalEmail || (PAYMENT.holder && PAYMENT.iban));
 
 /** Karten auf der Seite "Ücretler". Mehrere ids = Umschalter in einer Karte. */
 export const PRICING_CARDS: { ids: PlanId[]; featured: boolean }[] = [

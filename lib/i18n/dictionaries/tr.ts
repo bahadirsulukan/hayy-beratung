@@ -562,6 +562,9 @@ export const tr = {
       title: "PayPal",
       text: "QR kodu telefonunuzun kamerasıyla tarayın veya butona dokunun. Tutar otomatik olarak girilir.",
       button: "PayPal ile öde",
+      emailText: "PayPal uygulamanızda tutarı aşağıdaki e-posta adresine gönderin. Lütfen \"Arkadaşlar ve Aile\" (Freunde und Familie) seçeneğini kullanın.",
+      email: "PayPal e-posta adresi",
+      open: "PayPal'ı aç",
     },
     bank: {
       title: "Banka havalesi",

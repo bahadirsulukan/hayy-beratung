@@ -10,7 +10,8 @@ export type AmountOption = { id: string; label: string; amount: number };
 
 const IBAN_COMPACT = PAYMENT.iban.replace(/\s/g, "");
 const HAS_BANK = Boolean(PAYMENT.holder && IBAN_COMPACT);
-const HAS_PAYPAL = Boolean(PAYMENT.paypalMe);
+const HAS_PAYPAL_ME = Boolean(PAYMENT.paypalMe);
+const HAS_PAYPAL_EMAIL = Boolean(PAYMENT.paypalEmail);
 
 /**
  * GiroCode (EPC-QR, Version 002). Deutsche Banking-Apps lesen daraus
@@ -96,7 +97,7 @@ export default function PaymentOptions({
             <PaypalLogo size={22} className="text-hayy-blue" aria-hidden />
             {t.paypal.title}
           </h2>
-          {HAS_PAYPAL ? (
+          {HAS_PAYPAL_ME ? (
             <>
               <p className="mt-2 text-[14.5px] leading-relaxed text-muted">{t.paypal.text}</p>
               <Qr text={paypalUrl(amount)} label={`${t.paypal.title} QR`} hint={t.qrHint} />
@@ -107,6 +108,24 @@ export default function PaymentOptions({
                 className="mt-auto rounded-full bg-hayy-blue px-6 py-3.5 text-center text-[15px] font-semibold text-cream transition-colors hover:bg-hayy-blue-deep"
               >
                 {t.paypal.button}
+              </a>
+            </>
+          ) : HAS_PAYPAL_EMAIL ? (
+            // Ohne paypal.me-Namen gibt es keinen QR-Code mit Betrag:
+            // Zahlung an die E-Mail-Adresse, Betrag steht oben.
+            <>
+              <p className="mt-2 text-[14.5px] leading-relaxed text-muted">{t.paypal.emailText}</p>
+              <dl className="my-6 flex flex-col gap-2.5 text-[14.5px]">
+                <CopyRow label={t.paypal.email} value={PAYMENT.paypalEmail} t={t} />
+                {amount && <CopyRow label={t.amount} value={`${amount.toFixed(2).replace(".", ",")} €`} copyValue={amount.toFixed(2)} t={t} />}
+              </dl>
+              <a
+                href="https://www.paypal.com/myaccount/transfer/homepage/pay"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-auto rounded-full bg-hayy-blue px-6 py-3.5 text-center text-[15px] font-semibold text-cream transition-colors hover:bg-hayy-blue-deep"
+              >
+                {t.paypal.open}
               </a>
             </>
           ) : (

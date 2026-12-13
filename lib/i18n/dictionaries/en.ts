@@ -565,6 +565,9 @@ export const en: Dict = {
       title: "PayPal",
       text: "Scan the QR code with your phone camera or tap the button. The amount is filled in for you.",
       button: "Pay with PayPal",
+      emailText: "Send the amount to the email address below in your PayPal app. Please choose \"Friends and Family\".",
+      email: "PayPal email address",
+      open: "Open PayPal",
     },
     bank: {
       title: "Bank transfer",

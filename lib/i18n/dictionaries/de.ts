@@ -570,6 +570,9 @@ export const de: Dict = {
       title: "PayPal",
       text: "Scannen Sie den QR-Code mit der Handykamera oder tippen Sie auf den Button. Der Betrag ist bereits eingetragen.",
       button: "Mit PayPal bezahlen",
+      emailText: "Senden Sie den Betrag in Ihrer PayPal-App an die folgende E-Mail-Adresse. Bitte wählen Sie „Freunde und Familie“.",
+      email: "PayPal-E-Mail-Adresse",
+      open: "PayPal öffnen",
     },
     bank: {
       title: "Überweisung",
