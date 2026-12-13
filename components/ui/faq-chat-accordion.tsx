@@ -14,6 +14,7 @@ import {
   User,
   VideoCamera,
   CalendarCheck,
+  Plant,
   Question,
   type Icon,
 } from "@phosphor-icons/react";
@@ -39,6 +40,7 @@ const ICONS: Record<string, Icon> = {
   single: User,
   online: VideoCamera,
   booking: CalendarCheck,
+  growth: Plant,
 };
 
 interface FaqAccordionProps {

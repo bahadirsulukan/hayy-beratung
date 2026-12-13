@@ -31,10 +31,12 @@ export const en: Dict = {
   },
 
   hero: {
-    before: "Share your feelings",
-    highlight: "without translation",
-    after: "",
-    sub: "With Serdar Külçür in person in Dreieich and Mannheim, or online from anywhere in the world.",
+    title: "Psychological counselling in Turkish",
+    name: "Psychological counsellor Serdar Külçür",
+    lines: [
+      "In-person counselling at our offices in Dreieich and Mannheim.",
+      "Online sessions from anywhere in the world.",
+    ],
     secondary: "Areas of counselling",
     alt: "HAYY Beratung counselling room: two armchairs in soft daylight",
   },
@@ -53,98 +55,111 @@ export const en: Dict = {
     items: {
       "cift-aile": {
         title: "Couples, Marriage and Family Counselling",
-        text: "Professional support for couples and families at times when communication has become difficult and trust has been damaged. The aim is not to decide who is right, but to restore mutual understanding.",
+        text: "Professional support with communication problems, loss of trust, emotional distance, recurring conflict and disagreements within the family.",
         detail:
-          "Most couples come to us worn out less by what they argue about than by how they argue. The same topic keeps coming back in different words, and both feel misunderstood. In the sessions this cycle is made visible, and the point where the distance in the relationship began is identified. Where needed, separate sessions with each partner also take place. The different expectations of partners who grew up in Germany and in Turkey are treated as part of the process as well.",
+          "Professional support with communication problems, loss of trust, emotional distance, recurring conflict and disagreements within the family. The aim is not to decide who is right, but to understand the dynamics of the relationship, strengthen mutual understanding and develop healthy, constructive and lasting solutions to the problems you face.",
         forWhom: [
-          "you often find yourselves in similar arguments",
-          "trust in your relationship has been damaged",
-          "you find it hard to decide about the future of your relationship",
-          "you can't find a shared approach to raising your children",
-          "interference from older family members is weighing on you",
+          "Couples who find it hard to communicate and understand each other",
+          "People who keep arguing about the same kinds of issues",
+          "People experiencing a loss of trust or emotional distance in their relationship",
+          "People who are undecided about separation or divorce",
+          "People having difficulties in their family relationships",
+          "Couples who want a healthier and more fulfilling relationship",
         ],
       },
       "cocuk-genc": {
         title: "Child and Youth Counselling",
-        text: "Guidance for children, young people and parents with difficulties at school, with peers and with growing up between two cultures.",
+        text: "Support for children, young people and parents with communication problems between parents and children, low self-esteem, social anxiety, peer relationships, school, uncontrolled screen use and the difficulties of adolescence.",
         detail:
-          "Children growing up in Germany live between two different cultural frameworks, at home and at school. This can be enriching, but at times it can also become a real burden. Work with children and young people is suited to their age: through play and drawing with younger children, through direct conversation with teenagers. Parents are involved in the process and are also met at regular intervals.",
+          "Psychological support and guidance for children, young people and parents with communication problems in the parent-child relationship, low self-esteem, social anxiety (social phobia), peer relationships, school life, uncontrolled screen use and the emotional and behavioural difficulties typical of adolescence.",
         forWhom: [
-          "your child's school performance has dropped noticeably",
-          "your child has withdrawn or has outbursts of anger",
-          "you suspect bullying",
-          "communication has weakened seriously during the teenage years",
-          "the family has been through a separation, a move or a loss",
+          "Parents who find it hard to communicate with their children",
+          "Parents who want to understand their children better and strengthen their relationship",
+          "Teenagers with emotional and behavioural difficulties",
+          "Young people with low self-esteem who find it hard to express themselves",
+          "Children and young people who struggle to control their use of phones, social media and games",
+          "Parents who find it hard to set limits on their children's screen time",
         ],
       },
       business: {
         title: "Business Coaching",
-        text: "Structured support with career decisions, work overload and communication problems in the workplace.",
+        text: "Professional support with career decisions, work-related stress, burnout, communication problems at work and leadership.",
         detail:
-          "Serdar Külçür spent many years as a manager in multinational companies, and this experience means the dynamics of the business world are properly understood in coaching sessions. The work is structured around career transitions, leading teams, settling into German work culture and the early warning signs of overload.",
+          "Professional support with career decisions, work-related stress, burnout, communication problems at work and leadership. We also offer business owners tailored training, workshops and one-to-one coaching to support the personal and professional development of their managers and employees. The aim is to develop individual potential, strengthen leadership and communication skills and contribute to a healthy and productive working environment.",
         forWhom: [
-          "you are thinking about changing jobs but can't decide",
-          "working life has become an increasingly heavy burden for you",
-          "you are dealing with ongoing conflict in your team",
-          "you find it hard to adapt to German work culture",
-          "you want to clarify the idea of starting your own business",
+          "People who want to set a new direction in their career",
+          "People experiencing stress, loss of motivation or burnout at work",
+          "People who want to develop their leadership and management skills",
+          "People who struggle with communication and team management at work",
+          "Business owners who want to support their employees' development",
+          "Companies that want to improve internal communication, team cohesion and productivity",
         ],
       },
       yas: {
         title: "Grief and Loss Support",
-        text: "Professional support after the loss of a loved one, a relationship or your homeland. Every grieving process has its own course, and that course is respected.",
+        text: "Professional support through loss and grief after the death of a loved one, separation, divorce, migration, serious illness and major changes in life.",
         detail:
-          "Grief doesn't only come with death. The end of a relationship, the loss of health or a homeland left behind are also forms of grief. Losses abroad bring their own difficulties: not making it to the funeral in time, being far from familiar rituals, having no one nearby to share the pain with. In these sessions the process moves at your pace. The goal is not to forget, but to learn to live with the loss.",
+          "Professional support through loss and grief after the death of a loved one, separation, divorce, migration, serious illness and major changes in life. The aim is to respect each person's own way of grieving and to help them make sense of the loss, express their feelings in a healthy way and adapt to changed circumstances.",
         forWhom: [
-          "you have lost someone close to you",
-          "you were unable to attend the funeral of someone close to you",
-          "a feeling of emptiness has lasted a long time",
-          "you are finding it hard to recover after a divorce or separation",
-          "you are grieving what you left behind when you emigrated",
+          "People who have lost someone they love",
+          "People struggling emotionally after a separation or divorce",
+          "People who find it hard to cope with their loss",
+          "People dealing with migration, life abroad and questions of belonging",
+          "People who still feel the effects of past losses",
+          "People who find it hard to adjust to major changes in their life",
+          "People with a life-threatening or serious diagnosis who need psychological support during diagnosis and treatment",
+          "People who feel anxiety, uncertainty and fear of loss because a loved one is seriously ill",
         ],
       },
       bireysel: {
         title: "Individual Counselling and Coaching",
-        text: "One-to-one work on anxiety, stress, self-confidence and important life decisions. The sessions give you time set aside to get to know yourself better.",
+        text: "Professional support with anxiety, stress, low self-esteem, intrusive thoughts, vesvese, emotional difficulties, relationships and important life decisions.",
         detail:
-          "Sometimes a difficulty can't be clearly named; you only feel that something isn't right. Individual sessions give you time set aside to look at such situations within a structured framework. Anxiety, stress management, self-confidence, setting boundaries and important life decisions are among the most common topics.",
+          "Professional support with anxiety, stress, low self-esteem, intrusive thoughts, vesvese (tormenting doubts), emotional difficulties, relationships and important life decisions. The aim is to help you understand yourself and the people around you better, look at life from new perspectives, communicate in a healthier and more constructive way in your relationships and cope effectively with the difficulties you face.",
         forWhom: [
-          "you constantly feel anxious and uneasy",
-          "you find it hard to set boundaries",
-          "you are facing an important decision",
-          "you want to get to know yourself better",
-          "you feel lonely in Germany",
+          "People experiencing anxiety, stress and emotional difficulties",
+          "People who struggle with intrusive thoughts, vesvese and repetitive behaviours",
+          "People whose daily life is made difficult by an excessive need for cleanliness, hygiene and control",
+          "People who want to build self-confidence and get to know themselves better",
+          "People who want to change how they see life and gain new perspectives",
+          "People who want to understand others better and strengthen their relationships",
+          "People who find important life decisions difficult",
+          "People who want to develop their potential and lead a more balanced, meaningful life",
         ],
       },
       hipnoz: {
         title: "Hypnosis Coaching",
-        text: "Hypnosis-supported work on sleep patterns, exam anxiety and habits.",
+        text: "Hypnosis-supported work on stress management, fears and phobias, sleep problems and unwanted habits.",
         detail:
-          "Contrary to popular belief, hypnosis is not a state in which you lose control. It is a state of deep relaxation and focus: you remain conscious throughout, and nothing happens against your will. Serdar Külçür uses this method as a supporting tool, especially for sleep patterns, for nerves before exams and presentations, and for changing habits.",
+          "Hypnosis-supported work on stress management, fears and phobias, sleep problems and unwanted habits. The aim is to support mental and physical relaxation, help reduce emotional tension, strengthen inner resources and contribute to a calmer, more balanced and more peaceful life.",
         forWhom: [
-          "you find it hard to fall asleep",
-          "you feel intense anxiety before exams or presentations",
-          "you want to break a habit",
-          "you experience strong physical tension",
-          "you want to learn relaxation techniques",
+          "People who want to relax mentally and physically",
+          "People experiencing intense stress and inner restlessness in daily life",
+          "People who find it hard to fall asleep and relax",
+          "People looking for support in dealing with fears and phobias",
+          "People who want to change unwanted habits",
+          "People who want to strengthen their inner calm and emotional balance",
         ],
       },
     },
   },
 
   whyUs: {
-    eyebrow: "Why HAYY Beratung",
-    heading: "In your own language, without having to explain your culture",
-    text: "We offer dependable psychological counselling that takes account of the cultural sensitivities and needs of Turkish-speaking people living in Germany. We develop individual solutions so that you can manage your emotional and mental processes in a healthier way, and we take care that you feel comfortable and safe throughout. By removing the language barrier, we create the trust that comes from being supported in your mother tongue.",
+    eyebrow: "Why HAYY Beratung?",
+    heading: "Being understood and seeing life from new perspectives",
+    text: [
+      "Everyone has their own story. What we have lived through, the culture we grew up in, our values and our relationships shape the way we see life. That is why we care about understanding you within your own life story and circumstances.",
+      "With our professional knowledge and experience, we accompany you as you look at yourself, the people around you and your experiences from new perspectives and discover new ways forward.",
+    ],
     link: "About us",
     benefits: [
       {
-        title: "Strengthens your ability to cope with difficulty",
-        text: "Everyone meets hard times, and getting through them is not always easy. Psychological counselling helps you develop your ability to deal with stress, anxiety and relationship problems.",
+        title: "Trust and confidentiality",
+        text: "Sometimes we have feelings and thoughts that are hard to share even with those closest to us. We offer a setting built on respect and confidentiality, where you can express yourself openly and talk without fear of being judged.",
       },
       {
-        title: "Supports emotional wellbeing and personal growth",
-        text: "Caring for your emotional wellbeing improves your quality of life. With professional support you can get to know yourself better, discover your strengths and take solid steps towards your personal goals.",
+        title: "For today and for the future",
+        text: "Psychological counselling is not only about solving current problems. It is also a chance to act before difficulties grow, to support your personal development and to be better prepared for challenges you may face in the future.",
       },
     ],
   },
@@ -159,21 +174,22 @@ export const en: Dict = {
       },
       {
         title: "First consultation",
-        text: "In the introductory session your needs are clarified together and a personal work plan is created.",
+        text: "In the first consultation we look together at what has brought you to counselling, what you need and what you expect. On this basis a personal work plan is created.",
+        note: "So that you can express yourself without time pressure, important topics aren't left unfinished and you don't have to wait until the next session, we recommend planning the first consultation as 75 or 100 minutes (1.5 or 2 sessions) where possible. The length is agreed with you.",
       },
       {
-        title: "Working together",
-        text: "The process continues with regular sessions. Each session lasts 50 minutes.",
+        title: "Counselling process",
+        text: "Regular sessions take place in line with the goals agreed. A standard session lasts 50 minutes. How often and how long you meet is agreed with you according to your needs. Longer sessions can be arranged if needed.",
       },
       {
-        title: "Reaching your goal",
-        text: "Once the agreed goals have been reached, the process is closed by mutual decision. If you need it, you can always seek support again.",
+        title: "Review and closing",
+        text: "Progress in counselling and the agreed goals are reviewed together. The process is closed by mutual decision, in line with your needs. If you need it, you can always seek support again.",
       },
     ],
     details: [
       {
         title: "How long are the sessions?",
-        text: "Every session lasts 50 minutes. The first consultation is planned as 75 or 100 minutes, because getting to know you and planning the work together takes more time. In couples, marriage and family counselling the first consultation lasts 100 minutes. Longer sessions can be arranged if needed.",
+        text: "A standard session lasts 50 minutes. We recommend planning the first consultation as 75 or 100 minutes, because getting to know you and planning the work together takes more time. In couples, marriage and family counselling we recommend 100 minutes for the first consultation. Longer sessions can be arranged if needed.",
       },
       {
         title: "How many sessions will I need?",
@@ -185,21 +201,21 @@ export const en: Dict = {
       },
       {
         title: "How is confidentiality ensured?",
-        text: "Protecting your privacy is our highest priority. Your identity and everything you share are never disclosed to any institution or person; all conversations are covered by professional confidentiality. In couples and family sessions, anything said in a separate conversation stays confidential too.",
+        text: "Protecting your privacy is our highest priority. Your identity and what you share are protected in accordance with professional confidentiality and the law. In couples and family sessions, anything said in a separate conversation stays confidential too.",
       },
       {
         title: "How do I book an online session?",
-        text: "Choose a suitable day and time on the booking page. Serdar Külçür will then call you personally for a short preliminary conversation and arrange your appointment. Once the session fee has been paid, the booking is complete and your session takes place at the agreed time.",
+        text: "Choose a suitable day and time on the booking page. Mr Külçür will then call you for a short preliminary conversation and confirm your appointment. Once the session fee has been paid, the booking is complete. Your session takes place on the agreed day and at the agreed time.",
       },
     ],
   },
 
   founder: {
-    eyebrow: "Founder",
+    eyebrow: "Get to know me",
     heading: "Serdar Külçür",
     role: "Psychological counsellor · Couples and marriage counsellor · Hypnosis coach",
-    lead: "As someone who lives in Germany myself, I know the cultural, economic and social questions you face here. That helps me understand you better and work out solutions that actually fit.",
-    link: "Get to know Serdar Külçür and his approach",
+    lead: "I believe that every person's life story, experiences and difficulties are unique.",
+    link: "Discover my professional approach",
     photoAlt: "Serdar Külçür, founder of HAYY Beratung",
   },
 
@@ -235,13 +251,13 @@ export const en: Dict = {
       },
     },
     firstSession: {
-      title: "The first consultation is recommended, not required",
-      text: "You are welcome to start straight away with a 50-minute session. We still recommend the first consultation: clarifying your goals in a thorough first consultation makes the process more efficient and focused. At the end you receive a concrete work plan and a realistic estimate of how many sessions are needed. You are under no obligation to continue.",
+      title: "Why do we recommend more time for the first consultation?",
+      text: "You can also start with a 50-minute session. We still recommend planning the first consultation as 75 or 100 minutes: clarifying your goals in a thorough first consultation makes the process more efficient and focused. At the end you receive a concrete work plan and a realistic estimate of how many sessions are needed. You are under no obligation to continue.",
     },
     notes: [
       {
         title: "Does health insurance cover this?",
-        text: "No. Neither statutory nor private health insurance covers the session fees; they are paid directly by the client. This means you can get an appointment without long waiting times.",
+        text: "Session fees are paid directly by the client. Statutory health insurance (gesetzliche Krankenkassen) does not cover counselling fees. With private health insurance, any reimbursement depends on the terms of your policy.",
       },
       {
         title: "How do I pay?",
@@ -249,11 +265,11 @@ export const en: Dict = {
       },
       {
         title: "What are the cancellation terms?",
-        text: "If you cancel in writing at least 48 hours (2 days) in advance, there is no charge. For later cancellations and missed appointments the full session fee is invoiced, except in cases such as accident or illness.",
+        text: "Your appointment is reserved exclusively for you. If you cancel in writing (by WhatsApp or email) at least 48 hours in advance, there is no charge. For later cancellations and missed appointments the full session fee is invoiced, except in unavoidable circumstances such as illness or accident.",
       },
       {
         title: "How long is the first consultation in couples and family counselling?",
-        text: "In couples, marriage and family counselling the first consultation is planned as 100 minutes. This leaves time for joint conversations as well as separate conversations with each partner.",
+        text: "In couples, marriage and family counselling we recommend planning the first consultation as 100 minutes. This leaves time for joint conversations as well as separate conversations with each partner.",
       },
       {
         title: "Are longer sessions possible?",
@@ -271,76 +287,86 @@ export const en: Dict = {
       {
         id: 1,
         icon: "process",
-        question: "How does the process work?",
+        question: "How does counselling work?",
         answer:
-          "The process has four steps: booking the appointment, a first consultation in which your needs are clarified, regular 50-minute sessions, and closing the process by mutual decision once the goals have been reached.",
+          "Counselling begins in the first consultation by getting to know you and understanding your needs and expectations. We then agree together on the content, frequency and length of further sessions according to your needs. Throughout the process we review your progress and decide together about continuing.",
       },
       {
         id: 2,
         icon: "meeting",
         question: "What happens in the first consultation?",
         answer:
-          "In the first consultation we get to know each other and your needs are looked at in detail. You are not expected to make any decision at this stage. At the end you receive a concrete work plan.",
+          "In the first consultation we try to get to know you and understand what brings you to us, your circumstances and your expectations. We make sure there is enough time for you to express yourself comfortably. At the end we consider together how the counselling can continue.",
       },
       {
         id: 3,
-        icon: "language",
-        question: "What language are the sessions in?",
-        answer: "Counselling is conducted in Turkish. English is available on request.",
-      },
-      {
-        id: 4,
         icon: "duration",
         question: "How long is a session?",
         answer:
-          "Every session lasts 50 minutes. The first consultation is planned as 75 or 100 minutes depending on its scope.",
+          "A standard session lasts 50 minutes. For first consultations we recommend 75 or 100 minutes so that we can understand you and your needs better. In couples and family counselling we recommend 100 minutes for the first consultation. The length of later sessions is agreed with you according to your needs.",
       },
       {
-        id: 5,
+        id: 4,
         icon: "privacy",
         question: "Is what I share in sessions kept confidential?",
         answer:
-          "Yes. Your identity and everything you share are never disclosed to any institution or person; all conversations are covered by professional confidentiality.",
+          "Yes. Confidentiality is one of the core principles of our counselling. Everything you share in our sessions is kept confidential in accordance with professional ethics and the law. Your information is not shared with third parties.",
+      },
+      {
+        id: 5,
+        icon: "insurance",
+        question: "Does health insurance cover the session fees?",
+        answer:
+          "Session fees are paid directly by the client. Statutory health insurance (gesetzliche Krankenkassen) does not cover counselling fees. With private health insurance, any reimbursement depends on the terms of your policy.",
       },
       {
         id: 6,
-        icon: "insurance",
-        question: "Does health insurance cover the fees?",
-        answer: "No. Neither statutory nor private health insurance covers the session fees; they are paid by the client. This means you can get an appointment without long waiting times.",
+        icon: "single",
+        question: "My partner doesn't want to take part. Can I come on my own?",
+        answer:
+          "Yes. Your partner doesn't need to take part for you to start counselling. You can also get support on your own to look at the problems in your relationship from different angles, understand your own feelings and behaviour better and improve communication with your partner. A change in one partner's approach can have a positive effect on the whole relationship. If your partner wishes, they can join the sessions later.",
       },
       {
         id: 7,
-        icon: "single",
-        question: "My partner doesn't want to take part. Can I come on my own?",
-        answer: "Yes. Even when only one partner takes part, it can have a positive effect on the dynamics of the relationship.",
-      },
-      {
-        id: 8,
         icon: "online",
         question: "Are online sessions as effective as in-person sessions?",
         answer:
-          "For many topics, yes. You can join from anywhere in the world and don't need to set aside time for travel.",
+          "Yes, for many topics online sessions can be just as effective as meeting in person. What matters is that a relationship of trust can develop between you and the counsellor and that the sessions take place in suitable conditions. Online sessions let you receive counselling and continue your process wherever you are.",
       },
       {
-        id: 9,
+        id: 8,
         icon: "booking",
         question: "How do I book an online session?",
         answer:
-          "Choose a suitable day and time on the booking page. Serdar Külçür will then call you personally for a short preliminary conversation and arrange your appointment. Once the session fee has been paid, the booking is complete and your session takes place at the agreed time.",
+          "Choose a suitable day and time on the booking page. Mr Külçür will then call you for a short preliminary conversation and confirm your appointment. Once the session fee has been paid, the booking is complete. Your session takes place on the agreed day and at the agreed time.",
+      },
+      {
+        id: 9,
+        icon: "growth",
+        question: "Do I need to have a problem to seek counselling?",
+        answer:
+          "No. As well as helping to solve problems, psychological counselling helps you get to know yourself better, strengthen your relationships and grow personally. Seeking support before problems arise or grow can help you lead a healthier and more balanced life.",
       },
     ],
   },
 
   cta: {
-    title: "Arrange your appointment",
-    text: "Choose a suitable day and time through our online booking system, or contact us directly. The topics and the way forward are agreed with you in the first conversation.",
+    title: "Let's take the first step together",
+    text: "Choose a suitable day and time through our booking system or contact us via WhatsApp. In our first conversation we listen to you, look at your needs and plan the counselling process together.",
   },
 
   footer: {
-    emergencyBefore: "In an acute crisis, please don't wait for an appointment.",
-    emergencyMiddle: "If there is danger to life, call",
-    emergencyAfter:
-      ". If you need to talk, Telefonseelsorge is available free of charge around the clock:",
+    emergency: {
+      title: "In an emergency",
+      intro: "Please don't wait for an appointment in an emergency. In Germany you can contact the following services:",
+      or: "or",
+      lines: [
+        "Danger to life and medical emergencies",
+        "Medical on-call service for health problems that are not life-threatening but can't wait",
+        "TelefonSeelsorge: in German, free and anonymous, 24/7",
+        "MuTeS: conversations and crisis support in Turkish",
+      ],
+    },
     services: "Areas of counselling",
     addresses: "Addresses",
     contact: "Contact",
@@ -358,14 +384,16 @@ export const en: Dict = {
   },
 
   about: {
-    messageHeading: "A word from the founder",
+    messageHeading: "My professional approach",
     message: [
-      "Among the ups and downs of life there are moments when we need to stop and look for support. That is exactly where the right guidance makes it possible to untie the knots in your life.",
-      "Some of the problems we meet in daily life we can solve on our own; others lower our quality of life and weigh on us. In those difficult moments it matters to seek support, from the people around us or from professionals. Understanding the source of a problem correctly is the first and most critical step on the way to a solution.",
-      "As someone who lives in Germany myself, I know the cultural, economic and social questions you face here. That helps me understand you better and work out solutions that actually fit.",
-      "In counselling I look carefully at each person's needs and work with a fully individual approach. My aim is to guide you towards understanding yourself and the people around you better, overcoming the obstacles in your life and living more peacefully.",
-      "By offering a safe, relaxed and confidential setting in our sessions, I hope to contribute to the beginning of positive change in your life. If you want to start that change, you can take the first step now. Get in touch and let us begin this journey together.",
-      "Because we are a private practice, you can get an appointment today without having to wait.",
+      "Life doesn't always go the way we want. Sometimes we find it hard to express our feelings and thoughts, sometimes to decide what to do. We try, we take different paths, and still some things just won't change. Facing the same problems again and again wears us down, and over time our hope and strength fade. There are times when everything starts to feel heavier.",
+      "I believe every person has their own story. Our past, the culture we grew up in, our values and the relationships we build shape who we are and what we live through. For me, understanding a person therefore means not only listening to what they say, but also being able to see what they have been through with their eyes.",
+      "In life there are things we can't tell even those closest to us. We are afraid of being misunderstood or judged, or of hurting the people we love. In our sessions you can share all of this freely. As someone outside your daily life and social circle, it matters to me to accept and understand you as you are. What you share with me is protected by professional confidentiality.",
+      "In counselling, what matters to me is understanding you within your own circumstances, values, feelings and needs. As a psychological counsellor, I accompany you in this process with my professional knowledge and experience.",
+      "My aim is to hold up a mirror to you and your experiences, and to help you understand yourself and the people around you better, strengthen your relationships and discover your own ways forward.",
+      "In life there are things we can change and realities we have to accept. Sometimes being able to look at our experiences differently can be the beginning of giving our life new meaning and going on more peacefully.",
+      "Counselling contributes as much to personal growth and the prevention of difficulties as to solving problems. Getting support in time makes it easier to resolve many problems before they grow.",
+      "I would be glad to accompany you on this journey.",
       "Wishing to be of help on the way to healing …",
     ],
     signature: "Serdar Külçür",
@@ -377,16 +405,8 @@ export const en: Dict = {
       "Hypnosis coach",
     ],
     founderBio:
-      "He completed a bachelor's degree in psychology at International Vision University. In 2001 he graduated from the Faculty of Political Sciences at Istanbul University, and went on to complete an MBA at the Universitat Autònoma de Barcelona in Spain. He spent many years in management roles at multicultural companies, travelled widely and lived in several countries. Throughout his professional life he has taken part in countless training courses, seminars and conferences. He has lived in Frankfurt since 2013.",
+      "He completed a bachelor's degree in psychology at International Vision University and is currently studying for a master's degree in clinical psychology. In 2001 he graduated from the Faculty of Political Sciences at Istanbul University, and later completed an MBA at the Universitat Autònoma de Barcelona in Spain. He spent many years in management roles at multicultural companies and has lived in several countries. Throughout his career he has taken part in a wide range of professional training courses, seminars and conferences. He has lived in Frankfurt since 2013.",
 
-    partnerHeading: "Cooperation",
-    partnerIntro:
-      "When sessions with children, young people and families call for pedagogical expertise, we work together with the following specialists:",
-    partnerPerson: {
-      name: "Melek Atmaca Çakmak, M.A.",
-      role: "Pedagogue · Counsellor for children, young people and families",
-      photoAlt: "Melek Atmaca Çakmak, pedagogue",
-    },
     partnersHeading: "Memberships and cooperations",
     partners: [
       {
@@ -397,27 +417,30 @@ export const en: Dict = {
       {
         name: "Moodist",
         full: "Moodist Hospital for Psychiatry and Neurology, Istanbul",
-        text: "Through our cooperation with Moodist, one of Turkey's leading psychiatric hospitals, we can refer clients appropriately when a psychiatric assessment is needed. Serdar Külçür is also the Germany representative of Moodist Psychiatric Hospital and its Academy.",
+        text: "Through our cooperation with Moodist, which works with a specialist team in psychiatry and mental health, we make it easier for our clients to access expert support and appropriate treatment, in particular when residential addiction treatment is needed, when a second specialist opinion on an existing psychiatric diagnosis is wanted, or when a comprehensive psychiatric assessment is required. Serdar Külçür is also the Germany representative of Moodist Hospital for Psychiatry and Neurology and of Moodist Academy.",
       },
     ],
   },
 
   legalNote:
-    "HAYY Beratung provides psychological counselling and coaching. Under German law this service is not psychotherapy and does not include the diagnosis or treatment of illness. If we believe psychotherapy is indicated, we refer you to a suitable professional.",
+    "HAYY Beratung offers professional counselling and coaching grounded in scientific psychology. In counselling, the difficulties and needs a person brings are assessed from a professional perspective. Our services are not psychotherapy under German law and do not replace medical or psychotherapeutic treatment. Where needed, we refer you to the appropriate specialists.",
 
   seminars: {
-    eyebrow: "Seminars and training",
-    heading: "Request a seminar for your organisation",
-    text: "For schools, associations, mosques and companies we run seminars and workshops in Turkish on parenting, communication, stress management and intercultural life. Content and length are agreed together, based on what your organisation needs.",
-    cta: "Get in touch about a seminar",
+    eyebrow: "For organisations",
+    heading: "Seminars and training",
+    text: "For schools, associations, mosques, companies and other organisations we run seminars, training and workshops on psychology, communication and personal and professional development. We agree the content and length of each programme together, based on your organisation's needs and audience.",
+    cta: "Get in touch about seminars and training",
     topicsHeading: "Frequently requested topics",
     topics: [
-      "Parenting attitudes and setting boundaries",
-      "Communication during adolescence",
-      "Identity development between two cultures",
-      "Stress and burnout at work",
-      "Communication skills in marriage",
-      "Support through loss and grief",
+      "Parenting and communicating with children",
+      "Understanding young people",
+      "Personality and personal growth",
+      "Communication in marriage and family",
+      "Screen, phone and gaming addiction",
+      "Stress management and burnout",
+      "Loss and grief",
+      "Professional development for employees",
+      "Leadership and management skills",
     ],
   },
 
@@ -427,7 +450,7 @@ export const en: Dict = {
       metaDescription:
         "Couples and family counselling, child and youth counselling, business coaching, grief support, individual counselling, hypnosis coaching. In Turkish, in Dreieich and Mannheim.",
       title: "Our areas of counselling",
-      forWhom: "This support may be suitable if",
+      forWhom: "Who is this for?",
     },
     process: {
       metaTitle: "The counselling process | HAYY Beratung",
@@ -610,6 +633,8 @@ export const en: Dict = {
       intro: "You can use the form below for your questions.",
       message: "Your message",
       messagePlaceholder: "Write your message here.",
+      messageHint:
+        "To protect your privacy, please keep sensitive details about your health and private life for our counselling sessions.",
       submit: "Send message",
       successTitle: "Your message has reached us",
       successText: "We'll get back to you as soon as possible.",

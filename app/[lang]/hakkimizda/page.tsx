@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { Check } from "@phosphor-icons/react/dist/ssr";
-import { FOUNDER, PARTNER, ROUTES } from "@/lib/content";
+import { FOUNDER, ROUTES } from "@/lib/content";
 import { getDictionary } from "@/lib/i18n";
 import { getLang } from "@/lib/i18n/params";
 import { pageMetadata } from "@/lib/i18n/metadata";
@@ -49,7 +49,8 @@ export default async function AboutPage({ params }: Props) {
           </div>
 
           <div>
-            <Reveal>
+            {/* Ziel des Links "Mesleki yaklaşımımı keşfedin" auf der Startseite. */}
+            <Reveal id="yaklasim" className="scroll-mt-28">
               <h3 className="display text-2xl text-ink lg:text-[28px]">{a.messageHeading}</h3>
               <div className="mt-6 flex flex-col gap-5">
                 {a.message.map((paragraph) => (
@@ -81,39 +82,10 @@ export default async function AboutPage({ params }: Props) {
         </div>
       </section>
 
-      {/* Kooperation. Melek Atmaca Çakmak erscheint nur hier und
-          ausschließlich mit ihren pädagogischen Angaben. */}
+      {/* Mitgliedschaften und Kooperationen */}
       <section className="border-t border-ink/8 bg-warm-sand/40 px-5 py-16 lg:px-8 lg:py-24">
         <div className="mx-auto max-w-6xl">
           <Reveal>
-            <h2 className="display text-3xl text-ink md:text-4xl">{a.partnerHeading}</h2>
-            <p className="mt-4 max-w-[62ch] text-[16px] leading-relaxed text-muted">
-              {a.partnerIntro}
-            </p>
-          </Reveal>
-
-          <Reveal
-            as="article"
-            delay={80}
-            className="mt-10 grid gap-7 overflow-hidden rounded-3xl bg-white p-7 sm:grid-cols-[210px_1fr] sm:items-center lg:p-8"
-          >
-            <div className="relative aspect-square overflow-hidden rounded-2xl bg-warm-sand">
-              <Image
-                src={PARTNER.photo}
-                alt={a.partnerPerson.photoAlt}
-                fill
-                sizes="(min-width: 640px) 210px, 100vw"
-                className="object-cover"
-                style={{ objectPosition: PARTNER.photoPosition }}
-              />
-            </div>
-            <div>
-              <h3 className="display text-3xl text-ink md:text-4xl">{a.partnerPerson.name}</h3>
-              <p className="mt-3 text-[16.5px] text-hayy-blue md:text-[18px]">{a.partnerPerson.role}</p>
-            </div>
-          </Reveal>
-
-          <Reveal className="mt-16">
             <h2 className="display text-3xl text-ink md:text-4xl">{a.partnersHeading}</h2>
           </Reveal>
 

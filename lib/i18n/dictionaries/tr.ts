@@ -26,10 +26,12 @@ export const tr = {
   },
 
   hero: {
-    before: "Duygularınızı",
-    highlight: "tercüme etmeden",
-    after: "anlatın",
-    sub: "Psikolog Serdar Külçür ile Dreieich ve Mannheim'da yüz yüze, dünyanın her yerinden online görüşme imkânı.",
+    title: "Almanya'da Türkçe Psikolojik Danışmanlık",
+    name: "Psikolog Serdar Külçür",
+    lines: [
+      "Dreieich ve Mannheim ofislerimizde yüz yüze danışmanlık.",
+      "Dünyanın her yerinden online görüşme imkânı.",
+    ],
     secondary: "Danışmanlık Alanları",
     alt: "HAYY Beratung danışmanlık odası: yumuşak gün ışığında karşılıklı iki koltuk",
   },
@@ -48,99 +50,111 @@ export const tr = {
     items: {
       "cift-aile": {
         title: "Çift, Evlilik ve Aile Danışmanlığı",
-        text: "İletişimin güçleştiği ve güvenin zedelendiği dönemlerde çiftlere ve ailelere profesyonel destek sunulur. Amaç, tarafların haklılığını belirlemek değil, karşılıklı anlayışı yeniden tesis etmektir.",
+        text: "İletişim sorunları, güven kaybı, duygusal uzaklaşma, tekrarlayan çatışmalar ve aile içi anlaşmazlıklar konusunda profesyonel destek sunulur.",
         detail:
-          "Çiftlerin önemli bir kısmı, tartışmaların içeriğinden çok tartışma biçiminin yarattığı yıpranma nedeniyle danışmanlığa başvurur. Aynı konuların farklı biçimlerde tekrarlanması, her iki tarafta da anlaşılmama hissi doğurur. Görüşmelerde bu döngü görünür kılınır ve ilişkideki kopukluğun hangi noktada başladığı tespit edilir. Gerekli görüldüğünde taraflarla ayrı görüşmeler de yapılır. Almanya'da ve Türkiye'de yetişmiş eşlerin farklı beklentileri de sürecin bir parçası olarak ele alınır.",
+          "İletişim sorunları, güven kaybı, duygusal uzaklaşma, tekrarlayan çatışmalar ve aile içi anlaşmazlıklar konusunda profesyonel destek sunulur. Amaç, kimin haklı olduğunu belirlemek değil; ilişki dinamiklerini anlamak, karşılıklı anlayışı güçlendirmek ve yaşanan sorunlara sağlıklı, yapıcı ve sürdürülebilir çözümler geliştirmektir.",
         forWhom: [
-          "Benzer tartışmaları sıklıkla yaşıyorsanız",
-          "İlişkinizde güven zedelendiyse",
-          "İlişkinizin geleceği konusunda karar vermekte güçlük çekiyorsanız",
-          "Çocuk yetiştirme konusunda ortak bir tutum geliştiremiyorsanız",
-          "Aile büyüklerinin ilişkinize müdahalesi sizi zorluyorsa",
+          "İletişim kurmakta ve birbirini anlamakta zorlanan çiftler",
+          "Sürekli benzer konularda tartışma yaşayanlar",
+          "İlişkilerinde güven kaybı veya duygusal uzaklaşma yaşayanlar",
+          "Ayrılık ya da boşanma konusunda kararsızlık yaşayanlar",
+          "Aile içi ilişkilerinde sorun yaşayanlar",
+          "İlişkilerini daha sağlıklı ve doyumlu hâle getirmek isteyen çiftler",
         ],
       },
       "cocuk-genc": {
         title: "Çocuk ve Genç Danışmanlığı",
-        text: "Okul, akran ilişkileri ve iki kültür arasında büyümenin getirdiği güçlüklerde çocuklara, gençlere ve ebeveynlere rehberlik sunulur.",
+        text: "Ebeveyn-çocuk ilişkilerinde yaşanan iletişim sorunları, özgüven eksikliği, sosyal kaygı, akran ilişkileri, okul yaşamı, kontrolsüz ekran kullanımı ve ergenlik dönemine özgü güçlüklerde çocuklara, gençlere ve ebeveynlere destek sunulur.",
         detail:
-          "Almanya'da büyüyen çocuklar, ev ve okul ortamında iki farklı kültürel çerçeve arasında yaşar. Bu durum bir zenginlik olabileceği gibi, zaman zaman ciddi bir yüke de dönüşebilir. Çocuklar ve gençlerle yaşlarına uygun yöntemlerle çalışılır: küçük yaşlarda oyun ve resim aracılığıyla, ergenlik döneminde ise doğrudan görüşmeler yoluyla. Ebeveynler sürece dâhil edilir ve düzenli aralıklarla kendileriyle de görüşülür.",
+          "Ebeveyn-çocuk ilişkilerinde yaşanan iletişim sorunları, özgüven eksikliği, sosyal kaygı (sosyal fobi), akran ilişkileri, okul yaşamı, kontrolsüz ekran kullanımı ve ergenlik dönemine özgü duygusal ve davranışsal güçlükler konusunda çocuklara, gençlere ve ebeveynlere psikolojik destek ve rehberlik sunulur.",
         forWhom: [
-          "Çocuğunuzun okul başarısında belirgin bir düşüş varsa",
-          "Çocuğunuz içine kapandıysa ya da öfke patlamaları yaşıyorsa",
-          "Akran zorbalığından şüpheleniyorsanız",
-          "Ergenlik döneminde iletişim ciddi biçimde zayıfladıysa",
-          "Ailede ayrılık, taşınma ya da kayıp yaşandıysa",
+          "Çocuklarıyla iletişim kurmakta zorlanan ebeveynler",
+          "Çocuklarını daha iyi anlamak ve onlarla ilişkilerini güçlendirmek isteyen ebeveynler",
+          "Ergenlik döneminde duygusal ve davranışsal sorunlar yaşayan gençler",
+          "Özgüven eksikliği ve kendini ifade etme güçlüğü yaşayan gençler",
+          "Telefon, sosyal medya ve dijital oyun kullanımını kontrol etmekte zorlanan çocuklar ve gençler",
+          "Çocuklarının ekran kullanımı konusunda sınır koymakta zorlanan ebeveynler",
         ],
       },
       business: {
         title: "Business Coaching",
-        text: "Kariyer kararları, tükenmişlik ve iş yerindeki iletişim sorunlarında yapılandırılmış bir destek sunulur.",
+        text: "Kariyer kararları, mesleki stres, tükenmişlik, iş yerindeki iletişim sorunları ve yöneticilik süreçlerinde profesyonel destek sunulur.",
         detail:
-          "Serdar Külçür uzun yıllar çok uluslu şirketlerde yöneticilik yapmıştır. Bu deneyim sayesinde coaching görüşmelerinde iş dünyasının dinamikleri doğru biçimde değerlendirilir. Kariyer geçişleri, ekip yönetimi, Alman iş kültürüne uyum ve tükenmişliğin erken sinyalleri üzerine yapılandırılmış bir çalışma yürütülür.",
+          "Kariyer kararları, mesleki stres, tükenmişlik, iş yerindeki iletişim sorunları ve yöneticilik süreçlerinde profesyonel destek sunulur. Ayrıca işletme sahiplerine, yöneticilerinin ve çalışanlarının bireysel ve mesleki gelişimlerini desteklemek amacıyla kuruma özel eğitimler, atölye çalışmaları ve birebir koçluk hizmetleri sunulur. Amaç, bireysel potansiyeli geliştirmek, liderlik ve iletişim becerilerini güçlendirmek, sağlıklı ve verimli bir çalışma ortamının oluşmasına katkı sağlamaktır.",
         forWhom: [
-          "İş değişikliği düşünüyor ancak karar veremiyorsanız",
-          "İş hayatı sizin için giderek ağır bir yük hâline geldiyse",
-          "Ekip içinde süregelen çatışmalar yaşıyorsanız",
-          "Alman iş kültürüne uyum sağlamakta güçlük çekiyorsanız",
-          "Kendi işinizi kurma fikrini netleştirmek istiyorsanız",
+          "Kariyerinde yeni bir yön belirlemek isteyenler",
+          "İş yaşamında stres, motivasyon kaybı ve tükenmişlik yaşayanlar",
+          "Liderlik ve yöneticilik becerilerini geliştirmek isteyenler",
+          "İş yerinde iletişim ve ekip yönetimi konusunda güçlük yaşayanlar",
+          "Çalışanlarının bireysel ve mesleki gelişimini desteklemek isteyen işletme sahipleri",
+          "Kurum içi iletişimi, ekip uyumunu ve çalışma verimliliğini geliştirmek isteyen işletmeler",
         ],
       },
       yas: {
         title: "Kayıp ve Yas Danışmanlığı",
-        text: "Bir yakının, bir ilişkinin ya da memleketin kaybının ardından gelen süreçte profesyonel destek sunulur. Her yas sürecinin kendine özgü bir seyri vardır ve bu seyre saygı gösterilir.",
+        text: "Sevilen bir kişinin kaybı, ayrılık, boşanma, göç, ciddi hastalıklar ve yaşamdaki önemli değişimlerin beraberinde getirdiği kayıp ve yas süreçlerinde profesyonel destek sunulur.",
         detail:
-          "Yas yalnızca ölümle gelmez. Bir ilişkinin sona ermesi, sağlığın kaybı ya da geride bırakılan bir memleket de birer yas sürecidir. Gurbette yaşanan kayıpların kendine özgü bir ağırlığı vardır: cenazeye katılamamak, alışılmış ritüellerden uzak kalmak, acıyı paylaşabilecek bir çevrenin bulunmaması. Bu görüşmelerde süreç sizin hızınıza göre ilerler. Amaç, kaybı unutmak değil, kayıpla birlikte yaşamayı öğrenmektir.",
+          "Sevilen bir kişinin kaybı, ayrılık, boşanma, göç, ciddi hastalıklar ve yaşamdaki önemli değişimlerin beraberinde getirdiği kayıp ve yas süreçlerinde profesyonel destek sunulur. Amaç, her bireyin kendine özgü yas sürecine saygı göstererek yaşanan kaybın anlamlandırılmasına, duyguların sağlıklı biçimde ifade edilmesine ve değişen yaşam koşullarına uyum sağlanmasına destek olmaktır.",
         forWhom: [
-          "Yakınınızı kaybettiyseniz",
-          "Bir yakınınızın cenazesine katılamadıysanız",
-          "Uzun süredir devam eden bir boşluk hissi yaşıyorsanız",
-          "Boşanma ya da ayrılığın ardından toparlanmakta güçlük çekiyorsanız",
-          "Göç sonrası geride bıraktıklarınızın yasını tutuyorsanız",
+          "Sevdiği bir insanı kaybedenler",
+          "Ayrılık veya boşanma sonrasında duygusal güçlük yaşayanlar",
+          "Yaşadığı kayıpla başa çıkmakta zorlananlar",
+          "Göç, gurbet ve aidiyet sorunları yaşayanlar",
+          "Geçmişte yaşadığı kayıpların etkisini hâlâ hissedenler",
+          "Yaşamındaki önemli değişimlere uyum sağlamakta zorlananlar",
+          "Yaşamı tehdit eden veya ağır bir hastalık tanısı almış, tanı ve tedavi sürecinde psikolojik desteğe ihtiyaç duyanlar",
+          "Yakınlarının ciddi hastalıkları nedeniyle kaygı, belirsizlik ve kaybetme korkusu yaşayanlar",
         ],
       },
       bireysel: {
         title: "Bireysel Danışmanlık ve Koçluk",
-        text: "Kaygı, stres, özgüven ve önemli yaşam kararları üzerine birebir çalışma. Görüşmeler, kendinizi daha iyi tanımanız için size ayrılmış bir zaman sunar.",
+        text: "Kaygı, stres, özgüven eksikliği, takıntılı düşünceler, vesvese, duygusal güçlükler, kişilerarası ilişkiler ve önemli yaşam kararları konusunda profesyonel destek sunulur.",
         detail:
-          "Kimi zaman yaşanan güçlük net olarak adlandırılamaz; yalnızca bir şeylerin yolunda gitmediği hissedilir. Bireysel görüşmeler, bu durumları yapılandırılmış bir çerçevede ele almak için size ayrılmış bir zaman sunar. Kaygı, stres yönetimi, özgüven, sınır koyabilme ve önemli yaşam kararları en sık çalışılan konular arasındadır.",
+          "Kaygı, stres, özgüven eksikliği, takıntılı düşünceler, vesvese, duygusal güçlükler, kişilerarası ilişkiler ve önemli yaşam kararları konusunda profesyonel destek sunulur. Amaç, bireyin kendisini ve çevresindeki insanları daha iyi anlamasını, hayata farklı açılardan bakabilmesini, ilişkilerinde daha sağlıklı ve yapıcı bir iletişim geliştirmesini ve karşılaştığı güçlüklerle etkili biçimde başa çıkmasını desteklemektir.",
         forWhom: [
-          "Sürekli bir kaygı ve tedirginlik hissediyorsanız",
-          "Sınır koymakta güçlük çekiyorsanız",
-          "Önemli bir karar aşamasındaysanız",
-          "Kendinizi daha yakından tanımak istiyorsanız",
-          "Almanya'da kendinizi yalnız hissediyorsanız",
+          "Kaygı, stres ve duygusal güçlükler yaşayanlar",
+          "Takıntılı düşünceler, vesvese ve tekrarlayan davranışlarla başa çıkmakta zorlananlar",
+          "Aşırı temizlik, hijyen ve kontrol ihtiyacı nedeniyle günlük yaşamında güçlük yaşayanlar",
+          "Özgüvenini geliştirmek ve kendisini daha iyi tanımak isteyenler",
+          "Hayata bakış açısını değiştirmek ve yeni perspektifler kazanmak isteyenler",
+          "İnsanları daha iyi anlamak ve ilişkilerini güçlendirmek isteyenler",
+          "Önemli yaşam kararları almakta zorlananlar",
+          "Kişisel potansiyelini geliştirmek ve daha dengeli, anlamlı bir yaşam sürmek isteyenler",
         ],
       },
       hipnoz: {
         title: "Hipnoz",
-        text: "Uyku düzeni, sınav kaygısı ve alışkanlıklar üzerine hipnoz destekli çalışma.",
+        text: "Stres yönetimi, korkular ve fobiler, uyku sorunları ve istenmeyen alışkanlıklar konusunda hipnoz destekli çalışmalar sunulur.",
         detail:
-          "Hipnoz, sanıldığının aksine kontrolün kaybedildiği bir durum değildir. Derin bir gevşeme ve odaklanma hâlidir; süreç boyunca bilinciniz açıktır ve iradeniz dışında hiçbir şey gerçekleşmez. Serdar Külçür, uzman hipnoterapist olarak bu yöntemi özellikle uyku düzeni, sınav ve sunum kaygısı ile alışkanlık değişimi konularında destekleyici biçimde kullanır.",
+          "Stres yönetimi, korkular ve fobiler, uyku sorunları ve istenmeyen alışkanlıklar konusunda hipnoz destekli çalışmalar sunulur. Amaç, zihinsel ve bedensel gevşemeyi desteklemek, duygusal gerginliği azaltmaya yardımcı olmak, içsel kaynakları güçlendirmek ve bireyin daha sakin, dengeli ve huzurlu bir yaşam sürmesine katkı sağlamaktır.",
         forWhom: [
-          "Uykuya dalmakta güçlük çekiyorsanız",
-          "Sınav ya da sunum öncesinde yoğun kaygı yaşıyorsanız",
-          "Bir alışkanlığı bırakmak istiyorsanız",
-          "Yoğun bedensel gerginlik yaşıyorsanız",
-          "Gevşeme tekniklerini öğrenmek istiyorsanız",
+          "Zihinsel ve bedensel olarak rahatlamak isteyenler",
+          "Günlük yaşamda yoğun stres ve içsel huzursuzluk yaşayanlar",
+          "Uykuya dalmakta ve gevşemekte zorlananlar",
+          "Korku ve fobilerle başa çıkma konusunda destek arayanlar",
+          "İstenmeyen alışkanlıklarını değiştirmek isteyenler",
+          "İçsel dinginliğini ve duygusal dengesini güçlendirmek isteyenler",
         ],
       },
     },
   },
 
-  // Übernommen von hayyberatung.de ("Neden Biz?"), sprachlich gestrafft.
   whyUs: {
-    eyebrow: "Neden HAYY Beratung",
-    heading: "Anadilinizde, kültürünüzü açıklamak zorunda kalmadan",
-    text: "Almanya'da yaşayan Türkçe konuşan bireylerin kültürel hassasiyetlerini ve ihtiyaçlarını gözeterek güvenilir bir psikolojik destek sunuyoruz. Danışanlarımızın duygusal ve zihinsel süreçlerini daha sağlıklı yönetebilmeleri için bireysel çözümler geliştirirken, görüşmeler boyunca kendilerini rahat ve güvende hissetmelerini önemsiyoruz. Dil bariyerini ortadan kaldırarak anadilinizde destek almanın sağladığı güven ortamını oluşturuyoruz.",
+    eyebrow: "Neden HAYY Beratung?",
+    heading: "Anlaşılmak ve hayata farklı açılardan bakabilmek",
+    text: [
+      "Her insanın kendine özgü bir hikâyesi vardır. Yaşadıklarımız, yetiştiğimiz kültür, değerlerimiz ve ilişkilerimiz hayata bakışımızı şekillendirir. Bu nedenle sizi kendi yaşam öykünüz ve koşullarınız içerisinde anlamayı önemsiyoruz.",
+      "Mesleki bilgi ve tecrübemizle kendinize, çevrenize ve yaşadıklarınıza farklı açılardan bakabilmenize, yeni çözüm yolları keşfetmenize eşlik ediyoruz.",
+    ],
     link: "Hakkımızda",
     benefits: [
       {
-        title: "Zorluklarla baş etme becerinizi güçlendirir",
-        text: "Herkes hayatında zorluklarla karşılaşır; ancak bunların üstesinden gelmek her zaman kolay olmaz. Psikolojik destek; stres, kaygı veya ilişkisel sorunlarla baş etme becerilerinizi geliştirmenize yardımcı olur.",
+        title: "Güven ve gizlilik",
+        text: "Bazen en yakınlarımızla bile paylaşmakta zorlandığımız duygu ve düşüncelerimiz olur. Kendinizi çekinmeden ifade edebileceğiniz, yargılanma kaygısı taşımadan konuşabileceğiniz, saygı ve gizliliğe dayalı bir görüşme ortamı sunuyoruz.",
       },
       {
-        title: "Duygusal sağlığı ve kişisel gelişimi destekler",
-        text: "Duygusal sağlığınıza önem vermek yaşam kalitenizi artırır. Profesyonel bir destekle kendinizi daha iyi tanıyabilir, güçlü yönlerinizi keşfedebilir ve kişisel hedeflerinize ulaşmak için sağlam adımlar atabilirsiniz.",
+        title: "Bugün ve gelecek için",
+        text: "Psikolojik danışmanlık, mevcut sorunların çözümünün yanı sıra sorunlar büyümeden önlem almak, kişisel gelişiminizi desteklemek ve gelecekte karşılaşabileceğiniz zorluklara daha hazırlıklı olmak için de bir fırsattır.",
       },
     ],
   },
@@ -155,21 +169,22 @@ export const tr = {
       },
       {
         title: "İlk Görüşme",
-        text: "Tanışma görüşmesinde ihtiyacınız birlikte netleştirilir ve size özel bir çalışma planı oluşturulur.",
+        text: "İlk görüşmede sizi danışmanlığa yönlendiren nedenler, ihtiyaçlarınız ve beklentileriniz birlikte değerlendirilir. Bu doğrultuda size özel bir çalışma planı oluşturulur.",
+        note: "Kendinizi zaman baskısı hissetmeden ifade edebilmeniz, önemli konuların yarım kalmaması ve bir sonraki görüşmeye kadar beklemek zorunda kalmamanız için ilk görüşmenin mümkünse 75 veya 100 dakika (1,5 veya 2 seans) olarak planlanması tavsiye edilir. Görüşmenin süresi sizinle birlikte belirlenir.",
       },
       {
-        title: "Çalışma",
-        text: "Süreç, düzenli seanslarla sürdürülür. Her seans 50 dakika sürer.",
+        title: "Danışmanlık Süreci",
+        text: "Belirlenen hedefler doğrultusunda düzenli görüşmeler gerçekleştirilir. Seanslar standart olarak 50 dakika sürer. Görüşmelerin sıklığı ve süresi, ihtiyaçlarınız doğrultusunda sizinle birlikte belirlenir. Gerektiğinde daha uzun seanslar planlanabilir.",
       },
       {
-        title: "Hedefe Ulaşma",
-        text: "Belirlenen hedeflere ulaşıldığında süreç ortak kararla sonlandırılır. İhtiyaç duymanız hâlinde yeniden destek almanız her zaman mümkündür.",
+        title: "Değerlendirme ve Sonlandırma",
+        text: "Danışmanlık sürecindeki gelişmeler ve belirlenen hedefler birlikte değerlendirilir. Süreç, ihtiyaçlarınız doğrultusunda ortak kararla sonlandırılır. İhtiyaç duymanız hâlinde yeniden destek almanız her zaman mümkündür.",
       },
     ],
     details: [
       {
         title: "Görüşmeler ne kadar sürer?",
-        text: "Her seans sabit olarak 50 dakikadır. İlk görüşme 75 veya 100 dakika olarak planlanır; sizi tanımak ve süreci birlikte kurgulamak daha fazla zaman gerektirdiği için bu görüşme uzun tutulur. Çift, evlilik ve aile danışmanlığında ilk görüşme 100 dakikadır. İhtiyaç hâlinde daha uzun süreli seanslar da planlanabilir.",
+        text: "Standart seans süresi 50 dakikadır. İlk görüşmenin 75 veya 100 dakika olarak planlanması önerilir; sizi tanımak ve süreci birlikte kurgulamak daha fazla zaman gerektirdiği için bu görüşme uzun tutulur. Çift, evlilik ve aile danışmanlığında ilk görüşmenin 100 dakika olması tavsiye edilir. İhtiyaç hâlinde daha uzun süreli seanslar da planlanabilir.",
       },
       {
         title: "Kaç seans gerekir?",
@@ -181,21 +196,21 @@ export const tr = {
       },
       {
         title: "Görüşmelerin gizliliği nasıl sağlanır?",
-        text: "Paylaşımlarınızın gizliliğine en yüksek düzeyde önem verilir. Kimliğiniz ve anlattıklarınız hiçbir kurum veya kişiyle paylaşılmaz; görüşmelerde konuşulan her şey mesleki sır kapsamındadır. Çift ve aile görüşmelerinde ayrı yapılan konuşmaların gizliliği de korunur.",
+        text: "Paylaşımlarınızın gizliliğine en yüksek düzeyde önem verilir. Kimliğiniz ve paylaşımlarınız, mesleki gizlilik ilkeleri ve yasal düzenlemeler çerçevesinde korunur. Çift ve aile görüşmelerinde ayrı yapılan konuşmaların gizliliği de korunur.",
       },
       {
         title: "Online görüşme için randevu nasıl alınır?",
-        text: "Randevu sayfasından size uygun gün ve saati seçmeniz yeterlidir. Ardından Serdar Külçür sizi bizzat arayarak kısa bir ön görüşme yapar ve randevunuzu oluşturur. Seans ücretinin ödenmesiyle işlemler tamamlanır ve görüşmeniz belirlenen gün ve saatte gerçekleşir.",
+        text: "Randevu sayfasından size uygun gün ve saati seçmeniz yeterlidir. Ardından Serdar Bey sizi arayarak kısa bir ön görüşme yapar ve randevunuzu kesinleştirir. Seans ücretinin ödenmesiyle randevu işlemleri tamamlanır. Görüşmeniz belirlenen gün ve saatte gerçekleşir.",
       },
     ],
   },
 
   founder: {
-    eyebrow: "Kurucu",
+    eyebrow: "Beni tanıyın",
     heading: "Serdar Külçür",
     role: "Psikolog · Çift ve Evlilik Terapisti · Uzman Hipnoterapist",
-    lead: "Almanya'da yaşayan bir birey olarak, burada karşılaştığınız kültürel, ekonomik ve toplumsal sorunları çok iyi anlıyorum. Bu, sizi daha iyi anlamamı ve sizin için etkili çözümler üretmemi sağlıyor.",
-    link: "Serdar Külçür'ü ve yaklaşımını tanıyın",
+    lead: "Her insanın yaşam öyküsünün, deneyimlerinin ve karşılaştığı güçlüklerin kendine özgü olduğuna inanıyorum.",
+    link: "Mesleki yaklaşımımı keşfedin",
     photoAlt: "Serdar Külçür, HAYY Beratung kurucusu",
   },
 
@@ -231,13 +246,13 @@ export const tr = {
       },
     },
     firstSession: {
-      title: "İlk görüşme zorunlu değil, önerilir",
-      text: "Sürece doğrudan 50 dakikalık bir seansla başlamanız mümkündür. Bununla birlikte ilk görüşmeyi öneriyoruz: Kapsamlı bir ilk görüşmede çalışma hedeflerinin netleştirilmesi, sürecin daha verimli ve odaklı ilerlemesini sağlar. Görüşmenin sonunda somut bir çalışma planı ve gerekli seans sayısına ilişkin gerçekçi bir değerlendirme sunulur. Sürece devam etme yükümlülüğünüz bulunmamaktadır.",
+      title: "İlk görüşme için neden daha uzun süre öneriyoruz?",
+      text: "Sürece 50 dakikalık bir seansla başlamanız da mümkündür. Bununla birlikte ilk görüşmenin 75 veya 100 dakika olarak planlanmasını öneriyoruz: Kapsamlı bir ilk görüşmede çalışma hedeflerinin netleştirilmesi, sürecin daha verimli ve odaklı ilerlemesini sağlar. Görüşmenin sonunda somut bir çalışma planı ve gerekli seans sayısına ilişkin gerçekçi bir değerlendirme sunulur. Sürece devam etme yükümlülüğünüz bulunmamaktadır.",
     },
     notes: [
       {
         title: "Sağlık sigortası ücreti karşılıyor mu?",
-        text: "Hayır. Seans ücretleri ne yasal ne de özel sağlık sigortası (Krankenkasse) tarafından karşılanır; ücretler doğrudan danışan tarafından ödenir. Bu sayede uzun bekleme süreleri olmaksızın randevu alabilirsiniz.",
+        text: "Seans ücretleri doğrudan danışan tarafından ödenir. Yasal sağlık sigortaları (gesetzliche Krankenkassen) danışmanlık ücretlerini karşılamaz. Özel sağlık sigortalarında ise olası geri ödeme imkânı sigorta sözleşmesinin kapsamına bağlıdır.",
       },
       {
         title: "Ödeme nasıl yapılır?",
@@ -245,11 +260,11 @@ export const tr = {
       },
       {
         title: "İptal koşulları nelerdir?",
-        text: "Randevunuzu en geç 48 saat (2 gün) öncesine kadar yazılı olarak iptal etmeniz hâlinde herhangi bir ücret alınmaz. Bu süreden sonra yapılan iptallerde veya randevuya gelinmemesi durumunda, kaza ve hastalık gibi durumlar hariç olmak üzere seans ücretinin tamamı fatura edilir.",
+        text: "Randevularımız size özel olarak ayrılmaktadır. Randevunuzu en az 48 saat öncesinden yazılı olarak (WhatsApp veya e-posta yoluyla) iptal etmeniz hâlinde herhangi bir ücret alınmaz. Bu süreden sonra yapılan iptallerde veya randevuya gelinmemesi durumunda, hastalık, kaza vb. zorunlu hâller hariç olmak üzere seans ücretinin tamamı fatura edilir.",
       },
       {
         title: "Çift ve aile danışmanlığında ilk görüşme ne kadar sürer?",
-        text: "Çift, evlilik ve aile danışmanlığında ilk görüşme 100 dakika olarak planlanır. Bu süre, taraflarla hem birlikte hem de ayrı ayrı görüşmeye imkân tanır.",
+        text: "Çift, evlilik ve aile danışmanlığında ilk görüşmenin 100 dakika olarak planlanması tavsiye edilir. Bu süre, taraflarla hem birlikte hem de ayrı ayrı görüşmeye imkân tanır.",
       },
       {
         title: "Daha uzun seanslar mümkün mü?",
@@ -267,78 +282,87 @@ export const tr = {
       {
         id: 1,
         icon: "process",
-        question: "Danışmanlık süreci nasıl işler?",
+        question: "Danışmanlık süreci nasıl işliyor?",
         answer:
-          "Süreç dört adımdan oluşur: randevunun oluşturulması, ihtiyaçların netleştirildiği ilk görüşme, 50 dakikalık düzenli seanslar ve hedeflere ulaşıldığında sürecin ortak kararla sonlandırılması.",
+          "Danışmanlık süreci ilk görüşmede sizi tanımak, ihtiyaçlarınızı ve beklentilerinizi anlamakla başlar. Sonraki görüşmelerin içeriğini, sıklığını ve süresini ihtiyaçlarınız doğrultusunda birlikte belirleriz. Süreç boyunca gelişiminizi değerlendirir ve danışmanlığın devamına ilişkin kararları birlikte alırız.",
       },
       {
         id: 2,
         icon: "meeting",
-        question: "İlk görüşmede neler yapılır?",
+        question: "İlk görüşmede neler yapılıyor?",
         answer:
-          "İlk görüşmede tanışma gerçekleşir ve ihtiyaçlarınız ayrıntılı olarak değerlendirilir. Bu aşamada herhangi bir karar vermeniz beklenmez. Görüşmenin sonunda size somut bir çalışma planı sunulur.",
+          "İlk görüşmede sizi tanımaya, başvuru nedeninizi, yaşam koşullarınızı ve beklentilerinizi anlamaya çalışıyoruz. Kendinizi rahatça ifade edebilmeniz için size yeterli zaman ayırmayı önemsiyoruz. Görüşmenin sonunda danışmanlık sürecini nasıl sürdürebileceğimizi birlikte değerlendiriyoruz.",
       },
       {
         id: 3,
-        icon: "language",
-        question: "Görüşmeler hangi dilde yapılır?",
-        answer: "Danışmanlık dilimiz Türkçedir. Talep edilmesi hâlinde danışmanlık hizmeti İngilizce olarak da sunulmaktadır.",
+        icon: "duration",
+        question: "Bir seans ne kadar sürüyor?",
+        answer:
+          "Standart seans süresi 50 dakikadır. İlk görüşmelerde sizi ve ihtiyaçlarınızı daha iyi anlayabilmek için 75 veya 100 dakikalık seansları öneriyoruz. Çift ve aile danışmanlığında ise ilk görüşmenin 100 dakika olmasını tavsiye ediyoruz. Sonraki görüşmelerin süresini ihtiyaçlarınıza göre birlikte belirliyoruz.",
       },
       {
         id: 4,
-        icon: "duration",
-        question: "Bir seans ne kadar sürer?",
+        icon: "privacy",
+        question: "Görüşmelerde paylaşılan bilgiler gizli tutuluyor mu?",
         answer:
-          "Her seans sabit olarak 50 dakikadır. İlk görüşme, kapsamına göre 75 veya 100 dakika olarak planlanır.",
+          "Evet. Gizlilik, danışmanlık sürecimizin temel ilkelerinden biridir. Görüşmelerimizde paylaştığınız tüm bilgiler, mesleki etik ilkeler ve yasal düzenlemeler çerçevesinde gizli tutulur. Bilgileriniz üçüncü kişilerle paylaşılmaz.",
       },
       {
         id: 5,
-        icon: "privacy",
-        question: "Görüşmelerde paylaşılan bilgiler gizli tutulur mu?",
+        icon: "insurance",
+        question: "Sağlık sigortası seans ücretlerini karşılıyor mu?",
         answer:
-          "Evet. Kimliğiniz ve anlattıklarınız hiçbir kurum veya kişiyle paylaşılmaz; görüşmelerde konuşulan her şey mesleki sır kapsamındadır.",
+          "Seans ücretleri danışan tarafından ödenir. Yasal sağlık sigortaları (gesetzliche Krankenkassen) danışmanlık ücretlerini karşılamaz. Özel sağlık sigortalarında ise olası geri ödeme imkânı sigorta sözleşmesinin kapsamına bağlıdır.",
       },
       {
         id: 6,
-        icon: "insurance",
-        question: "Sağlık sigortası ücreti karşılar mı?",
-        answer:
-          "Hayır. Seans ücretleri ne yasal ne de özel sağlık sigortası tarafından karşılanır; ücretler danışan tarafından ödenir. Bu sayede uzun bekleme süreleri olmaksızın randevu alabilirsiniz.",
-      },
-      {
-        id: 7,
         icon: "single",
         question: "Eşim görüşmelere katılmak istemiyor; tek başıma başvurabilir miyim?",
         answer:
-          "Evet. Taraflardan yalnızca birinin sürece katılması da ilişkideki dinamikleri olumlu yönde etkileyebilir.",
+          "Evet. Danışmanlık sürecine başlamak için eşinizin de katılması şart değildir. İlişkinizde yaşadığınız sorunları farklı açılardan değerlendirmek, kendi duygu ve davranışlarınızı daha iyi anlamak ve eşinizle iletişiminizi geliştirmek için bireysel olarak da destek alabilirsiniz. İlişkide taraflardan birinin yaklaşımındaki değişim, ilişkinin bütününü olumlu yönde etkileyebilir. Eşiniz dilerse ilerleyen süreçte görüşmelere katılabilir.",
+      },
+      {
+        id: 7,
+        icon: "online",
+        question: "Online görüşmeler yüz yüze görüşmeler kadar etkili mi?",
+        answer:
+          "Evet, online görüşmeler pek çok konuda yüz yüze görüşmeler kadar etkili olabilir. Önemli olan, danışan ile psikolog arasında güvene dayalı bir ilişkinin kurulabilmesi ve görüşmelerin uygun koşullarda gerçekleştirilmesidir. Online görüşmeler sayesinde bulunduğunuz yerden bağımsız olarak danışmanlık alabilir ve sürecinizi sürdürebilirsiniz.",
       },
       {
         id: 8,
-        icon: "online",
-        question: "Online görüşmeler yüz yüze görüşmeler kadar etkili midir?",
+        icon: "booking",
+        question: "Online görüşme için nasıl randevu alabilirim?",
         answer:
-          "Pek çok konuda evet. Online görüşmelere dünyanın her yerinden katılabilir, ulaşım için zaman ayırmak zorunda kalmazsınız.",
+          "Randevu sayfasından size uygun gün ve saati seçmeniz yeterlidir. Ardından Serdar Bey sizi arayarak kısa bir ön görüşme yapar ve randevunuzu kesinleştirir. Seans ücretinin ödenmesiyle randevu işlemleri tamamlanır. Görüşmeniz belirlenen gün ve saatte gerçekleşir.",
       },
       {
         id: 9,
-        icon: "booking",
-        question: "Online görüşme için randevu nasıl alınır?",
+        icon: "growth",
+        question: "Danışmanlık almak için mutlaka bir sorun yaşamam gerekiyor mu?",
         answer:
-          "Randevu sayfasından size uygun gün ve saati seçmeniz yeterlidir. Ardından Serdar Külçür sizi bizzat arayarak kısa bir ön görüşme yapar ve randevunuzu oluşturur. Seans ücretinin ödenmesiyle işlemler tamamlanır ve görüşmeniz belirlenen gün ve saatte gerçekleşir.",
+          "Hayır. Psikolojik danışmanlık, yaşanan sorunların çözümünün yanı sıra kişinin kendisini daha iyi tanımasına, ilişkilerini güçlendirmesine ve kişisel gelişimine de katkı sağlar. Sorunlar ortaya çıkmadan veya büyümeden destek almak, daha sağlıklı ve dengeli bir yaşam sürdürmenize yardımcı olabilir.",
       },
     ],
   },
 
   cta: {
-    title: "Randevunuzu planlayın",
-    text: "Size uygun gün ve saati çevrim içi randevu sistemimiz üzerinden seçebilir ya da bizimle doğrudan iletişime geçebilirsiniz. Ele alınacak konular ve çalışma planı, ilk görüşmede sizinle birlikte belirlenir.",
+    title: "İlk adımı birlikte atalım",
+    text: "Size uygun gün ve saati randevu sistemimiz üzerinden seçebilir veya WhatsApp aracılığıyla bizimle iletişime geçebilirsiniz. İlk görüşmemizde sizi dinliyor, ihtiyaçlarınızı değerlendiriyor ve danışmanlık sürecini birlikte planlıyoruz.",
   },
 
   footer: {
-    emergencyBefore: "Acil bir durumda randevu beklemeyin.",
-    emergencyMiddle: "Hayati tehlike söz konusuysa",
-    emergencyAfter:
-      " numaralı acil çağrı hattını arayın. Görüşme desteğine ihtiyaç duymanız hâlinde Telefonseelsorge haftanın 7 günü, 24 saat ücretsiz hizmet vermektedir:",
+    emergency: {
+      title: "Acil durumlarda",
+      intro: "Acil bir durumda randevu beklemeyin. Almanya'da aşağıdaki destek hatlarına başvurabilirsiniz:",
+      or: "veya",
+      // Reihenfolge wie EMERGENCY_NUMBERS in lib/content.ts
+      lines: [
+        "Hayati tehlike ve acil sağlık durumları",
+        "Hayati tehlike içermeyen ancak bekleyemeyecek sağlık sorunları",
+        "TelefonSeelsorge: Almanca, ücretsiz ve anonim görüşme desteği, 7/24",
+        "MuTeS: Türkçe görüşme ve kriz desteği",
+      ],
+    },
     services: "Danışmanlık Alanları",
     addresses: "Adresler",
     contact: "İletişim",
@@ -357,14 +381,16 @@ export const tr = {
   },
 
   about: {
-    messageHeading: "Kurucudan mesaj",
+    messageHeading: "Mesleki Yaklaşımım",
     message: [
-      "Hayatın iniş çıkışları arasında zaman zaman durup destek aramamız gerekebilir. İşte tam da bu noktada, doğru rehberlikle hayatınızdaki düğümleri çözmek mümkündür.",
-      "Günlük yaşamda karşılaştığımız sorunların bazılarını kendi başımıza çözebilirken, bazıları yaşam kalitemizi düşürerek bizi zorlar. Bu zorlu anlarda çevremizden veya uzmanlardan destek almak önemlidir. Bir sorunun kaynağını doğru anlamak, çözüm yolculuğunun ilk ve en kritik adımıdır.",
-      "Almanya'da yaşayan bir birey olarak, burada karşılaştığınız kültürel, ekonomik ve toplumsal sorunları çok iyi anlıyorum. Bu, sizi daha iyi anlamamı ve sizin için etkili çözümler üretmemi sağlıyor.",
-      "Danışmanlık sürecinde, her bireyin ihtiyaçlarını dikkatle değerlendirerek tamamen kişiselleştirilmiş bir yaklaşım sunuyorum. Amacım; kendinizi ve çevrenizi daha iyi tanımanıza, hayatınızdaki engelleri aşmanıza ve daha huzurlu bir yaşam sürdürmenize rehberlik etmektir.",
-      "Seanslarımızda güvenli, rahat ve gizliliğin sağlandığı bir ortam sunarak hayatınızdaki olumlu değişikliklerin başlangıcına katkıda bulunmayı hedefliyorum. Eğer hayatınızda bir değişim başlatmak istiyorsanız ilk adımı şimdi atabilirsiniz. Bana ulaşarak bu yolculuğa birlikte başlayalım.",
-      "Privat Praxis olmamızın avantajıyla beklemek zorunda kalmadan hemen bugün randevu alabilirsiniz.",
+      "Hayat her zaman istediğimiz gibi ilerlemiyor. Bazen duygu ve düşüncelerimizi ifade etmekte, bazen de ne yapacağımıza karar vermekte zorlanıyoruz. Çabalıyoruz, farklı yollar deniyoruz ama bir türlü bazı şeyleri değiştiremiyoruz. Aynı sorunlarla tekrar tekrar karşılaşmak bizi yoruyor, zamanla umudumuz ve gücümüz azalıyor. Öyle zamanlar oluyor ki her şey daha ağır gelmeye başlıyor.",
+      "Her insanın kendine özgü bir hikâyesi olduğuna inanıyorum. Geçmişimiz, yetiştiğimiz kültür, değerlerimiz ve kurduğumuz ilişkiler, kim olduğumuzu ve ne yaşadığımızı şekillendiriyor. Bu nedenle benim için insanı anlamak, yalnızca anlattıklarını dinlemek değil, yaşadıklarına onun gözünden de bakabilmektir.",
+      "Hayatta bazen en yakınlarımıza bile anlatamadığımız şeyler vardır. Yanlış anlaşılmaktan, yargılanmaktan ya da sevdiklerimizi incitmekten çekiniriz. Görüşmelerimizde tüm bunları rahatlıkla paylaşabilirsiniz. Günlük yaşamınızın ve sosyal çevrenizin dışında biri olarak sizi olduğunuz gibi kabul etmeye ve anlamaya önem veriyorum. Benimle paylaştıklarınız mesleki gizlilik ilkesi çerçevesinde korunur.",
+      "Danışmanlık sürecinde benim için önemli olan, sizi kendi yaşam koşullarınız, değerleriniz, duygularınız ve ihtiyaçlarınız çerçevesinde anlayabilmektir. Bir psikolog olarak mesleki bilgi ve tecrübemle bu süreçte size eşlik ediyorum.",
+      "Amacım, kendinize ve yaşadıklarınıza ayna tutmak; kendinizi ve çevrenizdeki insanları daha iyi anlamanıza, ilişkilerinizi güçlendirmenize ve kendi çözüm yollarınızı keşfetmenize katkı sağlamaktır.",
+      "Hayatta değiştirebileceğimiz şeyler olduğu gibi kabullenmemiz gereken gerçekler de vardır. Bazen yaşadıklarımıza farklı bir gözle bakabilmek, hayatımıza yeni bir anlam kazandırmanın ve daha huzurlu bir şekilde yolumuza devam etmenin başlangıcı olabilir.",
+      "Danışmanlık, sorunların çözümüne olduğu kadar kişisel gelişime ve olası güçlüklerin önlenmesine de katkı sağlar. Zamanında destek almak, birçok sorunun büyümeden çözülmesini kolaylaştırır.",
+      "Bu yolculukta size eşlik etmekten memnuniyet duyarım.",
       "Şifaya vesile olmak dileğiyle…",
     ],
     signature: "Serdar Külçür",
@@ -376,18 +402,8 @@ export const tr = {
       "Uzman Hipnoterapist",
     ],
     founderBio:
-      "International Vision Üniversitesinde Psikoloji lisans eğitimi almıştır. 2001 yılında İstanbul Üniversitesi Siyasal Bilgiler Fakültesi'nde lisans eğitimini, İspanya'da Universitat Autonoma de Barcelona'da yüksek lisans (MBA) eğitimini tamamlamıştır. Uzun yıllar çok kültürlü şirketlerde yöneticilik yapmış, çok seyahat etmiş ve farklı ülkelerde yaşamıştır. Profesyonel meslek yaşamı boyunca sayısız eğitime, seminere ve konferansa katılmıştır. 2013 yılından beri Frankfurt'ta yaşamaktadır.",
+      "International Vision Üniversitesi'nde Psikoloji lisans eğitimini tamamlamış olup Klinik Psikoloji alanında yüksek lisans eğitimine devam etmektedir. 2001 yılında İstanbul Üniversitesi Siyasal Bilgiler Fakültesi'nde lisans eğitimini, İspanya'da Universitat Autònoma de Barcelona'da ise yüksek lisans (MBA) eğitimini tamamlamıştır. Uzun yıllar çok kültürlü şirketlerde yöneticilik yapmış ve farklı ülkelerde yaşamıştır. Meslek hayatı boyunca çeşitli mesleki eğitimlere, seminerlere ve konferanslara katılmıştır. 2013 yılından beri Frankfurt'ta yaşamaktadır.",
 
-    // Melek Atmaca Çakmak wird als Kooperationspartnerin geführt und
-    // erscheint ausschließlich hier, nicht auf der Startseite.
-    partnerHeading: "İş birliği",
-    partnerIntro:
-      "Çocuk, genç ve aile alanındaki görüşmelerde pedagojik uzmanlık gerektiren durumlarda iş birliği yürüttüğümüz uzmanlar:",
-    partnerPerson: {
-      name: "Uzm. Pedagog Melek Atmaca Çakmak",
-      role: "Pedagog · Çocuk, Genç ve Aile Danışmanı",
-      photoAlt: "Melek Atmaca Çakmak, uzman pedagog",
-    },
     partnersHeading: "Üyelik ve kurumsal iş birlikleri",
     partners: [
       {
@@ -398,27 +414,30 @@ export const tr = {
       {
         name: "Moodist",
         full: "Özel Moodist Psikiyatri ve Nöroloji Hastanesi, İstanbul",
-        text: "Türkiye'nin önde gelen psikiyatri hastanelerinden Moodist ile yürüttüğümüz iş birliği sayesinde, psikiyatrik değerlendirme gerektiren durumlarda danışanlarımızı doğru şekilde yönlendirebiliyoruz. Serdar Külçür aynı zamanda Moodist Psikiyatri Hastanesi ve Akademisi'nin Almanya temsilcisidir.",
+        text: "Psikiyatri ve ruh sağlığı alanında uzman kadrosuyla hizmet veren Moodist ile yürüttüğümüz iş birliği sayesinde, özellikle yatılı bağımlılık tedavisine ihtiyaç duyan, mevcut psikiyatrik tanıları hakkında ikinci bir uzman görüşü almak isteyen veya kapsamlı bir psikiyatrik değerlendirmeye ihtiyaç duyan danışanlarımızın uzman desteğine ve uygun tedavi hizmetlerine erişimlerini kolaylaştırıyoruz. Psikolog Serdar Külçür, aynı zamanda Moodist Psikiyatri ve Nöroloji Hastanesi ile Moodist Akademi'nin Almanya temsilcisidir.",
       },
     ],
   },
 
   legalNote:
-    "HAYY Beratung psikolojik danışmanlık ve koçluk hizmeti sunar. Bu hizmet, Alman mevzuatı uyarınca psikoterapi (Psychotherapie) niteliğinde değildir ve hastalıkların teşhis veya tedavisini kapsamaz. Psikoterapi ihtiyacı olduğunu değerlendirdiğimiz durumlarda sizi uygun uzmana yönlendiririz.",
+    "HAYY Beratung, bilimsel psikoloji temeline dayanan profesyonel danışmanlık ve koçluk hizmetleri sunar. Danışmanlık sürecinde bireyin yaşadığı güçlükler ve ihtiyaçları mesleki açıdan değerlendirilir. Hizmetlerimiz tıbbi veya psikoterapötik tedavinin yerini tutmaz. İhtiyaç duyulduğunda ilgili uzmanlara yönlendirme yapılır.",
 
   seminars: {
-    eyebrow: "Seminer ve Eğitim",
-    heading: "Kurumunuz için seminer talebi",
-    text: "Okullar, dernekler, camiler ve şirketler için ebeveynlik, iletişim, stres yönetimi ve kültürler arası uyum başlıklarında Türkçe seminer ve atölye programları düzenliyoruz. İçerik ve süre, kurumunuzun ihtiyacına göre birlikte belirlenir.",
-    cta: "Seminer talebi için iletişime geçin",
+    eyebrow: "Kurumlar için",
+    heading: "Seminer ve Eğitimler",
+    text: "Okullar, dernekler, camiler, şirketler ve diğer kurumlar için psikoloji, iletişim, kişisel ve mesleki gelişim alanlarında seminer, eğitim ve atölye programları düzenliyoruz. Programların içeriğini ve süresini kurumunuzun ihtiyaçlarına ve hedef kitlenize göre birlikte belirliyoruz.",
+    cta: "Seminer ve eğitim talepleriniz için iletişime geçin",
     topicsHeading: "Sık talep edilen başlıklar",
     topics: [
-      "Ebeveyn tutumları ve sınır koyma",
-      "Ergenlik döneminde iletişim",
-      "İki kültür arasında kimlik gelişimi",
-      "İş yerinde stres ve tükenmişlik",
-      "Evlilikte iletişim becerileri",
-      "Kayıp ve yas süreçlerinde destek",
+      "Ebeveynlik ve çocuklarla iletişim",
+      "Gençleri anlamak",
+      "Kişilik ve kişisel gelişim",
+      "Evlilik ve aile içi iletişim",
+      "Ekran, telefon ve oyun bağımlılığı",
+      "Stres yönetimi ve tükenmişlik",
+      "Kayıp ve yas süreçleri",
+      "Çalışanların mesleki gelişimi",
+      "Liderlik ve yöneticilik becerileri",
     ],
   },
 
@@ -428,7 +447,7 @@ export const tr = {
       metaDescription:
         "Çift ve aile danışmanlığı, çocuk ve genç danışmanlığı, business coaching, kayıp ve yas, bireysel danışmanlık, hipnoz. Dreieich ve Mannheim'da Türkçe.",
       title: "Danışmanlık alanlarımız",
-      forWhom: "Bu destek şu durumlarda uygun olabilir",
+      forWhom: "Kimler için uygundur?",
     },
     process: {
       metaTitle: "Danışmanlık Süreci | HAYY Beratung",
@@ -612,6 +631,8 @@ export const tr = {
       intro: "Sorularınız için aşağıdaki formu doldurabilirsiniz.",
       message: "Mesajınız",
       messagePlaceholder: "Mesajınızı buraya yazabilirsiniz.",
+      messageHint:
+        "Gizliliğinizin korunması açısından, sağlık durumunuza ve özel yaşamınıza ilişkin hassas bilgileri danışmanlık görüşmelerimize saklamanızı rica ederiz.",
       submit: "Mesajı gönder",
       successTitle: "Mesajınız bize ulaştı",
       successText: "Mesajınız en kısa sürede yanıtlanacaktır.",

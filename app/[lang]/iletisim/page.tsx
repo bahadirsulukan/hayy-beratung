@@ -75,6 +75,7 @@ export default async function ContactPage({ params }: Props) {
                   intro: d.forms.contact.intro,
                   messageLabel: d.forms.contact.message,
                   messagePlaceholder: d.forms.contact.messagePlaceholder,
+                  messageHint: d.forms.contact.messageHint,
                   submit: d.forms.contact.submit,
                   successTitle: d.forms.contact.successTitle,
                   successText: d.forms.contact.successText,

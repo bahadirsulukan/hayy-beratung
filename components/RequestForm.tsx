@@ -13,6 +13,8 @@ export type RequestLabels = {
   intro?: string;
   messageLabel: string;
   messagePlaceholder?: string;
+  /** Kleiner Hinweis direkt unter dem Nachrichtenfeld. */
+  messageHint?: string;
   submit: string;
   successTitle: string;
   successText: string;
@@ -181,6 +183,9 @@ export default function RequestForm({
             <p id="message-error" className="mt-1.5 text-[13.5px] text-error">
               {errors.message[0]}
             </p>
+          )}
+          {labels.messageHint && (
+            <p className="mt-2 text-[12.5px] leading-relaxed text-muted">{labels.messageHint}</p>
           )}
         </div>
 

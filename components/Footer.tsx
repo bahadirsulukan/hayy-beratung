@@ -11,6 +11,7 @@ import {
 } from "@phosphor-icons/react/dist/ssr";
 import {
   BRAND,
+  EMERGENCY_NUMBERS,
   LOCATIONS,
   OPENING_TIME,
   ROUTES,
@@ -44,19 +45,26 @@ export default function Footer({ lang }: { lang: Locale }) {
     <footer className="mt-auto border-t border-ink/10 bg-white">
       {/* Notfall-Hinweis. Bewusst zuoberst und nicht versteckt. */}
       <div className="border-b border-ink/8 bg-sky-mist/50">
-        <p className="mx-auto max-w-7xl px-5 py-4 text-center text-[14px] leading-relaxed text-ink/75 lg:px-8">
-          {f.emergencyBefore} {f.emergencyMiddle}{" "}
-          <a href="tel:112" className="font-semibold text-hayy-blue underline underline-offset-2">
-            112
-          </a>
-          {f.emergencyAfter}{" "}
-          <a
-            href="tel:08001110111"
-            className="font-semibold text-hayy-blue underline underline-offset-2"
-          >
-            0800 111 0 111
-          </a>
-        </p>
+        <div className="mx-auto max-w-7xl px-5 py-7 lg:px-8">
+          <p className="text-[14px] leading-relaxed text-ink/80">
+            <strong className="font-semibold text-ink">{f.emergency.title}.</strong> {f.emergency.intro}
+          </p>
+          <ul className="mt-4 grid gap-x-8 gap-y-3 text-[14px] leading-relaxed text-ink/75 sm:grid-cols-2 lg:grid-cols-4">
+            {EMERGENCY_NUMBERS.map((numbers, i) => (
+              <li key={numbers[0].href}>
+                {numbers.map((n, j) => (
+                  <span key={n.href}>
+                    {j > 0 && ` ${f.emergency.or} `}
+                    <a href={n.href} className="font-semibold whitespace-nowrap text-hayy-blue underline underline-offset-2">
+                      {n.label}
+                    </a>
+                  </span>
+                ))}
+                <span className="block">{f.emergency.lines[i]}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
       </div>
 
       {/* Zwei Etagen. Oben: Marke und die direkten Wege (Telefon, E-Mail,

@@ -39,6 +39,12 @@ export default async function ProcessPage({ params }: Props) {
                 </span>
                 <h2 className="display text-2xl text-ink lg:text-[28px]">{d.process.steps[i].title}</h2>
                 <p className="mt-3 max-w-[52ch] text-[16px] leading-relaxed text-muted">{d.process.steps[i].text}</p>
+                {/* Zusatz nur auf der Unterseite; die Startseite zeigt die Kurzfassung. */}
+                {d.process.steps[i].note && (
+                  <p className="mt-3 max-w-[52ch] text-[16px] leading-relaxed text-muted">
+                    {d.process.steps[i].note}
+                  </p>
+                )}
               </Reveal>
             ))}
           </ol>

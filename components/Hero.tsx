@@ -24,15 +24,25 @@ export default function Hero({ lang }: { lang: Locale }) {
       <div className="mx-auto max-w-7xl px-5 lg:px-8">
         <div className="relative z-10 py-14 lg:w-[53%] lg:py-28 xl:py-32">
           <h1 className="display hero-in text-5xl text-ink md:text-6xl lg:text-[52px] xl:text-[68px]">
-            {h.before} <span className="text-hayy-blue">{h.highlight}</span> {h.after}
+            {h.title}
           </h1>
 
           <p
-            className="hero-in mt-7 max-w-[46ch] text-[17px] leading-relaxed text-muted lg:text-lg"
+            className="hero-in mt-6 text-[19px] font-semibold text-hayy-blue lg:text-xl"
+            style={{ animationDelay: "80ms" }}
+          >
+            {h.name}
+          </p>
+
+          {/* Zwei kurze Zeilen statt eines Absatzes: Praxis und Online getrennt. */}
+          <div
+            className="hero-in mt-4 flex max-w-[46ch] flex-col gap-1.5 text-[17px] leading-relaxed text-muted lg:text-lg"
             style={{ animationDelay: "120ms" }}
           >
-            {h.sub}
-          </p>
+            {h.lines.map((line) => (
+              <p key={line}>{line}</p>
+            ))}
+          </div>
 
           <div
             className="hero-in mt-10 flex flex-col gap-3 sm:flex-row sm:items-center"

@@ -4,7 +4,8 @@
 export const BRAND = {
   name: "HAYY Beratung",
   legalName: "HAYY Psikolojik Danışmanlık",
-  phone: "0177 3675625",
+  // Internationales Format, damit es auch aus dem Ausland verständlich ist.
+  phone: "+49 177 3675625",
   phoneHref: "tel:+491773675625",
   whatsapp: "https://wa.me/491773675625",
   email: "info@hayyberatung.de",
@@ -118,21 +119,11 @@ export const SERVICES: Service[] = [
 
 export const SERVICE_IDS = SERVICES.map((s) => s.id) as [ServiceId, ...ServiceId[]];
 
-/**
- * Serdar Külçür führt die Beratung und trägt die Website.
- * Melek Atmaca Çakmak ist Kooperationspartnerin und erscheint deshalb
- * ausschließlich auf "Hakkımızda", nicht auf der Startseite.
- */
+/** Serdar Külçür führt die Beratung und trägt die Website. */
 export const FOUNDER = {
   name: "Serdar Külçür",
   photo: "/images/team/serdar-kulcur-portrait.jpg",
   photoPosition: "50% 22%",
-};
-
-export const PARTNER = {
-  name: "Melek Atmaca Çakmak",
-  photo: "/images/team/melek-atmaca-cakmak-portrait.jpg",
-  photoPosition: "50% 28%",
 };
 
 export type PlanId = "standart" | "ilk75" | "ilk100";
@@ -154,5 +145,19 @@ export const PRICING: {
 ];
 
 export const PROCESS_STEPS = ["01", "02", "03", "04"];
+
+/**
+ * Notrufnummern für den Hinweis ganz oben im Footer. Die Beschreibungen
+ * stehen im Wörterbuch unter footer.emergency.lines, in derselben Reihenfolge.
+ */
+export const EMERGENCY_NUMBERS: { label: string; href: string }[][] = [
+  [{ label: "112", href: "tel:112" }],
+  [{ label: "116 117", href: "tel:116117" }],
+  [
+    { label: "0800 111 0 111", href: "tel:08001110111" },
+    { label: "116 123", href: "tel:116123" },
+  ],
+  [{ label: "030 44 35 09 821", href: "tel:+4930443509821" }],
+];
 
 export const OPENING_TIME = "10:00 - 19:00";

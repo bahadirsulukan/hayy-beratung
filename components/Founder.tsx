@@ -6,8 +6,8 @@ import Reveal from "./Reveal";
 import SectionLink from "./SectionLink";
 
 /**
- * Startseite: nur der Gründer. Melek Atmaca Çakmak ist
- * Kooperationspartnerin und steht ausschließlich auf "Hakkımızda".
+ * Startseite: Vorstellung des Gründers. Der Link führt direkt zu
+ * "Mesleki Yaklaşımım" auf der Seite Hakkımızda.
  *
  * Das Porträt ist absichtlich groß und bekommt die linke, breitere
  * Spalte, damit Serdar Külçür auf der Startseite tatsächlich sichtbar ist.
@@ -41,7 +41,7 @@ export default function Founder({ lang }: { lang: Locale }) {
           </blockquote>
 
           <div className="mt-9">
-            <SectionLink href={localizedHref(lang, ROUTES.about)}>{d.link}</SectionLink>
+            <SectionLink href={`${localizedHref(lang, ROUTES.about)}#yaklasim`}>{d.link}</SectionLink>
           </div>
         </Reveal>
       </div>

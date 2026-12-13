@@ -36,10 +36,12 @@ export const de: Dict = {
   },
 
   hero: {
-    before: "Ihre Gefühle",
-    highlight: "ohne Übersetzung",
-    after: "teilen",
-    sub: "Mit Serdar Külçür persönlich in Dreieich und Mannheim oder online von überall auf der Welt.",
+    title: "Psychologische Beratung auf Türkisch",
+    name: "Psychologischer Berater Serdar Külçür",
+    lines: [
+      "Persönliche Beratung in unseren Praxen in Dreieich und Mannheim.",
+      "Online-Gespräche von überall auf der Welt.",
+    ],
     secondary: "Beratungsbereiche",
     alt: "Beratungsraum von HAYY Beratung: zwei Sessel im weichen Tageslicht",
   },
@@ -58,98 +60,111 @@ export const de: Dict = {
     items: {
       "cift-aile": {
         title: "Paar-, Ehe- und Familienberatung",
-        text: "Professionelle Unterstützung für Paare und Familien in Zeiten, in denen die Kommunikation schwierig geworden und Vertrauen verletzt ist. Ziel ist nicht, festzustellen, wer recht hat, sondern das gegenseitige Verständnis wiederherzustellen.",
+        text: "Professionelle Unterstützung bei Kommunikationsproblemen, Vertrauensverlust, emotionaler Distanz, wiederkehrenden Konflikten und Unstimmigkeiten in der Familie.",
         detail:
-          "Die meisten Paare kommen zu uns, weil sie weniger vom Inhalt ihrer Streits erschöpft sind als von der Art, wie sie streiten. Dasselbe Thema kehrt in immer neuen Worten zurück, und beide fühlen sich unverstanden. In den Gesprächen wird dieser Kreislauf sichtbar gemacht und herausgearbeitet, an welcher Stelle die Entfremdung in der Beziehung begonnen hat. Bei Bedarf finden auch Einzelgespräche mit beiden Seiten statt. Unterschiedliche Erwartungen von Partnern, die in Deutschland und in der Türkei aufgewachsen sind, werden ebenfalls als Teil des Prozesses betrachtet.",
+          "Professionelle Unterstützung bei Kommunikationsproblemen, Vertrauensverlust, emotionaler Distanz, wiederkehrenden Konflikten und Unstimmigkeiten in der Familie. Ziel ist nicht, festzustellen, wer recht hat, sondern die Dynamik der Beziehung zu verstehen, das gegenseitige Verständnis zu stärken und für die bestehenden Probleme gesunde, konstruktive und dauerhafte Lösungen zu entwickeln.",
         forWhom: [
-          "Sie häufig ähnliche Auseinandersetzungen erleben",
-          "das Vertrauen in Ihrer Beziehung verletzt wurde",
-          "es Ihnen schwerfällt, über die Zukunft Ihrer Beziehung zu entscheiden",
-          "Sie bei der Erziehung keine gemeinsame Haltung finden",
-          "die Einmischung älterer Familienmitglieder Sie belastet",
+          "Paare, denen es schwerfällt, miteinander zu sprechen und einander zu verstehen",
+          "Menschen, die immer wieder über ähnliche Themen streiten",
+          "Menschen, die in ihrer Beziehung Vertrauensverlust oder emotionale Distanz erleben",
+          "Menschen, die bei der Frage nach Trennung oder Scheidung unentschlossen sind",
+          "Menschen mit Schwierigkeiten in den Beziehungen innerhalb der Familie",
+          "Paare, die ihre Beziehung gesünder und erfüllter gestalten möchten",
         ],
       },
       "cocuk-genc": {
         title: "Kinder- und Jugendberatung",
-        text: "Begleitung für Kinder, Jugendliche und Eltern bei Schwierigkeiten in der Schule, mit Gleichaltrigen und beim Aufwachsen zwischen zwei Kulturen.",
+        text: "Unterstützung für Kinder, Jugendliche und Eltern bei Kommunikationsproblemen in der Eltern-Kind-Beziehung, geringem Selbstwertgefühl, sozialen Ängsten, Beziehungen zu Gleichaltrigen, Schule, unkontrollierter Bildschirmnutzung und Schwierigkeiten in der Pubertät.",
         detail:
-          "Kinder, die in Deutschland aufwachsen, leben zu Hause und in der Schule zwischen zwei kulturellen Rahmen. Das kann eine Bereicherung sein, mitunter aber auch zu einer ernsthaften Belastung werden. Mit Kindern und Jugendlichen wird altersgerecht gearbeitet: mit Jüngeren über Spiel und Malen, mit Jugendlichen im direkten Gespräch. Die Eltern werden einbezogen, und auch mit ihnen finden in regelmäßigen Abständen Gespräche statt.",
+          "Psychologische Unterstützung und Begleitung für Kinder, Jugendliche und Eltern bei Kommunikationsproblemen in der Eltern-Kind-Beziehung, geringem Selbstwertgefühl, sozialen Ängsten (soziale Phobie), Beziehungen zu Gleichaltrigen, Schulalltag, unkontrollierter Bildschirmnutzung sowie emotionalen und verhaltensbezogenen Schwierigkeiten, die für die Pubertät typisch sind.",
         forWhom: [
-          "die Schulleistungen Ihres Kindes deutlich nachgelassen haben",
-          "Ihr Kind sich zurückzieht oder Wutausbrüche hat",
-          "Sie Mobbing vermuten",
-          "die Kommunikation in der Pubertät stark nachgelassen hat",
-          "es in der Familie eine Trennung, einen Umzug oder einen Verlust gab",
+          "Eltern, denen die Kommunikation mit ihren Kindern schwerfällt",
+          "Eltern, die ihre Kinder besser verstehen und die Beziehung zu ihnen stärken möchten",
+          "Jugendliche mit emotionalen und verhaltensbezogenen Schwierigkeiten in der Pubertät",
+          "Jugendliche mit geringem Selbstwertgefühl und Schwierigkeiten, sich auszudrücken",
+          "Kinder und Jugendliche, denen es schwerfällt, Handy, soziale Medien und digitale Spiele zu kontrollieren",
+          "Eltern, denen es schwerfällt, bei der Bildschirmnutzung ihrer Kinder Grenzen zu setzen",
         ],
       },
       business: {
         title: "Business Coaching",
-        text: "Strukturierte Begleitung bei Karriereentscheidungen, Überlastung im Job und Kommunikationsproblemen am Arbeitsplatz.",
+        text: "Professionelle Unterstützung bei Karriereentscheidungen, beruflichem Stress, Erschöpfung, Kommunikationsproblemen am Arbeitsplatz und Führungsaufgaben.",
         detail:
-          "Serdar Külçür war viele Jahre Führungskraft in internationalen Unternehmen. Dank dieser Erfahrung werden die Dynamiken der Geschäftswelt im Coaching richtig eingeordnet. Gearbeitet wird strukturiert an beruflichen Übergängen, Teamführung, dem Ankommen in der deutschen Arbeitskultur und frühen Warnsignalen von Überlastung.",
+          "Professionelle Unterstützung bei Karriereentscheidungen, beruflichem Stress, Erschöpfung, Kommunikationsproblemen am Arbeitsplatz und Führungsaufgaben. Außerdem bieten wir Unternehmen maßgeschneiderte Schulungen, Workshops und Einzelcoachings an, um die persönliche und berufliche Entwicklung von Führungskräften und Mitarbeitenden zu fördern. Ziel ist es, das persönliche Potenzial zu entfalten, Führungs- und Kommunikationsfähigkeiten zu stärken und zu einem gesunden und produktiven Arbeitsumfeld beizutragen.",
         forWhom: [
-          "Sie über einen Jobwechsel nachdenken, sich aber nicht entscheiden können",
-          "das Berufsleben für Sie zu einer immer größeren Last geworden ist",
-          "Sie im Team anhaltende Konflikte erleben",
-          "es Ihnen schwerfällt, sich an die deutsche Arbeitskultur anzupassen",
-          "Sie die Idee der Selbstständigkeit klären möchten",
+          "Menschen, die ihrer Karriere eine neue Richtung geben möchten",
+          "Menschen, die im Beruf Stress, Motivationsverlust und Erschöpfung erleben",
+          "Menschen, die ihre Führungskompetenzen weiterentwickeln möchten",
+          "Menschen mit Schwierigkeiten in der Kommunikation und Teamführung am Arbeitsplatz",
+          "Unternehmerinnen und Unternehmer, die die Entwicklung ihrer Mitarbeitenden fördern möchten",
+          "Unternehmen, die interne Kommunikation, Zusammenhalt im Team und Produktivität verbessern möchten",
         ],
       },
       yas: {
         title: "Trauer- und Verlustbegleitung",
-        text: "Professionelle Begleitung nach dem Verlust eines nahestehenden Menschen, einer Beziehung oder der Heimat. Jeder Trauerprozess hat seinen eigenen Verlauf, und dieser Verlauf wird respektiert.",
+        text: "Professionelle Begleitung in Verlust- und Trauerprozessen nach dem Tod eines geliebten Menschen, nach Trennung, Scheidung, Migration, schweren Erkrankungen und großen Veränderungen im Leben.",
         detail:
-          "Trauer entsteht nicht nur durch den Tod. Auch das Ende einer Beziehung, der Verlust der Gesundheit oder eine zurückgelassene Heimat sind Trauerprozesse. Verluste in der Fremde bringen eigene Schwierigkeiten mit sich: nicht rechtzeitig zur Beerdigung zu kommen, fern von vertrauten Ritualen zu sein, niemanden in der Nähe zu haben, mit dem man den Schmerz teilen kann. In diesen Gesprächen bestimmen Sie das Tempo. Es geht nicht ums Vergessen, sondern darum, mit dem Verlust leben zu lernen.",
+          "Professionelle Begleitung in Verlust- und Trauerprozessen nach dem Tod eines geliebten Menschen, nach Trennung, Scheidung, Migration, schweren Erkrankungen und großen Veränderungen im Leben. Ziel ist es, den individuellen Trauerprozess jedes Menschen zu respektieren und dabei zu unterstützen, dem Verlust einen Sinn zu geben, Gefühle gesund auszudrücken und sich an veränderte Lebensumstände anzupassen.",
         forWhom: [
-          "Sie einen nahestehenden Menschen verloren haben",
-          "Sie an der Beerdigung eines nahestehenden Menschen nicht teilnehmen konnten",
-          "ein Gefühl der Leere schon lange anhält",
-          "es Ihnen schwerfällt, sich nach einer Scheidung oder Trennung wieder zu fangen",
-          "Sie um das trauern, was Sie mit der Migration zurückgelassen haben",
+          "Menschen, die einen geliebten Menschen verloren haben",
+          "Menschen, die nach einer Trennung oder Scheidung emotional belastet sind",
+          "Menschen, denen es schwerfällt, mit ihrem Verlust umzugehen",
+          "Menschen, die mit Migration, Leben in der Fremde und Fragen der Zugehörigkeit ringen",
+          "Menschen, die die Folgen früherer Verluste noch heute spüren",
+          "Menschen, denen es schwerfällt, sich an große Veränderungen im Leben anzupassen",
+          "Menschen mit einer lebensbedrohlichen oder schweren Diagnose, die während Diagnose und Behandlung psychologische Begleitung suchen",
+          "Menschen, die wegen der schweren Erkrankung eines Angehörigen Sorgen, Ungewissheit und Verlustangst erleben",
         ],
       },
       bireysel: {
         title: "Einzelberatung und Coaching",
-        text: "Einzelgespräche zu innerer Unruhe, Stress, Selbstvertrauen und wichtigen Lebensentscheidungen. Die Gespräche geben Ihnen Zeit, sich selbst besser kennenzulernen.",
+        text: "Professionelle Unterstützung bei Ängsten, Stress, geringem Selbstwertgefühl, aufdringlichen Gedanken, Vesvese, emotionalen Schwierigkeiten, zwischenmenschlichen Beziehungen und wichtigen Lebensentscheidungen.",
         detail:
-          "Manchmal lässt sich eine Schwierigkeit nicht klar benennen; man spürt nur, dass etwas nicht stimmt. Einzelgespräche geben Ihnen Zeit, solche Situationen in einem strukturierten Rahmen zu betrachten. Innere Unruhe, der Umgang mit Stress, Selbstvertrauen, Grenzen setzen und wichtige Lebensentscheidungen gehören zu den häufigsten Themen.",
+          "Professionelle Unterstützung bei Ängsten, Stress, geringem Selbstwertgefühl, aufdringlichen Gedanken, Vesvese (quälenden Zweifeln), emotionalen Schwierigkeiten, zwischenmenschlichen Beziehungen und wichtigen Lebensentscheidungen. Ziel ist es, Sie dabei zu unterstützen, sich selbst und die Menschen um Sie herum besser zu verstehen, das Leben aus neuen Blickwinkeln zu betrachten, in Ihren Beziehungen gesünder und konstruktiver zu kommunizieren und wirksam mit Schwierigkeiten umzugehen.",
         forWhom: [
-          "Sie ständig innere Unruhe und Anspannung spüren",
-          "es Ihnen schwerfällt, Grenzen zu setzen",
-          "eine wichtige Entscheidung vor Ihnen liegt",
-          "Sie sich selbst besser kennenlernen möchten",
-          "Sie sich in Deutschland einsam fühlen",
+          "Menschen mit Ängsten, Stress und emotionalen Schwierigkeiten",
+          "Menschen, denen der Umgang mit aufdringlichen Gedanken, Vesvese und sich wiederholenden Handlungen schwerfällt",
+          "Menschen, deren Alltag durch ein übermäßiges Bedürfnis nach Sauberkeit, Hygiene und Kontrolle erschwert wird",
+          "Menschen, die ihr Selbstvertrauen stärken und sich selbst besser kennenlernen möchten",
+          "Menschen, die ihre Sicht auf das Leben verändern und neue Perspektiven gewinnen möchten",
+          "Menschen, die andere besser verstehen und ihre Beziehungen stärken möchten",
+          "Menschen, denen wichtige Lebensentscheidungen schwerfallen",
+          "Menschen, die ihr Potenzial entfalten und ein ausgeglicheneres, sinnerfülltes Leben führen möchten",
         ],
       },
       hipnoz: {
         title: "Hypnose-Coaching",
-        text: "Hypnosegestützte Arbeit zu Schlafrhythmus, Prüfungsnervosität und Gewohnheiten.",
+        text: "Hypnosegestützte Begleitung bei Stressbewältigung, Ängsten und Phobien, Schlafproblemen und unerwünschten Gewohnheiten.",
         detail:
-          "Anders als oft angenommen bedeutet Hypnose keinen Kontrollverlust. Sie ist ein Zustand tiefer Entspannung und Konzentration: Sie bleiben die ganze Zeit bei Bewusstsein, und nichts geschieht gegen Ihren Willen. Serdar Külçür setzt diese Methode begleitend ein, vor allem beim Schlafrhythmus, bei Nervosität vor Prüfungen und Präsentationen sowie bei der Veränderung von Gewohnheiten.",
+          "Hypnosegestützte Begleitung bei Stressbewältigung, Ängsten und Phobien, Schlafproblemen und unerwünschten Gewohnheiten. Ziel ist es, geistige und körperliche Entspannung zu fördern, emotionale Anspannung abzubauen, innere Ressourcen zu stärken und zu einem ruhigeren, ausgeglicheneren und friedvolleren Leben beizutragen.",
         forWhom: [
-          "es Ihnen schwerfällt, einzuschlafen",
-          "Sie vor Prüfungen oder Präsentationen starke Nervosität spüren",
-          "Sie eine Gewohnheit ablegen möchten",
-          "Sie starke körperliche Anspannung spüren",
-          "Sie Entspannungstechniken lernen möchten",
+          "Menschen, die geistig und körperlich zur Ruhe kommen möchten",
+          "Menschen, die im Alltag starken Stress und innere Unruhe erleben",
+          "Menschen, denen es schwerfällt, einzuschlafen und sich zu entspannen",
+          "Menschen, die Unterstützung im Umgang mit Ängsten und Phobien suchen",
+          "Menschen, die unerwünschte Gewohnheiten verändern möchten",
+          "Menschen, die ihre innere Ruhe und ihr emotionales Gleichgewicht stärken möchten",
         ],
       },
     },
   },
 
   whyUs: {
-    eyebrow: "Warum HAYY Beratung",
-    heading: "In Ihrer Muttersprache, ohne Ihre Kultur erklären zu müssen",
-    text: "Wir bieten verlässliche psychologische Beratung, die die kulturellen Besonderheiten und Bedürfnisse türkischsprachiger Menschen in Deutschland berücksichtigt. Wir entwickeln individuelle Lösungen, damit Sie Ihre emotionalen und mentalen Prozesse gesünder steuern können, und achten darauf, dass Sie sich während der Gespräche wohl und sicher fühlen. Indem die Sprachbarriere entfällt, entsteht das Vertrauen, das eine Beratung in der eigenen Muttersprache möglich macht.",
+    eyebrow: "Warum HAYY Beratung?",
+    heading: "Verstanden werden und das Leben aus neuen Blickwinkeln sehen",
+    text: [
+      "Jeder Mensch hat seine eigene Geschichte. Was wir erlebt haben, die Kultur, in der wir aufgewachsen sind, unsere Werte und Beziehungen prägen unseren Blick auf das Leben. Deshalb ist es uns wichtig, Sie im Kontext Ihrer eigenen Lebensgeschichte und Ihrer Lebensumstände zu verstehen.",
+      "Mit unserem fachlichen Wissen und unserer Erfahrung begleiten wir Sie dabei, sich selbst, Ihr Umfeld und Ihre Erlebnisse aus neuen Blickwinkeln zu betrachten und neue Lösungswege zu entdecken.",
+    ],
     link: "Über uns",
     benefits: [
       {
-        title: "Stärkt Ihre Fähigkeit, mit Belastungen umzugehen",
-        text: "Jeder Mensch erlebt schwierige Phasen, und sie zu bewältigen ist nicht immer leicht. Psychologische Beratung hilft Ihnen, Ihre Fähigkeiten im Umgang mit Stress, innerer Unruhe und Beziehungsthemen weiterzuentwickeln.",
+        title: "Vertrauen und Vertraulichkeit",
+        text: "Manchmal haben wir Gefühle und Gedanken, die wir nicht einmal mit den Menschen teilen können, die uns am nächsten stehen. Wir bieten einen Gesprächsrahmen, der auf Respekt und Vertraulichkeit beruht und in dem Sie sich offen ausdrücken können, ohne Angst, beurteilt zu werden.",
       },
       {
-        title: "Unterstützt seelisches Wohlbefinden und persönliche Entwicklung",
-        text: "Wer auf sein seelisches Wohlbefinden achtet, gewinnt Lebensqualität. Mit professioneller Begleitung lernen Sie sich besser kennen, entdecken Ihre Stärken und gehen verlässliche Schritte in Richtung Ihrer persönlichen Ziele.",
+        title: "Für heute und für morgen",
+        text: "Psychologische Beratung hilft nicht nur bei bestehenden Problemen. Sie ist auch eine Gelegenheit, vorzubeugen, bevor Schwierigkeiten größer werden, Ihre persönliche Entwicklung zu fördern und künftigen Herausforderungen besser vorbereitet zu begegnen.",
       },
     ],
   },
@@ -164,21 +179,22 @@ export const de: Dict = {
       },
       {
         title: "Erstgespräch",
-        text: "Im Kennenlerngespräch wird Ihr Anliegen gemeinsam geklärt und ein persönlicher Arbeitsplan erstellt.",
+        text: "Im Erstgespräch betrachten wir gemeinsam, was Sie zur Beratung führt, was Sie brauchen und was Sie erwarten. Auf dieser Grundlage entsteht ein persönlicher Arbeitsplan.",
+        note: "Damit Sie sich ohne Zeitdruck ausdrücken können, wichtige Themen nicht offen bleiben und Sie nicht bis zum nächsten Gespräch warten müssen, empfehlen wir, das Erstgespräch nach Möglichkeit mit 75 oder 100 Minuten (1,5 oder 2 Sitzungen) zu planen. Die Dauer legen wir gemeinsam mit Ihnen fest.",
       },
       {
-        title: "Zusammenarbeit",
-        text: "Der Prozess wird in regelmäßigen Sitzungen fortgeführt. Jede Sitzung dauert 50 Minuten.",
+        title: "Beratungsprozess",
+        text: "Entsprechend den vereinbarten Zielen finden regelmäßige Gespräche statt. Eine Sitzung dauert standardmäßig 50 Minuten. Häufigkeit und Dauer der Gespräche legen wir gemeinsam nach Ihrem Bedarf fest. Bei Bedarf sind auch längere Sitzungen möglich.",
       },
       {
-        title: "Ziel erreicht",
-        text: "Sind die vereinbarten Ziele erreicht, wird der Prozess in gemeinsamer Entscheidung abgeschlossen. Bei Bedarf können Sie jederzeit erneut Unterstützung in Anspruch nehmen.",
+        title: "Auswertung und Abschluss",
+        text: "Die Fortschritte im Beratungsprozess und die vereinbarten Ziele werden gemeinsam ausgewertet. Der Prozess wird nach Ihrem Bedarf in gemeinsamer Entscheidung abgeschlossen. Bei Bedarf können Sie jederzeit erneut Unterstützung in Anspruch nehmen.",
       },
     ],
     details: [
       {
         title: "Wie lange dauern die Gespräche?",
-        text: "Jede Sitzung dauert einheitlich 50 Minuten. Das Erstgespräch wird mit 75 oder 100 Minuten geplant; es ist länger, weil Kennenlernen und gemeinsame Planung mehr Zeit brauchen. In der Paar-, Ehe- und Familienberatung dauert das Erstgespräch 100 Minuten. Bei Bedarf sind auch längere Sitzungen möglich.",
+        text: "Eine Sitzung dauert standardmäßig 50 Minuten. Für das Erstgespräch empfehlen wir 75 oder 100 Minuten, weil Kennenlernen und gemeinsame Planung mehr Zeit brauchen. In der Paar-, Ehe- und Familienberatung empfehlen wir für das Erstgespräch 100 Minuten. Bei Bedarf sind auch längere Sitzungen möglich.",
       },
       {
         title: "Wie viele Sitzungen sind nötig?",
@@ -190,21 +206,21 @@ export const de: Dict = {
       },
       {
         title: "Wie wird die Vertraulichkeit gewährleistet?",
-        text: "Der Schutz Ihrer Privatsphäre hat für uns höchste Priorität. Ihre Identität und alles, was Sie erzählen, werden an keine Institution und keine Person weitergegeben; alle Gespräche unterliegen der Schweigepflicht. Auch bei Paar- und Familiengesprächen bleiben Einzelgespräche vertraulich.",
+        text: "Der Schutz Ihrer Privatsphäre hat für uns höchste Priorität. Ihre Identität und Ihre Schilderungen werden im Rahmen der beruflichen Schweigepflicht und der gesetzlichen Vorschriften geschützt. Auch bei Paar- und Familiengesprächen bleiben Einzelgespräche vertraulich.",
       },
       {
         title: "Wie buche ich ein Online-Gespräch?",
-        text: "Wählen Sie auf der Terminseite einen passenden Tag und eine Uhrzeit. Serdar Külçür ruft Sie anschließend persönlich an, führt ein kurzes Vorgespräch und legt den Termin mit Ihnen fest. Mit der Zahlung des Sitzungshonorars ist die Buchung abgeschlossen, und das Gespräch findet zum vereinbarten Zeitpunkt statt.",
+        text: "Wählen Sie auf der Terminseite einen passenden Tag und eine Uhrzeit. Herr Külçür ruft Sie anschließend an, führt ein kurzes Vorgespräch und bestätigt Ihren Termin verbindlich. Mit der Zahlung des Sitzungshonorars ist die Buchung abgeschlossen. Das Gespräch findet zum vereinbarten Tag und zur vereinbarten Uhrzeit statt.",
       },
     ],
   },
 
   founder: {
-    eyebrow: "Gründer",
+    eyebrow: "Lernen Sie mich kennen",
     heading: "Serdar Külçür",
     role: "Psychologischer Berater · Paar- und Eheberater · Hypnosecoach",
-    lead: "Als Mensch, der selbst in Deutschland lebt, kenne ich die kulturellen, wirtschaftlichen und gesellschaftlichen Fragen, die Sie hier beschäftigen. Das hilft mir, Sie besser zu verstehen und wirksame Lösungen mit Ihnen zu entwickeln.",
-    link: "Serdar Külçür und seinen Ansatz kennenlernen",
+    lead: "Ich bin überzeugt, dass die Lebensgeschichte, die Erfahrungen und die Schwierigkeiten jedes Menschen einzigartig sind.",
+    link: "Meinen beruflichen Ansatz entdecken",
     photoAlt: "Serdar Külçür, Gründer von HAYY Beratung",
   },
 
@@ -240,13 +256,13 @@ export const de: Dict = {
       },
     },
     firstSession: {
-      title: "Das Erstgespräch ist nicht Pflicht, aber empfohlen",
-      text: "Sie können direkt mit einer Sitzung von 50 Minuten beginnen. Wir empfehlen dennoch das Erstgespräch: Werden die Arbeitsziele in einem ausführlichen Erstgespräch geklärt, verläuft der Prozess effizienter und gezielter. Am Ende des Gesprächs erhalten Sie einen konkreten Arbeitsplan und eine realistische Einschätzung, wie viele Sitzungen nötig sind. Sie sind nicht verpflichtet, den Prozess fortzusetzen.",
+      title: "Warum empfehlen wir für das Erstgespräch mehr Zeit?",
+      text: "Sie können auch mit einer Sitzung von 50 Minuten beginnen. Wir empfehlen dennoch, das Erstgespräch mit 75 oder 100 Minuten zu planen: Werden die Arbeitsziele in einem ausführlichen Erstgespräch geklärt, verläuft der Prozess effizienter und gezielter. Am Ende des Gesprächs erhalten Sie einen konkreten Arbeitsplan und eine realistische Einschätzung, wie viele Sitzungen nötig sind. Sie sind nicht verpflichtet, den Prozess fortzusetzen.",
     },
     notes: [
       {
         title: "Zahlt die Krankenkasse?",
-        text: "Nein. Weder die gesetzliche noch die private Krankenversicherung übernimmt die Sitzungskosten; sie werden direkt von Ihnen bezahlt. Dadurch erhalten Sie einen Termin ohne lange Wartezeiten.",
+        text: "Die Sitzungskosten werden von Ihnen selbst bezahlt. Die gesetzlichen Krankenkassen übernehmen die Kosten für Beratung nicht. Bei privaten Krankenversicherungen hängt eine mögliche Erstattung vom Umfang Ihres Versicherungsvertrags ab.",
       },
       {
         title: "Wie wird bezahlt?",
@@ -254,11 +270,11 @@ export const de: Dict = {
       },
       {
         title: "Welche Stornobedingungen gelten?",
-        text: "Wenn Sie Ihren Termin spätestens 48 Stunden (2 Tage) vorher schriftlich absagen, entstehen keine Kosten. Bei späteren Absagen und nicht wahrgenommenen Terminen wird das volle Sitzungshonorar berechnet, ausgenommen sind Fälle wie Unfall oder Krankheit.",
+        text: "Ihr Termin wird exklusiv für Sie reserviert. Wenn Sie spätestens 48 Stunden vorher schriftlich (per WhatsApp oder E-Mail) absagen, entstehen keine Kosten. Bei späteren Absagen und nicht wahrgenommenen Terminen wird das volle Sitzungshonorar berechnet, ausgenommen sind zwingende Gründe wie Krankheit oder Unfall.",
       },
       {
         title: "Wie lange dauert das Erstgespräch in der Paar- und Familienberatung?",
-        text: "In der Paar-, Ehe- und Familienberatung wird das Erstgespräch mit 100 Minuten geplant. So bleibt Zeit für gemeinsame Gespräche und für Einzelgespräche mit beiden Seiten.",
+        text: "In der Paar-, Ehe- und Familienberatung empfehlen wir, das Erstgespräch mit 100 Minuten zu planen. So bleibt Zeit für gemeinsame Gespräche und für Einzelgespräche mit beiden Seiten.",
       },
       {
         title: "Sind längere Sitzungen möglich?",
@@ -278,75 +294,84 @@ export const de: Dict = {
         icon: "process",
         question: "Wie läuft die Beratung ab?",
         answer:
-          "Der Prozess besteht aus vier Schritten: der Terminvereinbarung, dem Erstgespräch, in dem Ihr Anliegen geklärt wird, regelmäßigen Sitzungen von 50 Minuten und dem gemeinsam beschlossenen Abschluss, sobald die Ziele erreicht sind.",
+          "Die Beratung beginnt im Erstgespräch damit, Sie kennenzulernen und Ihre Bedürfnisse und Erwartungen zu verstehen. Inhalt, Häufigkeit und Dauer der weiteren Gespräche legen wir gemeinsam nach Ihrem Bedarf fest. Im Verlauf betrachten wir Ihre Entwicklung und entscheiden gemeinsam über die Fortsetzung der Beratung.",
       },
       {
         id: 2,
         icon: "meeting",
         question: "Was geschieht im Erstgespräch?",
         answer:
-          "Im Erstgespräch lernen wir uns kennen, und Ihr Anliegen wird ausführlich betrachtet. In diesem Stadium wird keine Entscheidung von Ihnen erwartet. Am Ende des Gesprächs erhalten Sie einen konkreten Arbeitsplan.",
+          "Im Erstgespräch möchten wir Sie kennenlernen und verstehen, was Sie zu uns führt, wie Ihre Lebensumstände sind und was Sie erwarten. Wir nehmen uns bewusst genug Zeit, damit Sie sich in Ruhe ausdrücken können. Am Ende des Gesprächs überlegen wir gemeinsam, wie die Beratung weitergehen kann.",
       },
       {
         id: 3,
-        icon: "language",
-        question: "In welcher Sprache finden die Gespräche statt?",
-        answer: "Die Beratung findet auf Türkisch statt. Auf Wunsch ist sie auch auf Englisch möglich.",
-      },
-      {
-        id: 4,
         icon: "duration",
         question: "Wie lange dauert eine Sitzung?",
         answer:
-          "Jede Sitzung dauert einheitlich 50 Minuten. Das Erstgespräch wird je nach Umfang mit 75 oder 100 Minuten geplant.",
+          "Eine Sitzung dauert standardmäßig 50 Minuten. Für das Erstgespräch empfehlen wir 75 oder 100 Minuten, damit wir Sie und Ihr Anliegen besser verstehen können. In der Paar- und Familienberatung empfehlen wir für das Erstgespräch 100 Minuten. Die Dauer der weiteren Gespräche legen wir gemeinsam nach Ihrem Bedarf fest.",
       },
       {
-        id: 5,
+        id: 4,
         icon: "privacy",
         question: "Werden die Inhalte der Gespräche vertraulich behandelt?",
         answer:
-          "Ja. Ihre Identität und alles, was Sie erzählen, werden an keine Institution und keine Person weitergegeben; alle Gespräche unterliegen der Schweigepflicht.",
+          "Ja. Vertraulichkeit ist ein Grundprinzip unserer Beratung. Alles, was Sie in den Gesprächen mitteilen, wird im Rahmen der beruflichen Ethik und der gesetzlichen Vorschriften vertraulich behandelt. Ihre Angaben werden nicht an Dritte weitergegeben.",
+      },
+      {
+        id: 5,
+        icon: "insurance",
+        question: "Übernimmt die Krankenkasse die Sitzungskosten?",
+        answer:
+          "Die Sitzungskosten werden von Ihnen selbst bezahlt. Die gesetzlichen Krankenkassen übernehmen die Kosten für Beratung nicht. Bei privaten Krankenversicherungen hängt eine mögliche Erstattung vom Umfang Ihres Versicherungsvertrags ab.",
       },
       {
         id: 6,
-        icon: "insurance",
-        question: "Übernimmt die Krankenkasse die Kosten?",
-        answer: "Nein. Weder die gesetzliche noch die private Krankenversicherung übernimmt die Sitzungskosten; sie werden von Ihnen selbst bezahlt. Dadurch erhalten Sie einen Termin ohne lange Wartezeiten.",
-      },
-      {
-        id: 7,
         icon: "single",
         question: "Mein Partner möchte nicht an den Gesprächen teilnehmen. Kann ich allein kommen?",
         answer:
-          "Ja. Auch wenn nur eine Seite am Prozess teilnimmt, kann sich das positiv auf die Dynamik der Beziehung auswirken.",
+          "Ja. Um mit der Beratung zu beginnen, muss Ihr Partner nicht teilnehmen. Sie können auch allein Unterstützung in Anspruch nehmen, um die Schwierigkeiten in Ihrer Beziehung aus neuen Blickwinkeln zu betrachten, Ihre eigenen Gefühle und Verhaltensweisen besser zu verstehen und die Kommunikation mit Ihrem Partner zu verbessern. Verändert eine Seite ihre Haltung, kann sich das positiv auf die ganze Beziehung auswirken. Wenn Ihr Partner möchte, kann er später dazukommen.",
       },
       {
-        id: 8,
+        id: 7,
         icon: "online",
         question: "Sind Online-Gespräche so wirksam wie Gespräche vor Ort?",
         answer:
-          "Bei vielen Themen ja. Sie können von überall auf der Welt teilnehmen und müssen keine Zeit für die Anfahrt einplanen.",
+          "Ja, bei vielen Themen können Online-Gespräche ebenso wirksam sein wie Gespräche vor Ort. Entscheidend ist, dass zwischen Ihnen und dem Berater eine vertrauensvolle Beziehung entsteht und die Gespräche unter geeigneten Bedingungen stattfinden. Online können Sie unabhängig von Ihrem Wohnort Beratung erhalten und Ihren Prozess fortsetzen.",
       },
       {
-        id: 9,
+        id: 8,
         icon: "booking",
         question: "Wie buche ich ein Online-Gespräch?",
         answer:
-          "Wählen Sie auf der Terminseite einen passenden Tag und eine Uhrzeit. Serdar Külçür ruft Sie anschließend persönlich an, führt ein kurzes Vorgespräch und legt den Termin mit Ihnen fest. Mit der Zahlung des Sitzungshonorars ist die Buchung abgeschlossen, und das Gespräch findet zum vereinbarten Zeitpunkt statt.",
+          "Wählen Sie auf der Terminseite einen passenden Tag und eine Uhrzeit. Herr Külçür ruft Sie anschließend an, führt ein kurzes Vorgespräch und bestätigt Ihren Termin verbindlich. Mit der Zahlung des Sitzungshonorars ist die Buchung abgeschlossen. Das Gespräch findet zum vereinbarten Tag und zur vereinbarten Uhrzeit statt.",
+      },
+      {
+        id: 9,
+        icon: "growth",
+        question: "Muss ich ein Problem haben, um eine Beratung in Anspruch zu nehmen?",
+        answer:
+          "Nein. Psychologische Beratung hilft nicht nur, bestehende Probleme zu lösen, sondern auch, sich selbst besser kennenzulernen, Beziehungen zu stärken und sich persönlich weiterzuentwickeln. Wer Unterstützung sucht, bevor Schwierigkeiten entstehen oder größer werden, kann ein gesünderes und ausgeglicheneres Leben führen.",
       },
     ],
   },
 
   cta: {
-    title: "Vereinbaren Sie Ihren Termin",
-    text: "Wählen Sie über unser Online-Buchungssystem einen passenden Tag und eine Uhrzeit oder nehmen Sie direkt Kontakt mit uns auf. Die Themen und das weitere Vorgehen legen wir im ersten Gespräch gemeinsam mit Ihnen fest.",
+    title: "Gehen wir den ersten Schritt gemeinsam",
+    text: "Wählen Sie über unser Buchungssystem einen passenden Tag und eine Uhrzeit oder schreiben Sie uns per WhatsApp. Im ersten Gespräch hören wir Ihnen zu, betrachten Ihre Bedürfnisse und planen den Beratungsprozess gemeinsam.",
   },
 
   footer: {
-    emergencyBefore: "In einer akuten Krise warten Sie bitte nicht auf einen Termin.",
-    emergencyMiddle: "Bei Lebensgefahr wählen Sie",
-    emergencyAfter:
-      ". Wenn Sie reden möchten, erreichen Sie die Telefonseelsorge rund um die Uhr kostenfrei:",
+    emergency: {
+      title: "In Notfällen",
+      intro: "Warten Sie in einem Notfall bitte nicht auf einen Termin. In Deutschland erreichen Sie folgende Hilfsangebote:",
+      or: "oder",
+      lines: [
+        "Lebensgefahr und medizinische Notfälle",
+        "Ärztlicher Bereitschaftsdienst bei Beschwerden, die nicht lebensbedrohlich sind, aber nicht warten können",
+        "TelefonSeelsorge: auf Deutsch, kostenlos und anonym, rund um die Uhr",
+        "MuTeS: Gespräche und Krisenbegleitung auf Türkisch",
+      ],
+    },
     services: "Beratungsbereiche",
     addresses: "Adressen",
     contact: "Kontakt",
@@ -364,14 +389,16 @@ export const de: Dict = {
   },
 
   about: {
-    messageHeading: "Ein Wort des Gründers",
+    messageHeading: "Mein beruflicher Ansatz",
     message: [
-      "Zwischen den Höhen und Tiefen des Lebens kann es nötig werden, innezuhalten und Unterstützung zu suchen. Genau an dieser Stelle lassen sich mit der richtigen Begleitung die Knoten im eigenen Leben lösen.",
-      "Einige der Schwierigkeiten des Alltags bewältigen wir allein, andere mindern unsere Lebensqualität und fordern uns heraus. In solchen Momenten ist es wichtig, Unterstützung im eigenen Umfeld oder bei Fachleuten zu suchen. Die Ursache eines Problems richtig zu verstehen, ist der erste und wichtigste Schritt auf dem Weg zur Lösung.",
-      "Als Mensch, der selbst in Deutschland lebt, kenne ich die kulturellen, wirtschaftlichen und gesellschaftlichen Fragen, die Sie hier beschäftigen. Das hilft mir, Sie besser zu verstehen und wirksame Lösungen mit Ihnen zu entwickeln.",
-      "In der Beratung betrachte ich die Bedürfnisse jedes Menschen sorgfältig und arbeite mit einem vollständig individuellen Ansatz. Mein Ziel ist es, Sie dabei zu begleiten, sich selbst und Ihr Umfeld besser zu verstehen, Hindernisse zu überwinden und ein ruhigeres Leben zu führen.",
-      "Indem ich in den Sitzungen einen sicheren, entspannten und vertraulichen Rahmen schaffe, möchte ich zum Anfang positiver Veränderungen in Ihrem Leben beitragen. Wenn Sie etwas verändern möchten, können Sie den ersten Schritt jetzt gehen. Melden Sie sich, dann beginnen wir diesen Weg gemeinsam.",
-      "Da wir eine Privatpraxis sind, können Sie noch heute einen Termin erhalten, ohne warten zu müssen.",
+      "Das Leben verläuft nicht immer so, wie wir es uns wünschen. Manchmal fällt es uns schwer, Gefühle und Gedanken auszudrücken, manchmal, eine Entscheidung zu treffen. Wir bemühen uns, probieren verschiedene Wege aus und können manche Dinge trotzdem nicht ändern. Immer wieder vor denselben Problemen zu stehen, macht müde, und mit der Zeit schwinden Hoffnung und Kraft. Es gibt Zeiten, in denen sich alles schwerer anfühlt.",
+      "Ich bin überzeugt, dass jeder Mensch seine eigene Geschichte hat. Unsere Vergangenheit, die Kultur, in der wir aufgewachsen sind, unsere Werte und unsere Beziehungen prägen, wer wir sind und was wir erleben. Einen Menschen zu verstehen bedeutet für mich deshalb nicht nur, zuzuhören, sondern das Erlebte auch mit seinen Augen sehen zu können.",
+      "Manches können wir nicht einmal den Menschen erzählen, die uns am nächsten stehen. Wir fürchten, missverstanden oder verurteilt zu werden oder jemanden zu verletzen, den wir lieben. In unseren Gesprächen können Sie all das offen ansprechen. Als jemand außerhalb Ihres Alltags und Ihres sozialen Umfelds ist es mir wichtig, Sie so anzunehmen und zu verstehen, wie Sie sind. Was Sie mir anvertrauen, ist durch die berufliche Schweigepflicht geschützt.",
+      "In der Beratung ist es mir wichtig, Sie im Rahmen Ihrer eigenen Lebensumstände, Werte, Gefühle und Bedürfnisse zu verstehen. Als psychologischer Berater begleite ich Sie dabei mit meinem fachlichen Wissen und meiner Erfahrung.",
+      "Mein Ziel ist es, Ihnen einen Spiegel vorzuhalten und dazu beizutragen, dass Sie sich selbst und die Menschen um Sie herum besser verstehen, Ihre Beziehungen stärken und Ihre eigenen Lösungswege entdecken.",
+      "Im Leben gibt es Dinge, die wir ändern können, und Tatsachen, die wir annehmen müssen. Manchmal kann ein neuer Blick auf das Erlebte der Anfang sein, dem eigenen Leben einen neuen Sinn zu geben und den Weg gelassener weiterzugehen.",
+      "Beratung trägt ebenso zur Lösung von Problemen bei wie zur persönlichen Entwicklung und zur Vorbeugung möglicher Schwierigkeiten. Wer rechtzeitig Unterstützung sucht, kann viele Probleme lösen, bevor sie größer werden.",
+      "Ich freue mich, Sie auf diesem Weg zu begleiten.",
       "In der Hoffnung, zur Heilung beitragen zu dürfen …",
     ],
     signature: "Serdar Külçür",
@@ -383,16 +410,8 @@ export const de: Dict = {
       "Hypnosecoach",
     ],
     founderBio:
-      "Er hat ein Psychologiestudium an der International Vision University absolviert. 2001 schloss er sein Studium an der Fakultät für Politikwissenschaften der Universität Istanbul ab, danach einen MBA an der Universitat Autònoma de Barcelona in Spanien. Viele Jahre war er Führungskraft in multikulturellen Unternehmen, hat viel gereist und in verschiedenen Ländern gelebt. Während seines Berufslebens hat er an zahlreichen Weiterbildungen, Seminaren und Konferenzen teilgenommen. Seit 2013 lebt er in Frankfurt.",
+      "Er hat ein Bachelorstudium der Psychologie an der International Vision University abgeschlossen und absolviert derzeit ein Masterstudium in Klinischer Psychologie. 2001 schloss er sein Studium an der Fakultät für Politikwissenschaften der Universität Istanbul ab, später einen MBA an der Universitat Autònoma de Barcelona in Spanien. Viele Jahre war er Führungskraft in multikulturellen Unternehmen und hat in verschiedenen Ländern gelebt. Während seines Berufslebens hat er an zahlreichen Fortbildungen, Seminaren und Konferenzen teilgenommen. Seit 2013 lebt er in Frankfurt.",
 
-    partnerHeading: "Kooperation",
-    partnerIntro:
-      "Wenn in Gesprächen mit Kindern, Jugendlichen und Familien pädagogische Fachkompetenz gefragt ist, arbeiten wir mit folgenden Fachkräften zusammen:",
-    partnerPerson: {
-      name: "Melek Atmaca Çakmak, M.A.",
-      role: "Pädagogin · Beraterin für Kinder, Jugendliche und Familien",
-      photoAlt: "Melek Atmaca Çakmak, Pädagogin",
-    },
     partnersHeading: "Mitgliedschaften und Kooperationen",
     partners: [
       {
@@ -403,27 +422,30 @@ export const de: Dict = {
       {
         name: "Moodist",
         full: "Moodist Krankenhaus für Psychiatrie und Neurologie, Istanbul",
-        text: "Durch unsere Kooperation mit Moodist, einem der führenden psychiatrischen Krankenhäuser der Türkei, können wir Klientinnen und Klienten gezielt weitervermitteln, wenn eine psychiatrische Abklärung nötig ist. Serdar Külçür ist zugleich Vertreter des Moodist Krankenhauses und seiner Akademie in Deutschland.",
+        text: "Durch unsere Kooperation mit Moodist, das mit einem fachärztlichen Team im Bereich Psychiatrie und seelische Gesundheit arbeitet, erleichtern wir unseren Klientinnen und Klienten den Zugang zu fachlicher Unterstützung und geeigneten Behandlungsangeboten. Das gilt vor allem, wenn eine stationäre Suchtbehandlung nötig ist, eine fachliche Zweitmeinung zu einer bestehenden psychiatrischen Diagnose gewünscht wird oder eine umfassende psychiatrische Abklärung erforderlich ist. Serdar Külçür ist zugleich Vertreter des Moodist Krankenhauses für Psychiatrie und Neurologie und der Moodist Akademie in Deutschland.",
       },
     ],
   },
 
   legalNote:
-    "HAYY Beratung bietet psychologische Beratung und Coaching an. Diese Leistung ist keine Psychotherapie im Sinne des Psychotherapeutengesetzes oder des Heilpraktikergesetzes und umfasst weder die Diagnose noch die Behandlung von Krankheiten. Wenn wir den Eindruck haben, dass eine Psychotherapie angezeigt ist, vermitteln wir Sie an geeignete Fachleute weiter.",
+    "HAYY Beratung bietet professionelle Beratung und Coaching auf der Grundlage wissenschaftlicher Psychologie an. In der Beratung werden die Schwierigkeiten und Bedürfnisse der Person fachlich betrachtet. Unsere Leistungen sind keine Psychotherapie im Sinne des Psychotherapeutengesetzes oder des Heilpraktikergesetzes und ersetzen keine ärztliche oder psychotherapeutische Behandlung. Bei Bedarf vermitteln wir an geeignete Fachleute weiter.",
 
   seminars: {
-    eyebrow: "Seminare und Fortbildung",
-    heading: "Seminaranfrage für Ihre Einrichtung",
-    text: "Für Schulen, Vereine, Moscheegemeinden und Unternehmen gestalten wir Seminare und Workshops auf Türkisch zu Erziehung, Kommunikation, Stressbewältigung und interkulturellem Zusammenleben. Inhalt und Dauer legen wir gemeinsam nach dem Bedarf Ihrer Einrichtung fest.",
-    cta: "Für eine Seminaranfrage Kontakt aufnehmen",
+    eyebrow: "Für Einrichtungen",
+    heading: "Seminare und Fortbildungen",
+    text: "Für Schulen, Vereine, Moscheegemeinden, Unternehmen und andere Einrichtungen gestalten wir Seminare, Fortbildungen und Workshops zu Psychologie, Kommunikation sowie persönlicher und beruflicher Entwicklung. Inhalt und Dauer legen wir gemeinsam nach dem Bedarf Ihrer Einrichtung und Ihrer Zielgruppe fest.",
+    cta: "Kontakt für Seminar- und Fortbildungsanfragen",
     topicsHeading: "Häufig angefragte Themen",
     topics: [
-      "Erziehungshaltung und Grenzen setzen",
-      "Kommunikation in der Pubertät",
-      "Identitätsentwicklung zwischen zwei Kulturen",
-      "Stress und Überlastung im Beruf",
-      "Kommunikation in der Ehe",
-      "Begleitung bei Verlust und Trauer",
+      "Erziehung und Kommunikation mit Kindern",
+      "Jugendliche verstehen",
+      "Persönlichkeit und persönliche Entwicklung",
+      "Kommunikation in Ehe und Familie",
+      "Bildschirm-, Handy- und Spielsucht",
+      "Stressbewältigung und Erschöpfung",
+      "Verlust und Trauer",
+      "Berufliche Entwicklung von Mitarbeitenden",
+      "Führungskompetenzen",
     ],
   },
 
@@ -433,7 +455,7 @@ export const de: Dict = {
       metaDescription:
         "Paar- und Familienberatung, Kinder- und Jugendberatung, Business Coaching, Trauerbegleitung, Einzelberatung, Hypnose-Coaching. Auf Türkisch in Dreieich und Mannheim.",
       title: "Unsere Beratungsbereiche",
-      forWhom: "Diese Unterstützung kann passend sein, wenn",
+      forWhom: "Für wen ist das geeignet?",
     },
     process: {
       metaTitle: "Ablauf der Beratung | HAYY Beratung",
@@ -617,6 +639,8 @@ export const de: Dict = {
       intro: "Für Ihre Fragen können Sie das folgende Formular ausfüllen.",
       message: "Ihre Nachricht",
       messagePlaceholder: "Ihre Nachricht an uns",
+      messageHint:
+        "Zum Schutz Ihrer Privatsphäre bitten wir Sie, sensible Angaben zu Ihrer Gesundheit und Ihrem Privatleben für unsere Beratungsgespräche aufzuheben.",
       submit: "Nachricht senden",
       successTitle: "Ihre Nachricht ist bei uns angekommen",
       successText: "Wir melden uns schnellstmöglich bei Ihnen.",
