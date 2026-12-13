@@ -12,6 +12,7 @@ export const en: Dict = {
 
   common: {
     booking: "Request an appointment",
+    skipIntro: "Skip",
     whatsapp: "Message us on WhatsApp",
     homeLabel: "HAYY Beratung, home",
     openMenu: "Open menu",

@@ -7,6 +7,7 @@ export const tr = {
 
   common: {
     booking: "Randevu talep et",
+    skipIntro: "Geç",
     whatsapp: "WhatsApp ile iletişim",
     homeLabel: "HAYY Beratung, ana sayfa",
     openMenu: "Menüyü aç",

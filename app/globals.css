@@ -110,3 +110,244 @@ body {
     transition: none;
   }
 }
+
+/* ── Eröffnungs-Intro (components/Intro.tsx) ──────────────────────────────
+   Herbstbaum wächst vom Stamm aus, dann färbt eine weiche Kante die rechte
+   Hälfte grün (Veränderung). Danach hebt sich der Vorhang. Nur einmal pro
+   Sitzung, nie bei reduzierter Bewegung. */
+@property --split {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 110%;
+}
+
+.intro {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(1rem, 3vh, 2rem);
+  padding: 1.5rem;
+  background:
+    radial-gradient(ellipse 70% 60% at 50% 42%, #ffffff 0%, transparent 70%),
+    linear-gradient(180deg, var(--color-sky-mist) 0%, var(--color-cream) 55%, var(--color-warm-sand) 100%);
+  cursor: pointer;
+}
+html.intro-active .intro,
+.intro[data-state="leave"] {
+  display: flex;
+}
+/* Hero wartet, bis der Vorhang aufgeht. */
+html.intro-active .hero-in,
+html.intro-active .hero-image-in {
+  animation-play-state: paused;
+}
+
+.intro-tree {
+  --tree: min(82vw, 52vh, 460px);
+  position: relative;
+  width: var(--tree);
+  aspect-ratio: 1;
+}
+.intro-tree img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  opacity: 0;
+}
+.intro-green {
+  mask-image: linear-gradient(90deg, transparent calc(var(--split) - 7%), #000 calc(var(--split) + 7%));
+}
+.intro-glow {
+  position: absolute;
+  top: 4%;
+  bottom: 18%;
+  left: 110%;
+  width: 22%;
+  translate: -50% 0;
+  background: radial-gradient(closest-side, rgb(255 255 255 / 0.85), transparent);
+  filter: blur(8px);
+  opacity: 0;
+  pointer-events: none;
+}
+.intro-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  text-align: center;
+}
+.intro-logo {
+  height: clamp(56px, 9vh, 84px);
+  width: auto;
+  opacity: 0;
+}
+.intro-title {
+  max-width: 22ch;
+  font-size: clamp(1.35rem, 3.2vw, 2rem);
+  color: var(--color-ink);
+  opacity: 0;
+}
+.intro-skip {
+  position: absolute;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  border-radius: 999px;
+  border: 1px solid rgb(43 52 64 / 0.18);
+  background: rgb(255 255 255 / 0.6);
+  padding: 0.5rem 1.1rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-muted);
+  backdrop-filter: blur(6px);
+  transition: color 0.2s, border-color 0.2s;
+}
+.intro-skip:hover {
+  color: var(--color-ink);
+  border-color: rgb(43 52 64 / 0.35);
+}
+
+.intro:is([data-state="play"], [data-state="leave"]) .intro-autumn {
+  animation: intro-grow 1.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.intro:is([data-state="play"], [data-state="leave"]) .intro-green {
+  animation: intro-split 1.7s cubic-bezier(0.65, 0, 0.35, 1) 1.15s both;
+}
+.intro:is([data-state="play"], [data-state="leave"]) .intro-glow {
+  animation: intro-glow 1.7s cubic-bezier(0.65, 0, 0.35, 1) 1.15s both;
+}
+.intro:is([data-state="play"], [data-state="leave"]) .intro-logo {
+  animation: intro-rise 0.9s cubic-bezier(0.16, 1, 0.3, 1) 2.2s both;
+}
+.intro:is([data-state="play"], [data-state="leave"]) .intro-title {
+  animation: intro-rise 0.9s cubic-bezier(0.16, 1, 0.3, 1) 2.4s both;
+}
+.intro[data-state="leave"] {
+  animation: intro-leave 0.95s cubic-bezier(0.7, 0, 0.2, 1) both;
+  pointer-events: none;
+}
+.intro[data-state="leave"] .intro-tree,
+.intro[data-state="leave"] .intro-text {
+  animation: intro-lift 0.95s cubic-bezier(0.7, 0, 0.2, 1) both;
+}
+
+/* Fallende Herbstblätter: außen fällt, innen pendelt. */
+.intro-leaf {
+  position: absolute;
+  width: var(--leaf-size);
+  height: var(--leaf-size);
+  opacity: 0;
+  pointer-events: none;
+}
+.intro-leaf svg {
+  display: block;
+  filter: drop-shadow(0 1px 1.5px rgb(90 50 20 / 0.25));
+  width: 100%;
+  height: 100%;
+}
+.intro:is([data-state="play"], [data-state="leave"]) .intro-leaf {
+  animation: intro-fall var(--leaf-dur) cubic-bezier(0.45, 0.05, 0.55, 0.95) var(--leaf-delay) both;
+}
+.intro:is([data-state="play"], [data-state="leave"]) .intro-leaf svg {
+  animation: intro-sway calc(var(--leaf-dur) / 3) ease-in-out var(--leaf-delay) infinite alternate;
+}
+@keyframes intro-fall {
+  0% {
+    opacity: 0;
+    transform: translate(0, 0) rotate(0deg);
+  }
+  12% {
+    opacity: 1;
+  }
+  80% {
+    opacity: 0.9;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(calc(var(--tree) * var(--leaf-dx)), calc(var(--tree) * 0.4)) rotate(var(--leaf-r));
+  }
+}
+@keyframes intro-sway {
+  from {
+    transform: translateX(-9px) rotate(-18deg);
+  }
+  to {
+    transform: translateX(9px) rotate(18deg);
+  }
+}
+
+@keyframes intro-grow {
+  from {
+    opacity: 1;
+    clip-path: inset(100% 0 0 0);
+    transform: scale(0.92);
+    transform-origin: 50% 100%;
+  }
+  to {
+    opacity: 1;
+    clip-path: inset(0 0 0 0);
+    transform: none;
+    transform-origin: 50% 100%;
+  }
+}
+@keyframes intro-split {
+  from {
+    opacity: 1;
+    --split: 110%;
+  }
+  to {
+    opacity: 1;
+    --split: 50%;
+  }
+}
+@keyframes intro-glow {
+  0% {
+    left: 110%;
+    opacity: 0;
+  }
+  25% {
+    opacity: 1;
+  }
+  80% {
+    opacity: 0.8;
+  }
+  100% {
+    left: 50%;
+    opacity: 0;
+  }
+}
+@keyframes intro-rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes intro-leave {
+  from {
+    clip-path: inset(0 0 0 0);
+  }
+  to {
+    clip-path: inset(0 0 100% 0);
+  }
+}
+@keyframes intro-lift {
+  to {
+    transform: translateY(-6vh);
+    opacity: 0.4;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .intro {
+    display: none !important;
+  }
+}

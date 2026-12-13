@@ -53,6 +53,8 @@ export default async function RootLayout({ children, params }: Props) {
   return (
     <html
       lang={lang}
+      // Das Intro-Boot-Script setzt vor der Hydration eine Klasse auf <html>.
+      suppressHydrationWarning
       className={`${garamond.variable} ${figtree.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-cream text-ink">
