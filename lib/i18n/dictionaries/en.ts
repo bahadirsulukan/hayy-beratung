@@ -550,6 +550,39 @@ export const en: Dict = {
     message: "Hello, I would like to book a {format} session on {date} at {time}.",
   },
 
+  payment: {
+    metaTitle: "Payment | HAYY Beratung",
+    metaDescription: "Pay your session fee by PayPal, bank transfer or in cash.",
+    title: "Payment",
+    intro: "You can pay your session fee in any of the ways below. If you prefer, you can also pay in cash at the end of the session.",
+    amount: "Amount due",
+    chooseAmount: "Type of session",
+    reference: "Reference",
+    purposeDefault: "Session fee",
+    qrHint: "Scan with your phone camera or banking app",
+    notConfigured: "This payment method will be added soon.",
+    paypal: {
+      title: "PayPal",
+      text: "Scan the QR code with your phone camera or tap the button. The amount is filled in for you.",
+      button: "Pay with PayPal",
+    },
+    bank: {
+      title: "Bank transfer",
+      text: "Scan the GiroCode in your banking app (\"transfer by QR code\"); payee, IBAN, amount and reference are filled in automatically. You can also enter the details by hand.",
+      holder: "Payee",
+      iban: "IBAN",
+      bic: "BIC",
+      bank: "Bank",
+      copy: "Copy",
+      copied: "Copied",
+    },
+    cash: {
+      title: "Cash",
+      text: "You can also pay the fee in cash at the end of the session.",
+    },
+    link: "Pay online",
+  },
+
   booking: {
     steps: ["Area", "Date", "Details"],
     serviceLegend: "What would you like support with?",

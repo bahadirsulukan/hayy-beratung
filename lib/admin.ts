@@ -1,4 +1,5 @@
-import { FORMAT_LABELS, type SessionFormat } from "./booking";
+import { FORMAT_LABELS, planFor, type SessionFormat, type SessionLength } from "./booking";
+import { PRICING } from "./content";
 
 // Stehen hier und nicht in app/admin/actions.ts: eine "use server"-Datei
 // darf ausschließlich async Funktionen exportieren.
@@ -78,6 +79,36 @@ export function confirmationText(a: Appointment): string {
     return `Hello ${a.client_name}, your appointment on ${when} (${where}) is confirmed. Best regards, HAYY Beratung`;
   }
   return `Merhaba ${a.client_name}, ${when} tarihli ${where} randevunuz onaylanmıştır. İyi günler dileriz, HAYY Beratung`;
+}
+
+/** Kurzzeichen wie in der Buchungsbestätigung, z. B. "AB12CD34". */
+export function appointmentRef(a: Appointment): string {
+  return a.id.slice(0, 8).toUpperCase();
+}
+
+/** Betrag laut Preisliste, abhängig von Dauer und Ort. */
+export function appointmentAmount(a: Appointment): number {
+  const minutes = (a.session_minutes ?? 50) as SessionLength;
+  return PRICING.find((p) => p.id === planFor(minutes, a.session_format))?.amount ?? 120;
+}
+
+/** Link zur Zahlungsseite mit vorbelegtem Betrag und Verwendungszweck. */
+export function paymentLink(a: Appointment, origin: string): string {
+  const lang = ["tr", "de", "en"].includes(a.locale) ? a.locale : "tr";
+  return `${origin}/${lang}/odeme?tutar=${appointmentAmount(a)}&ref=${appointmentRef(a)}`;
+}
+
+/** Nachricht nach der Sitzung mit dem Zahlungslink. */
+export function paymentText(a: Appointment, origin: string): string {
+  const url = paymentLink(a, origin);
+  const amount = `${appointmentAmount(a)} €`;
+  if (a.locale === "de") {
+    return `Hallo ${a.client_name}, vielen Dank für das heutige Gespräch. Das Honorar (${amount}) können Sie bequem über diesen Link per PayPal oder Überweisung bezahlen: ${url} Herzliche Grüße, HAYY Beratung`;
+  }
+  if (a.locale === "en") {
+    return `Hello ${a.client_name}, thank you for today's session. You can pay the fee (${amount}) by PayPal or bank transfer via this link: ${url} Best regards, HAYY Beratung`;
+  }
+  return `Merhaba ${a.client_name}, bugünkü görüşmemiz için teşekkür ederiz. Seans ücretini (${amount}) bu linkten PayPal veya banka havalesiyle ödeyebilirsiniz: ${url} İyi günler dileriz, HAYY Beratung`;
 }
 
 /** Absagetext mit der Bitte um einen neuen Termin. */

@@ -1,5 +1,7 @@
-import { PRICING, PRICING_CARDS, ROUTES } from "@/lib/content";
-import { fill } from "@/lib/i18n/config";
+import Link from "next/link";
+import { CreditCard } from "@phosphor-icons/react/dist/ssr";
+import { PAYMENT_READY, PRICING, PRICING_CARDS, ROUTES } from "@/lib/content";
+import { fill, localizedHref } from "@/lib/i18n/config";
 import { getDictionary } from "@/lib/i18n";
 import { getLang } from "@/lib/i18n/params";
 import { pageMetadata } from "@/lib/i18n/metadata";
@@ -44,7 +46,9 @@ export default async function PricingPage({ params }: Props) {
                     const t = d.pricing.plans[id];
                     return {
                       id,
-                      label: fill(d.pricing.minutesShort, { n: String(plan.minutes) }),
+                      label: fill(d.pricing.minutesShort, {
+                        n: String(plan.minutes),
+                      }),
                       title: t.title,
                       duration: t.duration,
                       price: plan.price,
@@ -75,6 +79,19 @@ export default async function PricingPage({ params }: Props) {
               </Reveal>
             ))}
           </dl>
+
+          {/* Weg zur Zahlungsseite: PayPal, Überweisung per QR-Code, IBAN. */}
+          {PAYMENT_READY && (
+            <Reveal className="mt-12">
+              <Link
+                href={localizedHref(lang, ROUTES.payment)}
+                className="inline-flex items-center gap-2 rounded-full bg-hayy-blue px-7 py-3.5 text-[15px] font-semibold text-cream transition-colors hover:bg-hayy-blue-deep"
+              >
+                <CreditCard size={18} aria-hidden />
+                {d.payment.link}
+              </Link>
+            </Reveal>
+          )}
         </div>
       </section>
 

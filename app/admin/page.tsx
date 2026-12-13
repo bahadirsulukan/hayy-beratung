@@ -1,3 +1,4 @@
+import { headers } from "next/headers";
 import { SERVICES } from "@/lib/content";
 import { createClient } from "@/lib/supabase/server";
 import { isSupabaseConfigured } from "@/lib/supabase/config";
@@ -58,6 +59,12 @@ export default async function AdminPage() {
     );
   }
 
+  // Zahlungslinks zeigen auf die Domain, unter der das Panel gerade läuft.
+  const h = await headers();
+  const host = h.get("x-forwarded-host") ?? h.get("host") ?? "hayy-beratung.vercel.app";
+  const proto = h.get("x-forwarded-proto") ?? (host.startsWith("localhost") ? "http" : "https");
+  const origin = `${proto}://${host}`;
+
   // Service-Titel auf Türkisch, der Adminbereich ist einsprachig.
   const titles = getDictionary("tr").services.items;
   const serviceTitle = (id: string) =>
@@ -100,6 +107,13 @@ export default async function AdminPage() {
         <div>
           <h1 className="display text-3xl text-ink lg:text-4xl">Yönetim</h1>
           {user?.email && <p className="mt-1.5 text-[14px] text-muted">{user.email}</p>}
+          {/* Allgemeiner Link ohne Betrag, z. B. für Barzahler, die doch überweisen möchten. */}
+          <p className="mt-1.5 text-[14px] text-muted">
+            Genel ödeme linki:{" "}
+            <a href={`${origin}/tr/odeme`} target="_blank" rel="noopener noreferrer" className="font-semibold text-hayy-blue underline underline-offset-2">
+              {origin.replace(/^https?:\/\//, "")}/tr/odeme
+            </a>
+          </p>
         </div>
         <form action={signOut}>
           <button
@@ -119,7 +133,7 @@ export default async function AdminPage() {
 
       <Section title="Bekleyen randevular" count={pending.length} empty="Bekleyen randevu yok.">
         {pending.map((a) => (
-          <AppointmentCard key={a.id} appointment={a} serviceTitle={serviceTitle(a.service_type)} />
+          <AppointmentCard key={a.id} appointment={a} serviceTitle={serviceTitle(a.service_type)} origin={origin} />
         ))}
       </Section>
 
@@ -135,7 +149,7 @@ export default async function AdminPage() {
         empty="Yaklaşan randevu yok."
       >
         {upcoming.map((a) => (
-          <AppointmentCard key={a.id} appointment={a} serviceTitle={serviceTitle(a.service_type)} />
+          <AppointmentCard key={a.id} appointment={a} serviceTitle={serviceTitle(a.service_type)} origin={origin} />
         ))}
       </Section>
     </main>

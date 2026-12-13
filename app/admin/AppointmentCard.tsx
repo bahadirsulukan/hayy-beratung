@@ -1,12 +1,14 @@
 "use client";
 
 import { useTransition } from "react";
-import { WhatsappLogo, Phone, EnvelopeSimple, CircleNotch } from "@phosphor-icons/react";
+import { WhatsappLogo, Phone, EnvelopeSimple, CircleNotch, CreditCard } from "@phosphor-icons/react";
 import { FORMAT_LABELS } from "@/lib/booking";
 import {
   confirmationText,
   formatWhen,
   rejectionText,
+  paymentText,
+  appointmentAmount,
   waLink,
   STATUS_LABELS,
   type Appointment,
@@ -23,9 +25,12 @@ const STATUS_STYLE: Record<Appointment["status"], string> = {
 export default function AppointmentCard({
   appointment: a,
   serviceTitle,
+  origin,
 }: {
   appointment: Appointment;
   serviceTitle: string;
+  /** Adresse der Website, auf der das Admin-Panel gerade läuft. */
+  origin: string;
 }) {
   const [pending, startTransition] = useTransition();
 
@@ -94,6 +99,18 @@ export default function AppointmentCard({
           <WhatsappLogo size={16} aria-hidden />
           Yeni gün öner
         </a>
+        {/* Nach der Sitzung: Zahlungslink mit Betrag laut Gesprächsart. */}
+        {a.status === "confirmed" && (
+          <a
+            href={waLink(a.phone, paymentText(a, origin))}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1.5 font-semibold text-hayy-blue hover:text-hayy-blue-deep"
+          >
+            <CreditCard size={16} aria-hidden />
+            Ödeme linki gönder ({appointmentAmount(a)} €)
+          </a>
+        )}
         <a
           href={`tel:${a.phone.replace(/\s/g, "")}`}
           className="inline-flex items-center gap-1.5 text-muted hover:text-ink"

@@ -84,6 +84,7 @@ export const ROUTES = {
   seminars: "/seminer",
   impressum: "/impressum",
   privacy: "/datenschutz",
+  payment: "/odeme",
 } as const;
 
 // Preise stehen bewusst HINTER Kontakt: erst erreichbar sein, dann abrechnen.
@@ -140,13 +141,31 @@ export type PlanId = "standart" | "ilk75" | "ilk100" | "online";
 export const PRICING: {
   id: PlanId;
   minutes: number;
+  /** Betrag in Euro, für Zahlungslink und QR-Codes. */
+  amount: number;
   price: string;
 }[] = [
-  { id: "standart", minutes: 50, price: "120 €" },
-  { id: "ilk75", minutes: 75, price: "180 €" },
-  { id: "ilk100", minutes: 100, price: "240 €" },
-  { id: "online", minutes: 50, price: "120 €" },
+  { id: "standart", minutes: 50, amount: 120, price: "120 €" },
+  { id: "ilk75", minutes: 75, amount: 180, price: "180 €" },
+  { id: "ilk100", minutes: 100, amount: 240, price: "240 €" },
+  { id: "online", minutes: 50, amount: 120, price: "120 €" },
 ];
+
+/**
+ * Zahlungsdaten für die Seite /odeme. Leere Felder blenden die jeweilige
+ * Zahlungsart aus, statt falsche Daten zu zeigen.
+ * paypalMe: nur der Name aus paypal.me/NAME, ohne Link.
+ */
+export const PAYMENT = {
+  holder: "",
+  iban: "",
+  bic: "",
+  bank: "",
+  paypalMe: "",
+};
+
+/** Öffentliche Links zur Zahlungsseite erst zeigen, wenn eine Zahlungsart eingetragen ist. */
+export const PAYMENT_READY = Boolean(PAYMENT.paypalMe || (PAYMENT.holder && PAYMENT.iban));
 
 /** Karten auf der Seite "Ücretler". Mehrere ids = Umschalter in einer Karte. */
 export const PRICING_CARDS: { ids: PlanId[]; featured: boolean }[] = [

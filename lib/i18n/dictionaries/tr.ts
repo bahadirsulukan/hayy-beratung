@@ -547,6 +547,39 @@ export const tr = {
     message: "Merhaba, {date} saat {time} için {format} görüşme randevusu almak istiyorum.",
   },
 
+  payment: {
+    metaTitle: "Ödeme | HAYY Beratung",
+    metaDescription: "Seans ücretinizi PayPal, banka havalesi veya nakit olarak ödeyebilirsiniz.",
+    title: "Ödeme",
+    intro: "Seans ücretinizi aşağıdaki yöntemlerden biriyle ödeyebilirsiniz. Dilerseniz ödemeyi seans sonunda nakit olarak da yapabilirsiniz.",
+    amount: "Ödenecek tutar",
+    chooseAmount: "Görüşme türü",
+    reference: "Açıklama",
+    purposeDefault: "Seans ücreti",
+    qrHint: "Telefonunuzun kamerasıyla veya banka uygulamanızla tarayın",
+    notConfigured: "Bu ödeme yöntemi yakında eklenecektir.",
+    paypal: {
+      title: "PayPal",
+      text: "QR kodu telefonunuzun kamerasıyla tarayın veya butona dokunun. Tutar otomatik olarak girilir.",
+      button: "PayPal ile öde",
+    },
+    bank: {
+      title: "Banka havalesi",
+      text: "Banka uygulamanızda \"QR kod ile havale\" (GiroCode) seçeneğiyle tarayın; alıcı, IBAN, tutar ve açıklama otomatik doldurulur. Bilgileri elle de girebilirsiniz.",
+      holder: "Alıcı",
+      iban: "IBAN",
+      bic: "BIC",
+      bank: "Banka",
+      copy: "Kopyala",
+      copied: "Kopyalandı",
+    },
+    cash: {
+      title: "Nakit",
+      text: "Seans ücretini görüşmenin sonunda nakit olarak da ödeyebilirsiniz.",
+    },
+    link: "Online ödeme",
+  },
+
   booking: {
     steps: ["Hizmet", "Tarih", "Bilgiler"],
     serviceLegend: "Hangi konuda destek istiyorsunuz?",

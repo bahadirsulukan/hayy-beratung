@@ -555,6 +555,39 @@ export const de: Dict = {
     message: "Hallo, ich möchte gern einen Termin ({format}) am {date} um {time} Uhr vereinbaren.",
   },
 
+  payment: {
+    metaTitle: "Zahlung | HAYY Beratung",
+    metaDescription: "Zahlen Sie Ihr Honorar per PayPal, Überweisung oder bar.",
+    title: "Zahlung",
+    intro: "Sie können das Honorar auf einem der folgenden Wege bezahlen. Auf Wunsch auch bar am Ende der Sitzung.",
+    amount: "Zu zahlender Betrag",
+    chooseAmount: "Art des Gesprächs",
+    reference: "Verwendungszweck",
+    purposeDefault: "Honorar Beratung",
+    qrHint: "Mit der Handykamera oder Ihrer Banking-App scannen",
+    notConfigured: "Diese Zahlungsart wird in Kürze ergänzt.",
+    paypal: {
+      title: "PayPal",
+      text: "Scannen Sie den QR-Code mit der Handykamera oder tippen Sie auf den Button. Der Betrag ist bereits eingetragen.",
+      button: "Mit PayPal bezahlen",
+    },
+    bank: {
+      title: "Überweisung",
+      text: "Scannen Sie den GiroCode in Ihrer Banking-App (\"Überweisung per QR-Code\"); Empfänger, IBAN, Betrag und Verwendungszweck werden automatisch übernommen. Sie können die Daten auch von Hand eingeben.",
+      holder: "Empfänger",
+      iban: "IBAN",
+      bic: "BIC",
+      bank: "Bank",
+      copy: "Kopieren",
+      copied: "Kopiert",
+    },
+    cash: {
+      title: "Bar",
+      text: "Sie können das Honorar auch am Ende der Sitzung bar bezahlen.",
+    },
+    link: "Online bezahlen",
+  },
+
   booking: {
     steps: ["Bereich", "Termin", "Angaben"],
     serviceLegend: "Wobei wünschen Sie Unterstützung?",

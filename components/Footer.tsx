@@ -3,7 +3,6 @@ import Link from "next/link";
 import {
   Phone,
   EnvelopeSimple,
-  InstagramLogo,
   Clock,
   MapPin,
   NavigationArrow,
@@ -12,6 +11,7 @@ import {
 import {
   BRAND,
   EMERGENCY_NUMBERS,
+  PAYMENT_READY,
   LOCATIONS,
   OPENING_TIME,
   ROUTES,
@@ -117,9 +117,9 @@ export default function Footer({ lang }: { lang: Locale }) {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label={`Instagram ${BRAND.instagramHandle}`}
-                className="flex h-10 w-10 items-center justify-center rounded-full border border-ink/12 text-hayy-blue transition-colors hover:border-hayy-blue/50 hover:bg-sky-mist/50"
+                className="flex h-10 w-10 items-center justify-center rounded-xl transition-transform hover:scale-105"
               >
-                <InstagramLogo size={19} aria-hidden />
+                <InstagramBrandIcon />
               </a>
             </div>
             <p className="flex items-center gap-2 text-[14px] text-muted">
@@ -224,6 +224,14 @@ export default function Footer({ lang }: { lang: Locale }) {
           </p>
 
           <nav className="flex justify-center gap-6 lg:justify-end" aria-label={d.common.legal}>
+            {PAYMENT_READY && (
+              <Link
+                href={localizedHref(lang, ROUTES.payment)}
+                className="transition-colors hover:text-hayy-blue"
+              >
+                {d.payment.link}
+              </Link>
+            )}
             <Link
               href={localizedHref(lang, ROUTES.impressum)}
               className="transition-colors hover:text-hayy-blue"
@@ -240,5 +248,29 @@ export default function Footer({ lang }: { lang: Locale }) {
         </div>
       </div>
     </footer>
+  );
+}
+
+/**
+ * Instagram-Logo in den Markenfarben (Farbverlauf, weiße Kamera),
+ * wie es Instagram für Verlinkungen vorgibt.
+ */
+function InstagramBrandIcon() {
+  return (
+    <svg viewBox="0 0 48 48" width="40" height="40" aria-hidden>
+      <defs>
+        <radialGradient id="ig-grad" cx="0.3" cy="1.07" r="1.3">
+          <stop offset="0" stopColor="#fdf497" />
+          <stop offset="0.05" stopColor="#fdf497" />
+          <stop offset="0.45" stopColor="#fd5949" />
+          <stop offset="0.6" stopColor="#d6249f" />
+          <stop offset="0.9" stopColor="#285AEB" />
+        </radialGradient>
+      </defs>
+      <rect width="48" height="48" rx="12" fill="url(#ig-grad)" />
+      <rect x="11" y="11" width="26" height="26" rx="8" fill="none" stroke="#fff" strokeWidth="3" />
+      <circle cx="24" cy="24" r="6.2" fill="none" stroke="#fff" strokeWidth="3" />
+      <circle cx="31.4" cy="16.6" r="1.9" fill="#fff" />
+    </svg>
   );
 }
