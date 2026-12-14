@@ -1,5 +1,6 @@
 import { BRAND, LOCATION_BY_KEY } from "@/lib/content";
 import { formatWhen, type Appointment, type ClientRequest, KIND_LABELS } from "@/lib/admin";
+import { getDictionary } from "@/lib/i18n";
 
 /**
  * Benachrichtigungen per E-Mail (Resend) und WhatsApp (Meta Cloud API).
@@ -192,39 +193,91 @@ const COPY: Record<Lang, Record<AppointmentEvent, { subject: string; lines: stri
   },
 };
 
-const LABELS: Record<Lang, { hello: string; when: string; where: string; duration: string; minutes: string; regards: string; book: string }> = {
-  tr: { hello: "Sayın", when: "Tarih", where: "Yer", duration: "Süre", minutes: "dakika", regards: "Saygılarımızla", book: "Randevu talep et" },
-  de: { hello: "Guten Tag", when: "Termin", where: "Ort", duration: "Dauer", minutes: "Minuten", regards: "Herzliche Grüße", book: "Termin anfragen" },
-  en: { hello: "Dear", when: "Date", where: "Place", duration: "Length", minutes: "minutes", regards: "Best regards", book: "Request an appointment" },
+const LABELS: Record<Lang, { hello: string; service: string; when: string; where: string; duration: string; minutes: string; regards: string; book: string }> = {
+  tr: { hello: "Sayın", service: "Danışmanlık alanı", when: "Tarih", where: "Yer", duration: "Süre", minutes: "dakika", regards: "Saygılarımızla", book: "Randevu talep et" },
+  de: { hello: "Guten Tag", service: "Beratungsbereich", when: "Termin", where: "Ort", duration: "Dauer", minutes: "Minuten", regards: "Herzliche Grüße", book: "Termin anfragen" },
+  en: { hello: "Dear", service: "Area of counselling", when: "Date", where: "Place", duration: "Length", minutes: "minutes", regards: "Best regards", book: "Request an appointment" },
 };
 
-/** Schlichtes, mailclient-taugliches HTML: Tabellen-Layout, Inline-Styles. */
-function layout(greeting: string, paragraphs: string[], details: [string, string][], footer: string, cta?: { href: string; label: string }) {
+/** Name in Absender, Gruß und Fußzeile der E-Mails. */
+const SENDER = "Hayy Beratung";
+
+/**
+ * Bilder in E-Mails brauchen eine öffentliche Adresse. Lokal zeigt SITE_URL
+ * auf localhost, das kann kein Mailprogramm laden: dann die Live-Seite nehmen.
+ */
+const assetBase = () => (siteUrl().includes("localhost") ? "https://www.hayyberatung.de" : siteUrl());
+
+// Farben der Website (app/globals.css), hier als feste Werte für Mailprogramme.
+const C = {
+  blue: "#2f6da2",
+  blueDeep: "#21527d",
+  ink: "#2b3440",
+  body: "#4a5261",
+  muted: "#8a909c",
+  cream: "#faf7f2",
+  sand: "#f4efe8",
+  line: "#e8e1d6",
+};
+const SERIF = "Georgia,'Times New Roman',serif";
+const SANS = "Helvetica,Arial,sans-serif";
+
+/**
+ * Mailclient-taugliches HTML im Stil der Website: Tabellen-Layout,
+ * Inline-Styles, Logo als PNG (SVG zeigt Gmail nicht an).
+ */
+export function layout(
+  greeting: string,
+  paragraphs: string[],
+  details: [string, string][],
+  footer: string,
+  cta?: { href: string; label: string },
+) {
+  const site = siteUrl();
   const p = paragraphs
-    .map((t) => `<p style="margin:0 0 14px;font-size:15px;line-height:1.6;color:#3d4451">${esc(t)}</p>`)
+    .map((t) => `<p style="margin:0 0 14px;font-family:${SANS};font-size:15px;line-height:1.65;color:${C.body}">${esc(t)}</p>`)
     .join("");
   const rows = details
     .map(
-      ([k, v]) =>
-        `<tr><td style="padding:6px 16px 6px 0;font-size:14px;color:#7a8190;vertical-align:top">${esc(k)}</td><td style="padding:6px 0;font-size:14px;color:#2b3440;font-weight:600">${esc(v)}</td></tr>`,
+      ([k, v], i) =>
+        `<tr><td style="padding:10px 16px 10px 0;font-family:${SANS};font-size:13.5px;color:${C.muted};vertical-align:top;white-space:nowrap;${i ? `border-top:1px solid ${C.line};` : ""}">${esc(k)}</td><td style="padding:10px 0;font-family:${SANS};font-size:14.5px;line-height:1.5;color:${C.ink};font-weight:600;${i ? `border-top:1px solid ${C.line};` : ""}">${esc(v)}</td></tr>`,
     )
     .join("");
-  const button = cta
-    ? `<p style="margin:22px 0 0"><a href="${esc(cta.href)}" style="display:inline-block;background:#2f6da2;color:#fff;text-decoration:none;font-size:14px;font-weight:600;padding:12px 22px;border-radius:999px">${esc(cta.label)}</a></p>`
+  const box = rows
+    ? `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:10px 0 4px;background:${C.sand};border-radius:14px"><tr><td style="padding:8px 20px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0">${rows}</table></td></tr></table>`
     : "";
-  return `<!doctype html><html><body style="margin:0;background:#faf7f2;font-family:Helvetica,Arial,sans-serif">
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td align="center" style="padding:32px 16px">
-<table role="presentation" width="560" cellpadding="0" cellspacing="0" style="max-width:560px;background:#fff;border-radius:18px;padding:32px">
-<tr><td>
-<p style="margin:0 0 22px;font-size:13px;letter-spacing:.12em;color:#2f6da2;font-weight:700">HAYY BERATUNG</p>
-<p style="margin:0 0 16px;font-size:16px;color:#2b3440">${esc(greeting)}</p>
+  const button = cta
+    ? `<table role="presentation" cellpadding="0" cellspacing="0" style="margin:26px 0 0"><tr><td style="background:${C.blue};border-radius:999px"><a href="${esc(cta.href)}" style="display:inline-block;padding:13px 26px;font-family:${SANS};font-size:14.5px;font-weight:600;color:#ffffff;text-decoration:none">${esc(cta.label)}</a></td></tr></table>`
+    : "";
+  const signature = esc(footer).replace(/\n/g, "<br>");
+
+  return `<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light only"><meta name="supported-color-schemes" content="light"></head>
+<body style="margin:0;padding:0;background:${C.cream}">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:${C.cream}"><tr><td align="center" style="padding:32px 14px 40px">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:560px">
+<tr><td style="background:#ffffff;border-radius:22px;border:1px solid ${C.line}">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+<tr><td align="center" style="padding:30px 36px 24px;border-bottom:1px solid ${C.line}"><a href="${esc(site)}" style="text-decoration:none"><img src="${assetBase()}/images/email/logo.png" width="140" alt="${SENDER}" style="display:block;border:0;width:140px;height:auto"></a></td></tr>
+<tr><td style="padding:32px 36px 36px">
+<p style="margin:0 0 18px;font-family:${SERIF};font-size:24px;line-height:1.3;color:${C.ink}">${esc(greeting)}</p>
 ${p}
-${rows ? `<table role="presentation" cellpadding="0" cellspacing="0" style="margin:8px 0 6px;border-top:1px solid #ece7df;padding-top:10px">${rows}</table>` : ""}
+${box}
 ${button}
-<p style="margin:26px 0 0;font-size:14px;line-height:1.6;color:#3d4451">${esc(footer).replace(/\n/g, "<br>")}</p>
+<p style="margin:30px 0 0;padding-top:22px;border-top:1px solid ${C.line};font-family:${SERIF};font-size:17px;line-height:1.5;color:${C.ink}">${signature}</p>
 </td></tr></table>
-<p style="margin:16px 0 0;font-size:12px;color:#9aa0ab">${esc(BRAND.legalName)} · ${esc(BRAND.phone)} · ${esc(BRAND.email)}</p>
+</td></tr>
+<tr><td align="center" style="padding:24px 10px 0;font-family:${SANS};font-size:12.5px;line-height:1.7;color:${C.muted}">
+${esc(BRAND.legalName)}<br>
+<a href="${BRAND.phoneHref}" style="color:${C.muted};text-decoration:none">${esc(BRAND.phone)}</a> &middot; <a href="mailto:${BRAND.email}" style="color:${C.blue};text-decoration:none">${esc(BRAND.email)}</a> &middot; <a href="${esc(site)}" style="color:${C.blue};text-decoration:none">hayyberatung.de</a>
+</td></tr>
+</table>
 </td></tr></table></body></html>`;
+}
+
+/** Beratungsbereich in der Sprache der E-Mail, sonst die gespeicherte Kennung. */
+function serviceName(id: string, lang: Lang): string {
+  const items = getDictionary(lang).services.items as Record<string, { title: string }>;
+  return items[id]?.title ?? id;
 }
 
 // ── Öffentliche Funktionen ───────────────────────────────────────────────────
@@ -237,15 +290,16 @@ export async function notifyClient(a: Appointment, event: AppointmentEvent) {
   const when = formatWhen(a.requested_date, a.requested_time, lang);
   const where = place(a, lang);
   const greeting = `${l.hello} ${a.client_name},`;
-  const footer = `${l.regards}\nHAYY Beratung`;
+  const footer = `${l.regards}\n${SENDER}`;
   const cta =
     event === "rejected" || event === "cancelled"
       ? { href: `${siteUrl()}/${lang}/randevu`, label: l.book }
       : undefined;
 
   const duration = `${a.session_minutes ?? 50} ${l.minutes}`;
-  const html = layout(greeting, c.lines, [[l.when, when], [l.duration, duration], [l.where, where]], footer, cta);
-  const text = [greeting, "", ...c.lines, "", `${l.when}: ${when}`, `${l.duration}: ${duration}`, `${l.where}: ${where}`, "", footer].join("\n");
+  const service = serviceName(a.service_type, lang);
+  const html = layout(greeting, c.lines, [[l.service, service], [l.when, when], [l.duration, duration], [l.where, where]], footer, cta);
+  const text = [greeting, "", ...c.lines, "", `${l.service}: ${service}`, `${l.when}: ${when}`, `${l.duration}: ${duration}`, `${l.where}: ${where}`, "", footer].join("\n");
 
   await Promise.all([
     sendEmail(a.email, c.subject, html, text),
@@ -261,6 +315,7 @@ export async function notifyCounselorAppointment(a: Appointment) {
   const subject = `Yeni randevu talebi: ${a.client_name}, ${when}`;
   const details: [string, string][] = [
     ["Danışan", a.client_name],
+    ["Alan", serviceName(a.service_type, "tr")],
     ["Tarih", when],
     ["Süre", `${a.session_minutes ?? 50} dakika${(a.session_minutes ?? 50) > 50 ? " (ilk görüşme)" : ""}`],
     ["Yer", place(a, "tr")],
@@ -268,7 +323,7 @@ export async function notifyCounselorAppointment(a: Appointment) {
     ["E-posta", a.email],
     ...(a.notes ? ([["Not", a.notes]] as [string, string][]) : []),
   ];
-  const html = layout("Yeni bir randevu talebi var.", ["Onaylamak veya reddetmek için yönetim panelini açın."], details, "HAYY Beratung", {
+  const html = layout("Yeni bir randevu talebi var.", ["Onaylamak veya reddetmek için yönetim panelini açın."], details, SENDER, {
     href: `${siteUrl()}/admin`,
     label: "Yönetim panelini aç",
   });
@@ -289,7 +344,7 @@ export async function notifyRequest(r: Pick<ClientRequest, "kind" | "name" | "em
       ["E-posta", r.email],
       ...(r.phone ? ([["Telefon", r.phone]] as [string, string][]) : []),
     ];
-    const html = layout(`${KIND_LABELS[r.kind]} geldi.`, [r.message], details, "HAYY Beratung", {
+    const html = layout(`${KIND_LABELS[r.kind]} geldi.`, [r.message], details, SENDER, {
       href: `${siteUrl()}/admin`,
       label: "Yönetim panelini aç",
     });
@@ -303,7 +358,7 @@ export async function notifyRequest(r: Pick<ClientRequest, "kind" | "name" | "em
   }[lang];
   const l = LABELS[lang];
   const greeting = `${l.hello} ${r.name},`;
-  const footer = `${l.regards}\nHAYY Beratung`;
+  const footer = `${l.regards}\n${SENDER}`;
   jobs.push(sendEmail(r.email, ack.s, layout(greeting, [ack.t], [], footer), [greeting, "", ack.t, "", footer].join("\n")));
 
   await Promise.all(jobs);
