@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 
 // Tempo: alle Zeiten des Intros werden damit multipliziert (größer = langsamer).
-const PACE = 1.7;
+const PACE = 1.5;
 // Ablauf in ms, passend zu den Keyframes in globals.css.
 const LEAVE_AT = 4000 * PACE;
 const LEAVE_DURATION = 1200;
