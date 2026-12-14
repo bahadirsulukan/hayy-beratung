@@ -1,5 +1,5 @@
 import { BRAND, LOCATION_BY_KEY } from "@/lib/content";
-import { formatWhen, type Appointment, type ClientRequest, KIND_LABELS } from "@/lib/admin";
+import { appointmentAmount, formatWhen, type Appointment, type ClientRequest, KIND_LABELS } from "@/lib/admin";
 import { getDictionary } from "@/lib/i18n";
 
 /**
@@ -193,10 +193,10 @@ const COPY: Record<Lang, Record<AppointmentEvent, { subject: string; lines: stri
   },
 };
 
-const LABELS: Record<Lang, { hello: string; service: string; when: string; where: string; duration: string; minutes: string; regards: string; book: string }> = {
-  tr: { hello: "Sayın", service: "Danışmanlık alanı", when: "Tarih", where: "Yer", duration: "Süre", minutes: "dakika", regards: "Saygılarımızla", book: "Randevu talep et" },
-  de: { hello: "Guten Tag", service: "Beratungsbereich", when: "Termin", where: "Ort", duration: "Dauer", minutes: "Minuten", regards: "Herzliche Grüße", book: "Termin anfragen" },
-  en: { hello: "Dear", service: "Area of counselling", when: "Date", where: "Place", duration: "Length", minutes: "minutes", regards: "Best regards", book: "Request an appointment" },
+const LABELS: Record<Lang, { hello: string; service: string; when: string; where: string; duration: string; minutes: string; price: string; regards: string; book: string }> = {
+  tr: { hello: "Sayın", service: "Danışmanlık alanı", when: "Tarih", where: "Yer", duration: "Süre", minutes: "dakika", price: "Ücret", regards: "Saygılarımızla", book: "Randevu talep et" },
+  de: { hello: "Guten Tag", service: "Beratungsbereich", when: "Termin", where: "Ort", duration: "Dauer", minutes: "Minuten", price: "Honorar", regards: "Herzliche Grüße", book: "Termin anfragen" },
+  en: { hello: "Dear", service: "Area of counselling", when: "Date", where: "Place", duration: "Length", minutes: "minutes", price: "Fee", regards: "Best regards", book: "Request an appointment" },
 };
 
 /** Name in Absender, Gruß und Fußzeile der E-Mails. */
@@ -298,8 +298,9 @@ export async function notifyClient(a: Appointment, event: AppointmentEvent) {
 
   const duration = `${a.session_minutes ?? 50} ${l.minutes}`;
   const service = serviceName(a.service_type, lang);
-  const html = layout(greeting, c.lines, [[l.service, service], [l.when, when], [l.duration, duration], [l.where, where]], footer, cta);
-  const text = [greeting, "", ...c.lines, "", `${l.service}: ${service}`, `${l.when}: ${when}`, `${l.duration}: ${duration}`, `${l.where}: ${where}`, "", footer].join("\n");
+  const price = `${appointmentAmount(a)} €`;
+  const html = layout(greeting, c.lines, [[l.service, service], [l.when, when], [l.duration, duration], [l.price, price], [l.where, where]], footer, cta);
+  const text = [greeting, "", ...c.lines, "", `${l.service}: ${service}`, `${l.when}: ${when}`, `${l.duration}: ${duration}`, `${l.price}: ${price}`, `${l.where}: ${where}`, "", footer].join("\n");
 
   await Promise.all([
     sendEmail(a.email, c.subject, html, text),
@@ -318,6 +319,7 @@ export async function notifyCounselorAppointment(a: Appointment) {
     ["Alan", serviceName(a.service_type, "tr")],
     ["Tarih", when],
     ["Süre", `${a.session_minutes ?? 50} dakika${(a.session_minutes ?? 50) > 50 ? " (ilk görüşme)" : ""}`],
+    ["Ücret", `${appointmentAmount(a)} €`],
     ["Yer", place(a, "tr")],
     ["Telefon", a.phone],
     ["E-posta", a.email],
