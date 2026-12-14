@@ -474,7 +474,7 @@ export const en: Dict = {
       readMore: "Read article",
       back: "All articles",
       more: "More articles",
-      languageNote: "Our articles are published in Turkish.",
+      turkishOnly: "This article is only available in Turkish.",
       topics: {
         ruh: "Mental health",
         iliski: "Family and relationships",

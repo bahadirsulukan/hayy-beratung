@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { ArrowLeft } from "@phosphor-icons/react/dist/ssr";
 import { LOCALES, localizedHref, languageAlternates } from "@/lib/i18n/config";
 import { ROUTES } from "@/lib/content";
-import { formatDate, getPost, getPosts, relatedPosts } from "@/lib/blog";
+import { allSlugs, formatDate, getPost, relatedPosts } from "@/lib/blog";
 import { getDictionary } from "@/lib/i18n";
 import { getLang } from "@/lib/i18n/params";
 import BlogCover from "@/components/blog/BlogCover";
@@ -13,7 +13,7 @@ import Reveal from "@/components/Reveal";
 type Props = { params: Promise<{ lang: string; slug: string }> };
 
 export function generateStaticParams() {
-  return LOCALES.flatMap((lang) => getPosts().map((p) => ({ lang, slug: p.slug })));
+  return LOCALES.flatMap((lang) => allSlugs().map((slug) => ({ lang, slug })));
 }
 
 export const dynamicParams = false;
@@ -21,14 +21,14 @@ export const dynamicParams = false;
 export async function generateMetadata({ params }: Props) {
   const lang = await getLang(params);
   const { slug } = await params;
-  const post = getPost(slug);
+  const post = getPost(slug, lang);
   if (!post) return {};
   const path = `${ROUTES.blog}/${post.slug}`;
+  // Ohne Übersetzung zeigt die Seite den türkischen Text: dann ist die türkische Fassung kanonisch.
   return {
     title: `${post.title} | HAYY Beratung`,
     description: post.excerpt,
-    // Die Artikel sind auf Türkisch: die türkische Fassung ist kanonisch.
-    alternates: { canonical: localizedHref("tr", path), languages: languageAlternates(path) },
+    alternates: { canonical: localizedHref(post.lang, path), languages: languageAlternates(path) },
     openGraph: { type: "article", title: post.title, description: post.excerpt, publishedTime: post.date, locale: lang },
   };
 }
@@ -36,18 +36,18 @@ export async function generateMetadata({ params }: Props) {
 export default async function BlogPostPage({ params }: Props) {
   const lang = await getLang(params);
   const { slug } = await params;
-  const post = getPost(slug);
+  const post = getPost(slug, lang);
   if (!post) notFound();
 
   const d = getDictionary(lang);
   const b = d.pages.blog;
   const blogHref = localizedHref(lang, ROUTES.blog);
   const minutes = b.readingTime.replace("{n}", String(post.minutes));
-  const related = relatedPosts(post);
+  const related = relatedPosts(post, lang);
 
   return (
     <>
-      <article lang="tr" className="px-5 pt-10 pb-16 lg:px-8 lg:pt-14 lg:pb-24">
+      <article lang={post.lang} className="px-5 pt-10 pb-16 lg:px-8 lg:pt-14 lg:pb-24">
         <div className="mx-auto max-w-3xl">
           <Reveal>
             <Link
@@ -67,6 +67,11 @@ export default async function BlogPostPage({ params }: Props) {
               <span>{minutes}</span>
             </p>
             <h1 className="display mt-4 text-4xl text-ink md:text-5xl lg:text-[54px]">{post.title}</h1>
+            {post.lang !== lang && b.turkishOnly && (
+              <p lang={lang} className="mt-5 rounded-2xl bg-sky-mist/50 px-5 py-3 text-[15px] text-ink/75">
+                {b.turkishOnly}
+              </p>
+            )}
           </Reveal>
         </div>
 
@@ -97,7 +102,7 @@ export default async function BlogPostPage({ params }: Props) {
                     </div>
                     <div className="p-6">
                       <p className="text-[13px] font-semibold tracking-wide text-hayy-blue">{b.topics[p.topic]}</p>
-                      <h3 lang="tr" className="display mt-2 text-[22px] leading-snug text-ink transition-colors group-hover:text-hayy-blue">
+                      <h3 lang={p.lang} className="display mt-2 text-[22px] leading-snug text-ink transition-colors group-hover:text-hayy-blue">
                         {p.title}
                       </h3>
                     </div>

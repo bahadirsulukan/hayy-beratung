@@ -472,7 +472,7 @@ export const tr = {
       readMore: "Yazıyı oku",
       back: "Tüm yazılar",
       more: "Diğer yazılar",
-      languageNote: "",
+      turkishOnly: "",
       topics: {
         ruh: "Ruh Sağlığı",
         iliski: "Aile ve İlişki",

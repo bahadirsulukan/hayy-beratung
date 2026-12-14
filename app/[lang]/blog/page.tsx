@@ -20,13 +20,12 @@ export default async function BlogPage({ params }: Props) {
   const lang = await getLang(params);
   const d = getDictionary(lang);
   const b = d.pages.blog;
-  const posts = getPosts();
+  const posts = getPosts(lang);
   const dates = Object.fromEntries(posts.map((p) => [p.slug, formatDate(p.date, lang)]));
-  const intro = b.languageNote ? `${b.intro} ${b.languageNote}` : b.intro;
 
   return (
     <>
-      <PageHeader title={b.title} intro={intro} />
+      <PageHeader title={b.title} intro={b.intro} />
 
       <section className="px-5 py-12 lg:px-8 lg:py-16">
         <div className="mx-auto max-w-7xl">

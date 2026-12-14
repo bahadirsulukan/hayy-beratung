@@ -479,7 +479,7 @@ export const de: Dict = {
       readMore: "Artikel lesen",
       back: "Alle Artikel",
       more: "Weitere Artikel",
-      languageNote: "Unsere Artikel erscheinen auf Türkisch.",
+      turkishOnly: "Dieser Artikel ist nur auf Türkisch verfügbar.",
       topics: {
         ruh: "Seelische Gesundheit",
         iliski: "Familie und Beziehung",

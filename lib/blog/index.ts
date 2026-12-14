@@ -1,11 +1,16 @@
 import fs from "fs";
+import type { Locale } from "@/lib/i18n/config";
 import path from "path";
 import data from "./posts.json";
+import de from "./posts.de.json";
+import en from "./posts.en.json";
 
 /**
  * Blogartikel, übernommen von der alten WordPress-Seite (2024/2025).
  * Inhalt liegt als bereinigtes HTML vor (nur p, h2, h3, ul, ol, li,
- * blockquote, strong, em, a, br) und ist auf Türkisch.
+ * blockquote, strong, em, a, br) und ist auf Türkisch. Deutsche und
+ * englische Fassungen liegen in posts.de.json / posts.en.json; Artikel
+ * fremder Autoren (Gedichte, Zitate) bleiben nur auf Türkisch.
  */
 export type BlogTopic = "ruh" | "iliski" | "ergen" | "kisilik" | "anlam";
 
@@ -19,7 +24,12 @@ export type BlogPost = {
   topic: BlogTopic;
   /** Titelbild unter public/images/blog/<slug>.webp, falls vorhanden. */
   image: string | null;
+  /** Sprache des Inhalts: die Seitensprache oder "tr" als Rückfall. */
+  lang: Locale;
 };
+
+type Translation = { title: string; excerpt: string; html: string };
+const TRANSLATIONS: Record<string, Record<string, Translation>> = { de, en };
 
 const TOPICS: Record<string, BlogTopic> = {
   "narsistin-tepkisi": "ruh",
@@ -55,21 +65,42 @@ function coverFor(slug: string): string | null {
   return null;
 }
 
-const POSTS: BlogPost[] = (data as Omit<BlogPost, "topic" | "image">[])
-  .map((p) => ({ ...p, topic: TOPICS[p.slug] ?? "ruh", image: coverFor(p.slug) }))
+const POSTS: BlogPost[] = (data as Omit<BlogPost, "topic" | "image" | "lang">[])
+  .map((p) => ({ ...p, topic: TOPICS[p.slug] ?? "ruh", image: coverFor(p.slug), lang: "tr" as Locale }))
   .sort((a, b) => (a.date < b.date ? 1 : -1));
 
-export function getPosts(): BlogPost[] {
-  return POSTS;
+function readingMinutes(html: string): number {
+  const words = html.replace(/<[^>]+>/g, " ").split(/\s+/).filter(Boolean).length;
+  return Math.max(1, Math.round(words / 200));
 }
 
-export function getPost(slug: string): BlogPost | undefined {
-  return POSTS.find((p) => p.slug === slug);
+function localize(post: BlogPost, lang: Locale): BlogPost | null {
+  if (lang === "tr") return post;
+  const t = TRANSLATIONS[lang]?.[post.slug];
+  if (!t) return null;
+  return { ...post, ...t, minutes: readingMinutes(t.html), lang };
+}
+
+/** Alle Slugs (für statische Pfade), unabhängig von der Sprache. */
+export function allSlugs(): string[] {
+  return POSTS.map((p) => p.slug);
+}
+
+/** Artikel in der Seitensprache; ohne Übersetzung erscheinen sie dort nicht. */
+export function getPosts(lang: Locale): BlogPost[] {
+  return POSTS.map((p) => localize(p, lang)).filter((p): p is BlogPost => p !== null);
+}
+
+/** Ein Artikel in der Seitensprache, sonst die türkische Fassung. */
+export function getPost(slug: string, lang: Locale): BlogPost | undefined {
+  const post = POSTS.find((p) => p.slug === slug);
+  if (!post) return undefined;
+  return localize(post, lang) ?? post;
 }
 
 /** Bis zu `count` weitere Artikel, bevorzugt aus demselben Thema. */
-export function relatedPosts(post: BlogPost, count = 3): BlogPost[] {
-  const others = POSTS.filter((p) => p.slug !== post.slug);
+export function relatedPosts(post: BlogPost, lang: Locale, count = 3): BlogPost[] {
+  const others = getPosts(lang).filter((p) => p.slug !== post.slug);
   const same = others.filter((p) => p.topic === post.topic);
   const rest = others.filter((p) => p.topic !== post.topic);
   return [...same, ...rest].slice(0, count);
