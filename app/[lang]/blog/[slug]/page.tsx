@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft } from "@phosphor-icons/react/dist/ssr";
-import { LOCALES, localizedHref, languageAlternates } from "@/lib/i18n/config";
+import { LOCALES, localizedHref } from "@/lib/i18n/config";
 import { ROUTES } from "@/lib/content";
 import { allSlugs, formatDate, getPost, relatedPosts } from "@/lib/blog";
 import { getDictionary } from "@/lib/i18n";
@@ -28,7 +28,13 @@ export async function generateMetadata({ params }: Props) {
   return {
     title: `${post.title} | HAYY Beratung`,
     description: post.excerpt,
-    alternates: { canonical: localizedHref(post.lang, path), languages: languageAlternates(path) },
+    alternates: {
+      canonical: localizedHref(post.lang, path),
+      // Nur Sprachen, in denen der Artikel wirklich übersetzt ist (wie in der Sitemap).
+      languages: Object.fromEntries(
+        LOCALES.filter((l) => getPost(slug, l)?.lang === l).map((l) => [l, localizedHref(l, path)]),
+      ),
+    },
     openGraph: { type: "article", title: post.title, description: post.excerpt, publishedTime: post.date, locale: lang },
   };
 }

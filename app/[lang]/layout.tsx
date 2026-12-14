@@ -7,6 +7,7 @@ import CookieConsent from "@/components/CookieConsent";
 import { LOCALES, languageAlternates, localizedHref } from "@/lib/i18n/config";
 import { getDictionary } from "@/lib/i18n";
 import { getLang } from "@/lib/i18n/params";
+import { SITE_ORIGIN } from "@/lib/content";
 
 const garamond = EB_Garamond({
   variable: "--font-eb-garamond",
@@ -36,7 +37,7 @@ export async function generateMetadata({ params }: Omit<Props, "children">): Pro
   const lang = await getLang(params);
   const d = getDictionary(lang);
   return {
-    metadataBase: new URL("https://hayyberatung.de"),
+    metadataBase: new URL(SITE_ORIGIN),
     title: d.meta.title,
     description: d.meta.description,
     alternates: {

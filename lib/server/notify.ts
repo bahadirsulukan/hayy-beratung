@@ -1,4 +1,4 @@
-import { BRAND, LOCATION_BY_KEY } from "@/lib/content";
+import { BRAND, LOCATION_BY_KEY, SITE_ORIGIN } from "@/lib/content";
 import { appointmentAmount, formatWhen, type Appointment, type ClientRequest, KIND_LABELS } from "@/lib/admin";
 import { getDictionary } from "@/lib/i18n";
 
@@ -14,7 +14,7 @@ import { getDictionary } from "@/lib/i18n";
 // Bei jedem Versand frisch lesen, nicht beim Laden des Moduls: sonst bleibt
 // nach einer Änderung an .env.local der alte Wert hängen.
 const isDryRun = () => process.env.NOTIFICATIONS_DRY_RUN !== "false";
-const siteUrl = () => (process.env.SITE_URL ?? "https://hayyberatung.de").replace(/\/$/, "");
+const siteUrl = () => (process.env.SITE_URL ?? SITE_ORIGIN).replace(/\/$/, "");
 
 type Lang = "tr" | "de" | "en";
 const asLang = (l: string): Lang => (l === "de" || l === "en" ? l : "tr");
@@ -206,7 +206,7 @@ const SENDER = "Hayy Beratung";
  * Bilder in E-Mails brauchen eine öffentliche Adresse. Lokal zeigt SITE_URL
  * auf localhost, das kann kein Mailprogramm laden: dann die Live-Seite nehmen.
  */
-const assetBase = () => (siteUrl().includes("localhost") ? "https://www.hayyberatung.de" : siteUrl());
+const assetBase = () => (siteUrl().includes("localhost") ? SITE_ORIGIN : siteUrl());
 
 // Farben der Website (app/globals.css), hier als feste Werte für Mailprogramme.
 const C = {

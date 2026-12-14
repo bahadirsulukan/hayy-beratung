@@ -1,6 +1,9 @@
 // Sprachunabhängige Daten: Kontakt, Orte, Bilder, Preise, Layout.
 // Alle sichtbaren Texte liegen in lib/i18n/dictionaries/*.ts.
 
+/** Kanonische Adresse der Website. hayyberatung.de ohne www leitet hierher um. */
+export const SITE_ORIGIN = "https://www.hayyberatung.de";
+
 export const BRAND = {
   name: "HAYY Beratung",
   legalName: "HAYY Psikolojik Danışmanlık",
