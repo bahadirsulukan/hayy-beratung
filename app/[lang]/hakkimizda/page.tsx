@@ -100,10 +100,7 @@ export default async function AboutPage({ params }: Props) {
               />
             </div>
             <div>
-              <p className="text-[13px] font-semibold tracking-[0.14em] text-muted uppercase">
-                {a.pedagogue.label}
-              </p>
-              <h2 className="display mt-2 text-2xl text-ink md:text-[28px]">{a.pedagogue.name}</h2>
+              <h2 className="display text-2xl text-ink md:text-[28px]">{a.pedagogue.name}</h2>
               <p className="mt-1.5 text-[15.5px] text-hayy-blue">{a.pedagogue.role}</p>
             </div>
           </Reveal>

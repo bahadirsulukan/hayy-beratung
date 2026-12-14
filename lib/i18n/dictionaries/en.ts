@@ -420,7 +420,6 @@ export const en: Dict = {
       "He completed a bachelor's degree in psychology at International Vision University and is currently studying for a master's degree in clinical psychology. In 2001 he graduated from the Faculty of Political Sciences at Istanbul University, and later completed an MBA at the Universitat Autònoma de Barcelona in Spain. He spent many years in management roles at multicultural companies and has lived in several countries. Throughout his career he has taken part in a wide range of professional training courses, seminars and conferences. He has lived in Frankfurt since 2013.",
 
     pedagogue: {
-      label: "From our team",
       name: "Melek Atmaca Çakmak, M.A.",
       role: "Pedagogue · Counsellor for children, young people and families",
       photoAlt: "Melek Atmaca Çakmak, pedagogue",
