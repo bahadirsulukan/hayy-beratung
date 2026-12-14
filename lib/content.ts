@@ -127,6 +127,12 @@ export const FOUNDER = {
   photoPosition: "50% 22%",
 };
 
+/** Pädagogin, als kleiner eigener Abschnitt auf "Hakkımızda" (keine Kooperationsrubrik). */
+export const PEDAGOGUE = {
+  photo: "/images/team/melek-atmaca-cakmak-portrait.jpg",
+  photoPosition: "50% 28%",
+};
+
 export type PlanId = "standart" | "ilk75" | "ilk100" | "online";
 
 /**

@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { Check } from "@phosphor-icons/react/dist/ssr";
-import { FOUNDER, ROUTES } from "@/lib/content";
+import { FOUNDER, PEDAGOGUE, ROUTES } from "@/lib/content";
 import { getDictionary } from "@/lib/i18n";
 import { getLang } from "@/lib/i18n/params";
 import { pageMetadata } from "@/lib/i18n/metadata";
@@ -79,6 +79,34 @@ export default async function AboutPage({ params }: Props) {
               </p>
             </Reveal>
           </div>
+        </div>
+      </section>
+
+      {/* Pädagogin: kleiner, eigenständiger Abschnitt. */}
+      <section className="border-t border-ink/8 px-5 py-12 lg:px-8 lg:py-16">
+        <div className="mx-auto max-w-6xl">
+          <Reveal
+            as="article"
+            className="flex flex-col items-center gap-6 text-center sm:flex-row sm:text-left"
+          >
+            <div className="relative size-28 shrink-0 overflow-hidden rounded-full bg-warm-sand lg:size-32">
+              <Image
+                src={PEDAGOGUE.photo}
+                alt={a.pedagogue.photoAlt}
+                fill
+                sizes="128px"
+                className="object-cover"
+                style={{ objectPosition: PEDAGOGUE.photoPosition }}
+              />
+            </div>
+            <div>
+              <p className="text-[13px] font-semibold tracking-[0.14em] text-muted uppercase">
+                {a.pedagogue.label}
+              </p>
+              <h2 className="display mt-2 text-2xl text-ink md:text-[28px]">{a.pedagogue.name}</h2>
+              <p className="mt-1.5 text-[15.5px] text-hayy-blue">{a.pedagogue.role}</p>
+            </div>
+          </Reveal>
         </div>
       </section>
 

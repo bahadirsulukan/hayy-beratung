@@ -417,6 +417,12 @@ export const tr = {
     founderBio:
       "International Vision Üniversitesi'nde Psikoloji lisans eğitimini tamamlamış olup Klinik Psikoloji alanında yüksek lisans eğitimine devam etmektedir. 2001 yılında İstanbul Üniversitesi Siyasal Bilgiler Fakültesi'nde lisans eğitimini, İspanya'da Universitat Autònoma de Barcelona'da ise yüksek lisans (MBA) eğitimini tamamlamıştır. Uzun yıllar çok kültürlü şirketlerde yöneticilik yapmış ve farklı ülkelerde yaşamıştır. Meslek hayatı boyunca çeşitli mesleki eğitimlere, seminerlere ve konferanslara katılmıştır. 2013 yılından beri Frankfurt'ta yaşamaktadır.",
 
+    pedagogue: {
+      label: "Ekibimizden",
+      name: "Uzm. Pedagog Melek Atmaca Çakmak",
+      role: "Pedagog · Çocuk, Genç ve Aile Danışmanı",
+      photoAlt: "Melek Atmaca Çakmak, uzman pedagog",
+    },
     partnersHeading: "Üyelik ve kurumsal iş birlikleri",
     partners: [
       {

@@ -424,6 +424,12 @@ export const de: Dict = {
     founderBio:
       "Er hat ein Bachelorstudium der Psychologie an der International Vision University abgeschlossen und absolviert derzeit ein Masterstudium in Klinischer Psychologie. 2001 schloss er sein Studium an der Fakultät für Politikwissenschaften der Universität Istanbul ab, später einen MBA an der Universitat Autònoma de Barcelona in Spanien. Viele Jahre war er Führungskraft in multikulturellen Unternehmen und hat in verschiedenen Ländern gelebt. Während seines Berufslebens hat er an zahlreichen Fortbildungen, Seminaren und Konferenzen teilgenommen. Seit 2013 lebt er in Frankfurt.",
 
+    pedagogue: {
+      label: "Aus unserem Team",
+      name: "Melek Atmaca Çakmak, M.A.",
+      role: "Pädagogin · Beraterin für Kinder, Jugendliche und Familien",
+      photoAlt: "Melek Atmaca Çakmak, Pädagogin",
+    },
     partnersHeading: "Mitgliedschaften und Kooperationen",
     partners: [
       {
