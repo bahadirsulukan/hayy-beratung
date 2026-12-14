@@ -27,6 +27,7 @@ export const en: Dict = {
     services: "Areas of counselling",
     process: "Process",
     about: "About us",
+    blog: "Blog",
     contact: "Contact",
     pricing: "Fees",
   },
@@ -462,6 +463,26 @@ export const en: Dict = {
   },
 
   pages: {
+    blog: {
+      metaTitle: "Blog | HAYY Beratung",
+      metaDescription:
+        "Articles in Turkish on mental health, marriage and family, adolescence, personality and meaning. HAYY Beratung, psychological counselling in Turkish.",
+      title: "Blog",
+      intro: "Our articles on mental health, relationships, family and meaning in life.",
+      all: "All",
+      readingTime: "{n} min read",
+      readMore: "Read article",
+      back: "All articles",
+      more: "More articles",
+      languageNote: "Our articles are published in Turkish.",
+      topics: {
+        ruh: "Mental health",
+        iliski: "Family and relationships",
+        ergen: "Children and teens",
+        kisilik: "Personality",
+        anlam: "Meaning and values",
+      },
+    },
     services: {
       metaTitle: "Areas of counselling | HAYY Beratung",
       metaDescription:

@@ -22,6 +22,7 @@ export const tr = {
     services: "Danışmanlık Alanları",
     process: "Süreç",
     about: "Hakkımızda",
+    blog: "Blog",
     contact: "İletişim",
     pricing: "Ücretler",
   },
@@ -460,6 +461,26 @@ export const tr = {
   },
 
   pages: {
+    blog: {
+      metaTitle: "Blog | HAYY Beratung",
+      metaDescription:
+        "Ruh sağlığı, evlilik ve aile, ergenlik, kişilik ve anlam üzerine Türkçe yazılar. HAYY Beratung, Almanya'da Türkçe psikolojik danışmanlık.",
+      title: "Blog",
+      intro: "Ruh sağlığı, ilişkiler, aile ve hayatın anlamı üzerine yazılarımız.",
+      all: "Tümü",
+      readingTime: "{n} dk okuma",
+      readMore: "Yazıyı oku",
+      back: "Tüm yazılar",
+      more: "Diğer yazılar",
+      languageNote: "",
+      topics: {
+        ruh: "Ruh Sağlığı",
+        iliski: "Aile ve İlişki",
+        ergen: "Çocuk ve Ergen",
+        kisilik: "Kişilik",
+        anlam: "Anlam ve Değerler",
+      },
+    },
     services: {
       metaTitle: "Danışmanlık Alanları | HAYY Beratung",
       metaDescription:

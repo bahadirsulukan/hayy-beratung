@@ -32,6 +32,7 @@ export const de: Dict = {
     services: "Beratungsbereiche",
     process: "Ablauf",
     about: "Über uns",
+    blog: "Blog",
     contact: "Kontakt",
     pricing: "Preise",
   },
@@ -467,6 +468,26 @@ export const de: Dict = {
   },
 
   pages: {
+    blog: {
+      metaTitle: "Blog | HAYY Beratung",
+      metaDescription:
+        "Artikel auf Türkisch zu seelischer Gesundheit, Ehe und Familie, Pubertät, Persönlichkeit und Sinnfragen. HAYY Beratung, psychologische Beratung auf Türkisch.",
+      title: "Blog",
+      intro: "Unsere Artikel zu seelischer Gesundheit, Beziehungen, Familie und Sinnfragen.",
+      all: "Alle",
+      readingTime: "{n} Min. Lesezeit",
+      readMore: "Artikel lesen",
+      back: "Alle Artikel",
+      more: "Weitere Artikel",
+      languageNote: "Unsere Artikel erscheinen auf Türkisch.",
+      topics: {
+        ruh: "Seelische Gesundheit",
+        iliski: "Familie und Beziehung",
+        ergen: "Kinder und Jugendliche",
+        kisilik: "Persönlichkeit",
+        anlam: "Sinn und Werte",
+      },
+    },
     services: {
       metaTitle: "Beratungsbereiche | HAYY Beratung",
       metaDescription:

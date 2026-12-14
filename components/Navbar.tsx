@@ -94,7 +94,7 @@ export default function Navbar({ lang, labels }: { lang: Locale; labels: Labels 
         <ul className="ml-auto hidden items-center gap-6 lg:flex">
           {NAV_KEYS.map((key) => {
             const href = localizedHref(lang, ROUTES[key]);
-            const active = pathname === href;
+            const active = pathname === href || pathname.startsWith(`${href}/`);
             return (
               <li key={key}>
                 <Link
@@ -141,7 +141,7 @@ export default function Navbar({ lang, labels }: { lang: Locale; labels: Labels 
           <ul className="mx-auto flex max-w-7xl flex-col px-5 py-3">
             {NAV_KEYS.map((key) => {
               const href = localizedHref(lang, ROUTES[key]);
-              const active = pathname === href;
+              const active = pathname === href || pathname.startsWith(`${href}/`);
               return (
                 <li key={key}>
                   <Link

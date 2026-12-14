@@ -85,10 +85,11 @@ export const ROUTES = {
   impressum: "/impressum",
   privacy: "/datenschutz",
   payment: "/odeme",
+  blog: "/blog",
 } as const;
 
 // Preise stehen bewusst HINTER Kontakt: erst erreichbar sein, dann abrechnen.
-export const NAV_KEYS = ["services", "process", "about", "contact", "pricing"] as const;
+export const NAV_KEYS = ["services", "process", "about", "blog", "contact", "pricing"] as const;
 export type NavKey = (typeof NAV_KEYS)[number];
 
 export type ServiceId =

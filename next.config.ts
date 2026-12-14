@@ -34,13 +34,8 @@ const OLD_PAGES: [string, string][] = [
   ["/en/hypnosis", `${servicesEn}#hipnoz`],
 ];
 
-/**
- * Blogartikel der alten Seite. Noch ohne neues Gegenstück, daher nur
- * vorübergehend (307) auf die Startseite, bis entschieden ist, ob der Blog
- * übernommen wird.
- */
+/** Blogartikel der alten Seite, jetzt unter /tr/blog/<slug>. */
 const OLD_BLOG = [
-  "blog",
   "bagimliliklar-nedenleri-ve-belirtileri",
   "bir-sansim-daha-olsaydi",
   "burn-out-nedir",
@@ -68,7 +63,9 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       ...OLD_PAGES.map(([source, destination]) => ({ source, destination, permanent: true })),
-      ...OLD_BLOG.map((slug) => ({ source: `/${slug}`, destination: "/tr", permanent: false })),
+      { source: "/blog", destination: "/tr/blog", permanent: true },
+      { source: "/category/blog", destination: "/tr/blog", permanent: true },
+      ...OLD_BLOG.map((slug) => ({ source: `/${slug}`, destination: `/tr/blog/${slug}`, permanent: true })),
       // WordPress-Archive und Hilfsseiten
       ...["category", "tag", "author", "elementor-hf", "en/elementor-hf"].map((p) => ({
         source: `/${p}/:path*`,

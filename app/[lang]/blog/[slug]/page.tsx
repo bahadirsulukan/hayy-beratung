@@ -1,0 +1,115 @@
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { ArrowLeft } from "@phosphor-icons/react/dist/ssr";
+import { LOCALES, localizedHref, languageAlternates } from "@/lib/i18n/config";
+import { ROUTES } from "@/lib/content";
+import { formatDate, getPost, getPosts, relatedPosts } from "@/lib/blog";
+import { getDictionary } from "@/lib/i18n";
+import { getLang } from "@/lib/i18n/params";
+import BlogCover from "@/components/blog/BlogCover";
+import CtaBand from "@/components/CtaBand";
+import Reveal from "@/components/Reveal";
+
+type Props = { params: Promise<{ lang: string; slug: string }> };
+
+export function generateStaticParams() {
+  return LOCALES.flatMap((lang) => getPosts().map((p) => ({ lang, slug: p.slug })));
+}
+
+export const dynamicParams = false;
+
+export async function generateMetadata({ params }: Props) {
+  const lang = await getLang(params);
+  const { slug } = await params;
+  const post = getPost(slug);
+  if (!post) return {};
+  const path = `${ROUTES.blog}/${post.slug}`;
+  return {
+    title: `${post.title} | HAYY Beratung`,
+    description: post.excerpt,
+    // Die Artikel sind auf Türkisch: die türkische Fassung ist kanonisch.
+    alternates: { canonical: localizedHref("tr", path), languages: languageAlternates(path) },
+    openGraph: { type: "article", title: post.title, description: post.excerpt, publishedTime: post.date, locale: lang },
+  };
+}
+
+export default async function BlogPostPage({ params }: Props) {
+  const lang = await getLang(params);
+  const { slug } = await params;
+  const post = getPost(slug);
+  if (!post) notFound();
+
+  const d = getDictionary(lang);
+  const b = d.pages.blog;
+  const blogHref = localizedHref(lang, ROUTES.blog);
+  const minutes = b.readingTime.replace("{n}", String(post.minutes));
+  const related = relatedPosts(post);
+
+  return (
+    <>
+      <article lang="tr" className="px-5 pt-10 pb-16 lg:px-8 lg:pt-14 lg:pb-24">
+        <div className="mx-auto max-w-3xl">
+          <Reveal>
+            <Link
+              href={blogHref}
+              lang={lang}
+              className="inline-flex items-center gap-2 text-[14.5px] font-medium text-ink/60 transition-colors hover:text-hayy-blue"
+            >
+              <ArrowLeft size={16} weight="bold" aria-hidden />
+              {b.back}
+            </Link>
+
+            <p lang={lang} className="mt-8 flex flex-wrap items-center gap-x-2.5 text-[13.5px] text-muted">
+              <span className="font-semibold tracking-wide text-hayy-blue">{b.topics[post.topic]}</span>
+              <span aria-hidden>·</span>
+              <time dateTime={post.date}>{formatDate(post.date, lang)}</time>
+              <span aria-hidden>·</span>
+              <span>{minutes}</span>
+            </p>
+            <h1 className="display mt-4 text-4xl text-ink md:text-5xl lg:text-[54px]">{post.title}</h1>
+          </Reveal>
+        </div>
+
+        <Reveal className="mx-auto mt-10 max-w-5xl">
+          <div className="relative aspect-[16/8] overflow-hidden rounded-3xl">
+            <BlogCover image={post.image} topic={post.topic} sizes="(min-width: 1024px) 1024px, 100vw" priority />
+          </div>
+        </Reveal>
+
+        <div className="mx-auto mt-12 max-w-3xl">
+          <div className="blog-prose" dangerouslySetInnerHTML={{ __html: post.html }} />
+        </div>
+      </article>
+
+      {related.length > 0 && (
+        <section lang={lang} className="border-t border-ink/8 bg-warm-sand/40 px-5 py-16 lg:px-8 lg:py-20">
+          <div className="mx-auto max-w-7xl">
+            <h2 className="display text-3xl text-ink md:text-4xl">{b.more}</h2>
+            <ul className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+              {related.map((p) => (
+                <li key={p.slug}>
+                  <Link
+                    href={`${blogHref}/${p.slug}`}
+                    className="group flex h-full flex-col overflow-hidden rounded-3xl bg-white ring-1 ring-ink/8 transition-shadow hover:shadow-[0_20px_50px_-30px_rgb(43_52_64/0.35)]"
+                  >
+                    <div className="relative aspect-[16/10] overflow-hidden">
+                      <BlogCover image={p.image} topic={p.topic} sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" />
+                    </div>
+                    <div className="p-6">
+                      <p className="text-[13px] font-semibold tracking-wide text-hayy-blue">{b.topics[p.topic]}</p>
+                      <h3 lang="tr" className="display mt-2 text-[22px] leading-snug text-ink transition-colors group-hover:text-hayy-blue">
+                        {p.title}
+                      </h3>
+                    </div>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
+
+      <CtaBand lang={lang} />
+    </>
+  );
+}
