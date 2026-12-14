@@ -2,8 +2,11 @@
 
 import { createContext, useCallback, useContext, useState, type ReactNode } from "react";
 import type { SessionFormat, SessionLength } from "@/lib/booking";
+import type { ServiceId } from "@/lib/content";
 
 export type Selection = {
+  /** Gewählter Beratungsbereich; null, solange noch nichts gewählt ist. */
+  service: ServiceId | null;
   minutes: SessionLength;
   format: SessionFormat;
   date: string | null;
@@ -21,6 +24,7 @@ const SelectionContext = createContext<Ctx | null>(null);
  */
 export function BookingSelectionProvider({ children }: { children: ReactNode }) {
   const [selection, setSelection] = useState<Selection>({
+    service: null,
     minutes: 75,
     format: "online",
     date: null,

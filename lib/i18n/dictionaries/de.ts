@@ -637,6 +637,8 @@ export const de: Dict = {
       onlineNote: "Der Termin wird mit der vorherigen Zahlung des Honorars verbindlich.",
       pickDate: "Wählen Sie Tag und Uhrzeit im Kalender",
       directions: "Route",
+      service: "Beratungsbereich",
+      empty: "Noch keine Auswahl. Sobald Sie einen Beratungsbereich wählen, erscheint Ihre Auswahl hier.",
     },
     formatAria: "Ort des Gesprächs",
     mode: "Art des Gesprächs",
@@ -662,10 +664,9 @@ export const de: Dict = {
     consent: "Ich bin einverstanden, dass meine Angaben zur Bearbeitung meines Termins gespeichert werden.",
     privacyLink: "Datenschutzerklärung",
     submit: "Terminanfrage senden",
-    successTitle: "Ihr Termin ist bei uns angekommen",
+    successTitle: "Ihre Terminanfrage ist bei uns angekommen",
     successText:
       "Ihr Termin für ein Gespräch ({format}) am {date} um {time} Uhr ist eingegangen. Sobald er bestätigt ist, erhalten Sie eine E-Mail. Das geschieht in der Regel noch am selben Tag.",
-    reference: "Ihre Terminnummer:",
     urgent: "Wenn es eilt, schreiben Sie uns per WhatsApp",
     inquiry: {
       heading: "Keine passende Uhrzeit gefunden?",

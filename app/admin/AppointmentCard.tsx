@@ -1,7 +1,20 @@
 "use client";
 
 import { useTransition } from "react";
-import { WhatsappLogo, Phone, EnvelopeSimple, CircleNotch, CreditCard } from "@phosphor-icons/react";
+import {
+  WhatsappLogo,
+  Phone,
+  EnvelopeSimple,
+  CircleNotch,
+  CreditCard,
+  UsersFour,
+  Baby,
+  Briefcase,
+  Leaf,
+  Person,
+  Spiral,
+} from "@phosphor-icons/react";
+import { SERVICES } from "@/lib/content";
 import { FORMAT_LABELS } from "@/lib/booking";
 import {
   confirmationText,
@@ -14,6 +27,15 @@ import {
   type Appointment,
 } from "@/lib/admin";
 import { setAppointmentStatus } from "./actions";
+
+const SERVICE_ICONS = {
+  couple: UsersFour,
+  child: Baby,
+  briefcase: Briefcase,
+  leaf: Leaf,
+  person: Person,
+  spiral: Spiral,
+} as const;
 
 const STATUS_STYLE: Record<Appointment["status"], string> = {
   pending: "bg-warm-sand text-ink/70",
@@ -33,6 +55,7 @@ export default function AppointmentCard({
   origin: string;
 }) {
   const [pending, startTransition] = useTransition();
+  const ServiceIcon = SERVICE_ICONS[SERVICES.find((s) => s.id === a.service_type)?.icon ?? "person"];
 
   const update = (status: Appointment["status"]) => () =>
     startTransition(async () => {
@@ -46,6 +69,11 @@ export default function AppointmentCard({
           <h3 className="text-[16.5px] font-semibold text-ink">{a.client_name}</h3>
           <p className="mt-1 text-[14px] text-muted">
             {formatWhen(a.requested_date, a.requested_time, a.locale)}
+          </p>
+          {/* Gewünschter Bereich: auf einen Blick, nicht erst in der Liste darunter. */}
+          <p className="mt-2.5 inline-flex items-center gap-2 rounded-full bg-sky-mist/70 py-1.5 pr-3.5 pl-2.5 text-[13.5px] font-semibold text-hayy-blue">
+            <ServiceIcon size={17} weight="light" aria-hidden />
+            {serviceTitle}
           </p>
         </div>
         <span
@@ -65,10 +93,6 @@ export default function AppointmentCard({
           <dd className="text-ink/80">
             {a.session_minutes ?? 50} dk{(a.session_minutes ?? 50) > 50 ? " · İlk görüşme" : ""}
           </dd>
-        </div>
-        <div className="flex gap-2">
-          <dt className="text-muted">Konu:</dt>
-          <dd className="text-ink/80">{serviceTitle}</dd>
         </div>
       </dl>
 

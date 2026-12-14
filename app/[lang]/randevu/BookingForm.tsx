@@ -37,11 +37,11 @@ export default function BookingForm({
   onNoSlots: () => void;
 }) {
   const [step, setStep] = useState(0);
-  const [service, setService] = useState<ServiceId | null>(null);
   // Dauer, Ort, Tag und Uhrzeit liegen im gemeinsamen Zustand, damit die
   // Infokarte neben dem Formular live mitläuft.
   const { selection, update } = useBookingSelection();
-  const { minutes, format, date, time } = selection;
+  const { service, minutes, format, date, time } = selection;
+  const setService = (v: ServiceId) => update({ service: v });
   const setFormat = (v: SessionFormat) => update({ format: v });
   const setDate = (v: string | null) => update({ date: v });
   const setTime = (v: string | null) => update({ time: v });
@@ -123,14 +123,11 @@ export default function BookingForm({
         <p className="mx-auto mt-4 max-w-[46ch] text-[16px] leading-relaxed text-muted">
           {fill(t.successText, { date: formatDate(date, lang), time, format: FORMAT_LABELS[format] })}
         </p>
-        <p className="mt-6 text-[14px] text-muted">
-          {t.reference} <span className="font-semibold text-ink">{reference}</span>
-        </p>
         <a
           href={BRAND.whatsapp}
           target="_blank"
           rel="noopener noreferrer"
-          className="mt-8 inline-block rounded-full border border-ink/20 px-7 py-3.5 text-[15px] font-semibold text-ink/80 transition-colors hover:border-ink/40 hover:text-ink"
+          className="mt-8 inline-block rounded-full border-[1.5px] border-hayy-blue px-7 py-3.5 text-[15px] font-semibold text-hayy-blue transition-colors hover:bg-hayy-blue hover:text-cream"
         >
           {t.urgent}
         </a>

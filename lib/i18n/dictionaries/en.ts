@@ -632,6 +632,8 @@ export const en: Dict = {
       onlineNote: "The appointment is confirmed once the session fee is paid in advance.",
       pickDate: "Choose a day and time in the calendar",
       directions: "Directions",
+      service: "Area of counselling",
+      empty: "Nothing selected yet. Once you choose an area of counselling, your selection will appear here.",
     },
     formatAria: "Where the session takes place",
     mode: "Type of session",
@@ -657,10 +659,9 @@ export const en: Dict = {
     consent: "I agree that my details may be stored in order to process my appointment.",
     privacyLink: "Privacy notice",
     submit: "Send appointment request",
-    successTitle: "Your appointment has reached us",
+    successTitle: "Your appointment request has reached us",
     successText:
       "Your {format} session on {date} at {time} has been recorded. Once it is confirmed you will receive an email, usually on the same day.",
-    reference: "Your appointment number:",
     urgent: "If it's urgent, message us on WhatsApp",
     inquiry: {
       heading: "Couldn't find a suitable time?",

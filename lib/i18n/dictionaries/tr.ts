@@ -630,6 +630,8 @@ export const tr = {
       onlineNote: "Randevu, seans ücretinin önceden ödenmesiyle kesinleşir.",
       pickDate: "Takvimden bir gün ve saat seçin",
       directions: "Yol tarifi",
+      service: "Danışmanlık alanı",
+      empty: "Henüz bir seçim yapmadınız. Bir danışmanlık alanı seçtiğinizde seçimleriniz burada görünecek.",
     },
     formatAria: "Görüşme yeri",
     mode: "Görüşme şekli",
@@ -655,10 +657,9 @@ export const tr = {
     consent: "Verilerimin randevumun işlenmesi amacıyla kaydedilmesini kabul ediyorum.",
     privacyLink: "Gizlilik metni",
     submit: "Randevu talebi gönder",
-    successTitle: "Randevunuz bize ulaştı",
+    successTitle: "Randevu talebiniz bize ulaştı",
     successText:
       "{date} günü saat {time} için {format} görüşme talebiniz alınmıştır. Randevunuz onaylandığında e-posta ile bilgilendirileceksiniz. Onay işlemi genellikle aynı gün içinde tamamlanır.",
-    reference: "Randevu numaranız:",
     urgent: "Acil durumlarda WhatsApp üzerinden ulaşabilirsiniz",
     // Anfrage für Sonntage und Zeiten, die der Kalender nicht anbietet.
     inquiry: {

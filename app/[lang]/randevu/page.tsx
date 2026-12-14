@@ -98,6 +98,7 @@ export default async function BookingPage({ params }: Props) {
                     terms={p.terms}
                     termsHref={localizedHref(lang, ROUTES.pricing)}
                     privacy={p.privacy}
+                    services={SERVICES.map((s) => ({ id: s.id, title: d.services.items[s.id].title }))}
                   />
                 ) : (
                   <div className="p-7">
