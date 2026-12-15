@@ -8,6 +8,7 @@ import { LOCALES, languageAlternates, localizedHref } from "@/lib/i18n/config";
 import { getDictionary } from "@/lib/i18n";
 import { getLang } from "@/lib/i18n/params";
 import { SITE_ORIGIN } from "@/lib/content";
+import { jsonLdHtml, siteGraph } from "@/lib/structured-data";
 
 const garamond = EB_Garamond({
   variable: "--font-eb-garamond",
@@ -59,6 +60,7 @@ export default async function RootLayout({ children, params }: Props) {
       className={`${garamond.variable} ${figtree.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-cream text-ink">
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdHtml(siteGraph(lang)) }} />
         <Navbar
           lang={lang}
           labels={{

@@ -9,6 +9,7 @@ import { getLang } from "@/lib/i18n/params";
 import BlogCover from "@/components/blog/BlogCover";
 import CtaBand from "@/components/CtaBand";
 import Reveal from "@/components/Reveal";
+import { blogPostingLd, jsonLdHtml } from "@/lib/structured-data";
 
 type Props = { params: Promise<{ lang: string; slug: string }> };
 
@@ -53,6 +54,7 @@ export default async function BlogPostPage({ params }: Props) {
 
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdHtml(blogPostingLd(post)) }} />
       <article lang={post.lang} className="px-5 pt-10 pb-16 lg:px-8 lg:pt-14 lg:pb-24">
         <div className="mx-auto max-w-3xl">
           <Reveal>
