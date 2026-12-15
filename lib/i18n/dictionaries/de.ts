@@ -429,6 +429,8 @@ export const de: Dict = {
       name: "Melek Atmaca Çakmak, M.A.",
       role: "Pädagogin · Beraterin für Kinder, Jugendliche und Familien",
       photoAlt: "Melek Atmaca Çakmak, Pädagogin",
+      bio: "Geboren und aufgewachsen in Frankfurt. Master in Erziehungswissenschaften an der Goethe-Universität Frankfurt, während des Studiums zweimal mit einem Stipendium gefördert. Seit vielen Jahren arbeitet sie in der Schule und in eigener Praxis mit Kindern, Jugendlichen und Familien und leitet Seminare zu pädagogischen Themen. Mit einem menschenzentrierten Ansatz aus der positiven Psychologie begleitet sie ihre Klientinnen und Klienten dabei, ihr eigenes Potenzial zu entdecken.",
+      link: "Zur Website",
     },
     partnersHeading: "Mitgliedschaften und Kooperationen",
     partners: [

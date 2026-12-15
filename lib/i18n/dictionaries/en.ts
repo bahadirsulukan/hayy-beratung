@@ -424,6 +424,8 @@ export const en: Dict = {
       name: "Melek Atmaca Çakmak, M.A.",
       role: "Pedagogue · Counsellor for children, young people and families",
       photoAlt: "Melek Atmaca Çakmak, pedagogue",
+      bio: "Born and raised in Frankfurt. She holds a master's degree in educational science from Goethe University Frankfurt, where she was awarded a scholarship twice. For many years she has worked with children, young people and families, both in schools and in her own practice, and runs seminars on educational topics. With a person-centred approach rooted in positive psychology, she supports her clients in discovering their own potential.",
+      link: "Visit her website",
     },
     partnersHeading: "Memberships and cooperations",
     partners: [

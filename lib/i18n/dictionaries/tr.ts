@@ -422,6 +422,8 @@ export const tr = {
       name: "Uzm. Pedagog Melek Atmaca Çakmak",
       role: "Pedagog · Çocuk, Genç ve Aile Danışmanı",
       photoAlt: "Melek Atmaca Çakmak, uzman pedagog",
+      bio: "Frankfurt'ta doğup büyüdü. Frankfurt Goethe Üniversitesi'nde eğitim bilimleri alanında yüksek lisansını tamamladı; eğitimi boyunca iki kez burs kazandı. Uzun yıllardır okulda ve kendi ofisinde çocuklar, gençler ve ailelerle çalışıyor, çeşitli alanlarda eğitim seminerleri veriyor. \"İnsan insanın ilacıdır\" anlayışıyla, pozitif psikoloji ve insan merkezli bir yaklaşımla danışanlarına kendi potansiyellerini keşfetme yolculuğunda eşlik ediyor.",
+      link: "Web sitesine git",
     },
     partnersHeading: "Üyelik ve kurumsal iş birlikleri",
     partners: [

@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { Check } from "@phosphor-icons/react/dist/ssr";
+import { ArrowUpRight, Check } from "@phosphor-icons/react/dist/ssr";
 import { FOUNDER, PEDAGOGUE, ROUTES } from "@/lib/content";
 import { getDictionary } from "@/lib/i18n";
 import { getLang } from "@/lib/i18n/params";
@@ -87,7 +87,7 @@ export default async function AboutPage({ params }: Props) {
         <div className="mx-auto max-w-6xl">
           <Reveal
             as="article"
-            className="flex flex-col items-center gap-6 text-center sm:flex-row sm:text-left"
+            className="flex flex-col items-center gap-6 text-center sm:flex-row sm:items-start sm:text-left lg:gap-10"
           >
             <div className="relative size-28 shrink-0 overflow-hidden rounded-full bg-warm-sand lg:size-32">
               <Image
@@ -102,6 +102,16 @@ export default async function AboutPage({ params }: Props) {
             <div>
               <h2 className="display text-2xl text-ink md:text-[28px]">{a.pedagogue.name}</h2>
               <p className="mt-1.5 text-[15.5px] text-hayy-blue">{a.pedagogue.role}</p>
+              <p className="mt-5 max-w-[68ch] text-[15.5px] leading-relaxed text-muted">{a.pedagogue.bio}</p>
+              <a
+                href={PEDAGOGUE.website}
+                target="_blank"
+                rel="noopener"
+                className="mt-6 inline-flex items-center gap-2 rounded-full border-[1.5px] border-hayy-blue px-5 py-2.5 text-[14.5px] font-medium text-hayy-blue transition-colors hover:bg-hayy-blue hover:text-cream"
+              >
+                {a.pedagogue.link}
+                <ArrowUpRight size={16} weight="bold" aria-hidden />
+              </a>
             </div>
           </Reveal>
         </div>

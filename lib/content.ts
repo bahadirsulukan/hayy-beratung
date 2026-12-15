@@ -135,6 +135,7 @@ export const FOUNDER = {
 export const PEDAGOGUE = {
   photo: "/images/team/melek-atmaca-cakmak-portrait.jpg",
   photoPosition: "50% 28%",
+  website: "https://pedagogmelek.de",
 };
 
 export type PlanId = "standart" | "ilk75" | "ilk100" | "online";
