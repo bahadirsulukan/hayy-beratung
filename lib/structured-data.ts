@@ -41,8 +41,9 @@ export function siteGraph(lang: Locale) {
   const d = getDictionary(lang);
   const prices = PRICING.map((p) => p.amount);
 
+  // Dachorganisation ohne eigene Adresse; die Adressen tragen die Standorte.
   const organization = {
-    "@type": "ProfessionalService",
+    "@type": "Organization",
     "@id": ID.org,
     name: BRAND.name,
     legalName: BRAND.legalName,
@@ -57,9 +58,7 @@ export function siteGraph(lang: Locale) {
     employee: [{ "@id": ID.founder }, { "@id": ID.pedagogue }],
     // Persönlich in Dreieich und Mannheim, online deutschlandweit.
     areaServed: [...Object.values(AREA_SERVED).flat().map(city), { "@type": "Country", name: "Deutschland" }],
-    availableLanguage: ["tr", "en"],
-    priceRange: `${Math.min(...prices)}–${Math.max(...prices)} €`,
-    currenciesAccepted: "EUR",
+    knowsLanguage: ["tr", "en"],
     location: LOCATIONS.map((l) => ({ "@id": ID.location(l.key) })),
     hasOfferCatalog: {
       "@type": "OfferCatalog",
@@ -85,7 +84,8 @@ export function siteGraph(lang: Locale) {
     image: abs("/images/site/hero.jpg"),
     telephone: BRAND.phone,
     email: BRAND.email,
-    priceRange: organization.priceRange,
+    priceRange: `${Math.min(...prices)}–${Math.max(...prices)} €`,
+    currenciesAccepted: "EUR",
     address: {
       "@type": "PostalAddress",
       streetAddress: l.street,
@@ -96,7 +96,7 @@ export function siteGraph(lang: Locale) {
     },
     hasMap: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(l.mapsQuery)}`,
     areaServed: AREA_SERVED[l.key].map(city),
-    availableLanguage: ["tr", "en"],
+    knowsLanguage: ["tr", "en"],
     openingHoursSpecification: {
       "@type": "OpeningHoursSpecification",
       dayOfWeek: l.weekdays.map((n) => DAY_NAMES[n]),
