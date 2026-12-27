@@ -99,7 +99,7 @@ export default async function ContactPage({ params }: Props) {
                 {LOCATIONS.map((loc) => (
                   <div key={loc.key}>
                     <dt className="font-semibold">{loc.city}</dt>
-                    <dd className="text-cream/80">{p.dayNote[loc.key]}</dd>
+                    <dd className="text-cream">{p.dayNote[loc.key]}</dd>
                   </div>
                 ))}
               </dl>
@@ -131,7 +131,7 @@ export default async function ContactPage({ params }: Props) {
                     <br />
                     {loc.zip}
                     <br />
-                    <span className="text-ink/60">{loc.building}</span>
+                    <span className="text-ink/70">{loc.building}</span>
                   </p>
 
                   <p className="mt-4 flex items-start gap-2.5 rounded-2xl bg-sky-mist/50 px-4 py-3 text-[13.5px] leading-relaxed text-ink/75">

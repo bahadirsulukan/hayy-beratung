@@ -61,7 +61,7 @@ export default async function BlogPostPage({ params }: Props) {
             <Link
               href={blogHref}
               lang={lang}
-              className="inline-flex items-center gap-2 text-[14.5px] font-medium text-ink/60 transition-colors hover:text-hayy-blue"
+              className="inline-flex items-center gap-2 text-[14.5px] font-medium text-ink/70 transition-colors hover:text-hayy-blue"
             >
               <ArrowLeft size={16} weight="bold" aria-hidden />
               {b.back}

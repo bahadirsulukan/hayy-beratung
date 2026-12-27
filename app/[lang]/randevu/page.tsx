@@ -126,7 +126,7 @@ export default async function BookingPage({ params }: Props) {
                           />
                           <span>
                             {loc.city}, {loc.street}
-                            <span className="mt-0.5 block text-[13px] text-ink/50">
+                            <span className="mt-0.5 block text-[13px] text-ink/70">
                               {d.pages.contact.dayNote[loc.key]}
                             </span>
                           </span>
@@ -144,7 +144,7 @@ export default async function BookingPage({ params }: Props) {
                           >
                             <dt className="text-[14.5px] text-muted">
                               {t.title}
-                              <span className="text-ink/45">
+                              <span className="text-ink/70">
                                 {" "}
                                 · {t.duration}
                               </span>

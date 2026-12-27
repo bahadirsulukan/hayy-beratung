@@ -109,7 +109,7 @@ export default function BookingSummary({
                 {format === "online" ? (
                   <div>
                     <span className="font-medium text-ink">{s.online}</span>
-                    <span className="mt-1 block text-[13px] text-ink/50">{s.onlineNote}</span>
+                    <span className="mt-1 block text-[13px] text-ink/70">{s.onlineNote}</span>
                   </div>
                 ) : (
                   <div>
@@ -117,8 +117,8 @@ export default function BookingSummary({
                     <span className="block">
                       {LOCATION_BY_KEY[format].street}, {LOCATION_BY_KEY[format].zip}
                     </span>
-                    <span className="block text-[13px] text-ink/50">{LOCATION_BY_KEY[format].building}</span>
-                    <span className="mt-1 block text-[13px] text-ink/50">{dayNotes[format]}</span>
+                    <span className="block text-[13px] text-ink/70">{LOCATION_BY_KEY[format].building}</span>
+                    <span className="mt-1 block text-[13px] text-ink/70">{dayNotes[format]}</span>
                     <a
                       href={mapDirectionsUrl(LOCATION_BY_KEY[format].mapsQuery)}
                       target="_blank"
