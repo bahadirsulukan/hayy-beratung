@@ -35,7 +35,7 @@ export const LOCATIONS: {
   street: string;
   zip: string;
   /** Hinweis im Gebäude, steht als eigene Zeile unter der Adresse. */
-  building: string;
+  building: Record<"tr" | "de" | "en", string>;
   weekdays: number[];
   mapsQuery: string;
 }[] = [
@@ -44,7 +44,7 @@ export const LOCATIONS: {
     city: "Dreieich",
     street: "Robert-Bosch-Str. 5B",
     zip: "63303 Dreieich",
-    building: "Gesundheitswelt, 3. Stock",
+    building: { tr: "Gesundheitswelt, 3. kat", de: "Gesundheitswelt, 3. Stock", en: "Gesundheitswelt, 3rd floor" },
     weekdays: [1, 2, 3, 5, 6],
     mapsQuery: "Robert-Bosch-Str. 5B, 63303 Dreieich",
   },
@@ -53,7 +53,7 @@ export const LOCATIONS: {
     city: "Mannheim",
     street: "Rathenaustraße 17",
     zip: "68165 Mannheim",
-    building: "Villa Eden",
+    building: { tr: "Villa Eden", de: "Villa Eden", en: "Villa Eden" },
     weekdays: [4],
     mapsQuery: "Rathenaustraße 17, 68165 Mannheim",
   },

@@ -165,7 +165,7 @@ export default function Footer({ lang }: { lang: Locale }) {
                     <br />
                     {loc.zip}
                     <br />
-                    <span className="text-ink/70">{loc.building}</span>
+                    <span className="text-ink/70">{loc.building[lang]}</span>
                   </p>
                   <p className="mt-3">
                     <span className="inline-block rounded-full bg-sky-mist/70 px-3 py-1 text-[12.5px] font-medium text-hayy-blue-deep">

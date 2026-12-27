@@ -446,6 +446,12 @@ export const de: Dict = {
     ],
   },
 
+  notFound: {
+    title: "Seite nicht gefunden",
+    text: "Die gesuchte Seite wurde verschoben oder existiert nicht mehr. Sie können auf der Startseite weitermachen oder direkt einen Termin anfragen.",
+    home: "Zur Startseite",
+  },
+
   legalNote:
     "HAYY Beratung bietet professionelle Beratung und Coaching auf der Grundlage wissenschaftlicher Psychologie an. In der Beratung werden die Schwierigkeiten und Bedürfnisse der Person fachlich betrachtet. Unsere Leistungen sind keine Psychotherapie im Sinne des Psychotherapeutengesetzes oder des Heilpraktikergesetzes und ersetzen keine ärztliche oder psychotherapeutische Behandlung. Bei Bedarf vermitteln wir an geeignete Fachleute weiter.",
 

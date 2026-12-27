@@ -441,6 +441,12 @@ export const en: Dict = {
     ],
   },
 
+  notFound: {
+    title: "Page not found",
+    text: "The page you are looking for has moved or no longer exists. You can continue on the home page or request an appointment directly.",
+    home: "Back to home",
+  },
+
   legalNote:
     "HAYY Beratung offers professional counselling and coaching grounded in scientific psychology. In counselling, the difficulties and needs a person brings are assessed from a professional perspective. Our services are not psychotherapy under German law and do not replace medical or psychotherapeutic treatment. Where needed, we refer you to the appropriate specialists.",
 

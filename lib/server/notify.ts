@@ -97,7 +97,7 @@ function place(a: Appointment, lang: Lang): string {
     return { tr: "Online görüşme", de: "Online-Gespräch", en: "Online session" }[lang];
   }
   const l = LOCATION_BY_KEY[a.session_format];
-  return `${l.street}, ${l.zip} (${l.building})`;
+  return `${l.street}, ${l.zip} (${l.building[lang]})`;
 }
 
 const COPY: Record<Lang, Record<AppointmentEvent, { subject: string; lines: string[] }>> = {

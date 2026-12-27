@@ -439,6 +439,12 @@ export const tr = {
     ],
   },
 
+  notFound: {
+    title: "Sayfa bulunamadı",
+    text: "Aradığınız sayfa taşınmış ya da artık mevcut değil. Ana sayfadan devam edebilir veya doğrudan randevu talep edebilirsiniz.",
+    home: "Ana sayfaya dön",
+  },
+
   legalNote:
     "HAYY Beratung, bilimsel psikoloji temeline dayanan profesyonel danışmanlık ve koçluk hizmetleri sunar. Danışmanlık sürecinde bireyin yaşadığı güçlükler ve ihtiyaçları mesleki açıdan değerlendirilir. Hizmetlerimiz tıbbi veya psikoterapötik tedavinin yerini tutmaz. İhtiyaç duyulduğunda ilgili uzmanlara yönlendirme yapılır.",
 

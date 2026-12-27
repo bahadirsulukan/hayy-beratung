@@ -131,7 +131,7 @@ export default async function ContactPage({ params }: Props) {
                     <br />
                     {loc.zip}
                     <br />
-                    <span className="text-ink/70">{loc.building}</span>
+                    <span className="text-ink/70">{loc.building[lang]}</span>
                   </p>
 
                   <p className="mt-4 flex items-start gap-2.5 rounded-2xl bg-sky-mist/50 px-4 py-3 text-[13.5px] leading-relaxed text-ink/75">

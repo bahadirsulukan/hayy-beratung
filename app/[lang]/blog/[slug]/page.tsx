@@ -17,7 +17,9 @@ export function generateStaticParams() {
   return LOCALES.flatMap((lang) => allSlugs().map((slug) => ({ lang, slug })));
 }
 
-export const dynamicParams = false;
+// Unbekannte Artikel laufen bis notFound() durch, damit not-found.tsx
+// in diesem Ordner greift (bei false käme die Standard-404 von Next.js).
+export const dynamicParams = true;
 
 export async function generateMetadata({ params }: Props) {
   const lang = await getLang(params);
