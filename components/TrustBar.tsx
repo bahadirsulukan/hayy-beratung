@@ -1,10 +1,10 @@
-import { Certificate, Buildings, MapPin, Translate } from "@phosphor-icons/react/dist/ssr";
+import { Certificate, Buildings, MapPin } from "@phosphor-icons/react/dist/ssr";
 import type { Locale } from "@/lib/i18n/config";
 import { getDictionary } from "@/lib/i18n";
 import Reveal from "./Reveal";
 
 // Reihenfolge passt zu dict.trust
-const ICONS = [Certificate, Buildings, MapPin, Translate];
+const ICONS = [Certificate, Buildings, MapPin];
 
 export default function TrustBar({ lang }: { lang: Locale }) {
   const items = getDictionary(lang).trust;

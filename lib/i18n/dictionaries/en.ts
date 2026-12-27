@@ -47,7 +47,6 @@ export const en: Dict = {
     "VFP member",
     "Cooperation with Moodist Hospital",
     "Dreieich and Mannheim",
-    "Turkish and English",
   ],
 
   services: {

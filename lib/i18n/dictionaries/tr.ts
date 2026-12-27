@@ -42,7 +42,6 @@ export const tr = {
     "VFP üyesi",
     "Moodist Hastanesi iş birliği",
     "Dreieich ve Mannheim",
-    "Türkçe ve İngilizce",
   ],
 
   services: {

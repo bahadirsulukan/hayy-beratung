@@ -52,7 +52,6 @@ export const de: Dict = {
     "Mitglied im VFP",
     "Kooperation mit dem Moodist Krankenhaus",
     "Dreieich und Mannheim",
-    "Türkisch und Englisch",
   ],
 
   services: {
