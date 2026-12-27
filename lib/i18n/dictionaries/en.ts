@@ -19,7 +19,7 @@ export const en: Dict = {
     closeMenu: "Close menu",
     language: "Choose language",
     legal: "Legal",
-    impressum: "Impressum",
+    impressum: "Legal notice",
     privacy: "Privacy",
   },
 

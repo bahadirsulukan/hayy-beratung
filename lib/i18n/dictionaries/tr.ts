@@ -14,8 +14,8 @@ export const tr = {
     closeMenu: "Menüyü kapat",
     language: "Dil seçimi",
     legal: "Yasal",
-    impressum: "Impressum",
-    privacy: "Datenschutz",
+    impressum: "Künye",
+    privacy: "Gizlilik",
   },
 
   nav: {
