@@ -204,4 +204,4 @@ export const EMERGENCY_NUMBERS: { label: string; href: string }[][] = [
   [{ label: "030 44 35 09 821", href: "tel:+4930443509821" }],
 ];
 
-export const OPENING_TIME = "10:00 - 19:00";
+export const OPENING_TIME = "11:00 - 21:00";
