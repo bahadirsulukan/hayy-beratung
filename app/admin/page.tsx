@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { headers } from "next/headers";
 import { SERVICES } from "@/lib/content";
 import { createClient } from "@/lib/supabase/server";
@@ -116,22 +115,14 @@ export default async function AdminPage() {
             </a>
           </p>
         </div>
-        <div className="flex flex-wrap items-center gap-2.5">
-          <Link
-            href="/admin/saatler"
-            className="rounded-full bg-hayy-blue px-5 py-2.5 text-[14px] font-semibold text-white transition-opacity hover:opacity-90"
+        <form action={signOut}>
+          <button
+            type="submit"
+            className="rounded-full border border-ink/20 px-5 py-2.5 text-[14px] font-semibold text-ink/75 transition-colors hover:border-ink/40"
           >
-            Çalışma saatleri
-          </Link>
-          <form action={signOut}>
-            <button
-              type="submit"
-              className="rounded-full border border-ink/20 px-5 py-2.5 text-[14px] font-semibold text-ink/75 transition-colors hover:border-ink/40"
-            >
-              Çıkış
-            </button>
-          </form>
-        </div>
+            Çıkış
+          </button>
+        </form>
       </header>
 
       {loadError && (
