@@ -20,13 +20,14 @@ const SelectionContext = createContext<Ctx | null>(null);
 /**
  * Gemeinsamer Zustand für Buchungsformular und Infokarte daneben.
  * Beide liegen in getrennten Spalten der Seite, deshalb ein Context statt Props.
- * Start: 75-Minuten-Erstgespräch, weil das für neue Klienten empfohlen ist.
+ * Start: 75-Minuten-Erstgespräch, weil das für neue Klienten empfohlen ist,
+ * und ein Präsenztermin in Dreieich.
  */
 export function BookingSelectionProvider({ children }: { children: ReactNode }) {
   const [selection, setSelection] = useState<Selection>({
     service: null,
     minutes: 75,
-    format: "online",
+    format: "dreieich",
     date: null,
     time: null,
   });

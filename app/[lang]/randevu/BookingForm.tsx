@@ -212,7 +212,7 @@ export default function BookingForm({
               <p className="mt-3 max-w-[60ch] text-[13.5px] leading-relaxed text-muted">{t.lengthHint}</p>
             </div>
 
-            {/* Erst online oder vor Ort. Die Stadt wird nur bei einem
+            {/* Erst vor Ort oder online. Die Stadt wird nur bei einem
                 Präsenztermin gefragt, online hat keinen Standort. */}
             <div className="mt-7">
               <h3 className="text-[13px] font-semibold tracking-wide text-ink">{t.mode}</h3>
@@ -224,20 +224,20 @@ export default function BookingForm({
                 <button
                   type="button"
                   role="radio"
-                  aria-checked={mode === "online"}
-                  onClick={() => setFormat("online")}
-                  className={pill(mode === "online")}
-                >
-                  {FORMAT_LABELS.online}
-                </button>
-                <button
-                  type="button"
-                  role="radio"
                   aria-checked={mode === "inPerson"}
                   onClick={() => setFormat("dreieich")}
                   className={pill(mode === "inPerson")}
                 >
                   {t.inPerson}
+                </button>
+                <button
+                  type="button"
+                  role="radio"
+                  aria-checked={mode === "online"}
+                  onClick={() => setFormat("online")}
+                  className={pill(mode === "online")}
+                >
+                  {FORMAT_LABELS.online}
                 </button>
               </div>
             </div>
